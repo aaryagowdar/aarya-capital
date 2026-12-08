@@ -17,8 +17,6 @@ When code diverges from `PLAN.md`, the reason lives here — not in a lost sessi
 
 **Would reverse it:** wanting the project as a public portfolio piece. The path is a separate, fresh-history public repo containing code only — never this one.
 
-**2026-12-08 — public copy published.** A clean copy went to a separate public repo with fresh history: code, docs and the paper-trading data as of that date. This repo's own history is unchanged and stays private.
-
 ## D2 — Dashboard is local, not hosted
 
 **2026-08-13.** Follows from D1. Vite dev server reading `data/` from disk, plus `npm run snapshot` emitting one self-contained HTML with the data inlined.

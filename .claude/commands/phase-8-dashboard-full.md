@@ -23,7 +23,7 @@ description: Phase 8 — The Floor, treemap, stat chips, verdict stamps, perform
 
 ## Out of scope
 
-Any change to `bot/`. Any hosting, deploy, or visibility change — the repo stays private (D1).
+Any change to `bot/`. Any hosting, deploy, or visibility change needs a human (D1).
 
 ## Spec
 
