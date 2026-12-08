@@ -1,0 +1,778 @@
+{
+  "data": {
+    "news": [
+      {
+        "author": "Daragh Thomas",
+        "content": "",
+        "created_at": "2026-08-13T14:16:54Z",
+        "headline": "IREN Jumps 10% as Microsoft Accepts First AI Data Center Under $9.7 Billion Deal",
+        "id": 61177758,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/New-York-City--New-York---September-3-20.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/New-York-City--New-York---September-3-20.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/New-York-City--New-York---September-3-20.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "IREN shares jumped after Microsoft accepted the first data center under their $9.7 billion AI cloud deal, marking a major milestone in IREN\u2019s shift from Bitcoin mining to AI infrastructure.",
+        "symbols": [
+          "BTCUSD",
+          "DELL",
+          "IREN",
+          "MSFT",
+          "NVDA"
+        ],
+        "updated_at": "2026-08-13T14:16:54Z",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/08/61177758/iren-microsoft-ai-data-center-9-7-billion-deal"
+      },
+      {
+        "author": "Benzinga Newsdesk",
+        "content": "",
+        "created_at": "2026-08-13T14:07:42Z",
+        "headline": "Barclays Maintains Equal-Weight on CoreWeave, Raises Price Target to $105",
+        "id": 61177231,
+        "images": [],
+        "source": "benzinga",
+        "summary": "",
+        "symbols": [
+          "CRWV"
+        ],
+        "updated_at": "2026-08-13T14:07:42Z",
+        "url": "https://www.benzinga.com/news/26/08/61177231/barclays-maintains-equal-weight-coreweave-raises-price-target-105"
+      },
+      {
+        "author": "Avi Kapoor",
+        "content": "",
+        "created_at": "2026-08-13T13:57:32Z",
+        "headline": "Accelerant Holdings, CorMedix, Birkenstock And Other Big Stocks Moving Higher On Thursday",
+        "id": 61176611,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Display-Of-Stock-Market-Quotes.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Display-Of-Stock-Market-Quotes.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Display-Of-Stock-Market-Quotes.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "\nNasdaq Composite gained 200 points on Thursday, while Accelerant Holdings (NYSE: ARX) rose 44.2% after being acquired by Thoma Bravo and reporting strong Q2 results. Other top gainers include Omeros Corp (NASDAQ: OMER), CorMedix Inc (NASDAQ: CRMD), and Hyliion Holdings Corp (NYSE: HYLN).",
+        "symbols": [
+          "ARX",
+          "AVAH",
+          "BIRK",
+          "BLSH",
+          "CRMD",
+          "CRWV",
+          "ENS",
+          "FOUR",
+          "HYLN",
+          "KURA",
+          "MH",
+          "OMER",
+          "RUM",
+          "TBBB",
+          "XE"
+        ],
+        "updated_at": "2026-08-13T13:57:32Z",
+        "url": "https://www.benzinga.com/trading-ideas/movers/26/08/61176611/accelerant-holdings-cormedix-birkenstock-and-other-big-stocks-moving-higher-on-thursday"
+      },
+      {
+        "author": "Rishabh Mishra",
+        "content": "",
+        "created_at": "2026-08-13T13:19:50Z",
+        "headline": "Bill Ackman Lost $400 Million on NFLX Stock in 2022 \u2014 Now He\u2019s Back With a 3.15M-Share Bet, Saying Netflix Has \u2018Won the Streaming Wars\u2019 (UPDATED)",
+        "id": 61165106,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Rzeszow--Poland---18-May-2024-Netflix-Lo.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Rzeszow--Poland---18-May-2024-Netflix-Lo.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Rzeszow--Poland---18-May-2024-Netflix-Lo.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "Bill Ackman\u2019s Pershing Square re-enters Netflix with a 3.15M share stake, declaring the streaming wars won after a historic 2022 loss.",
+        "symbols": [
+          "ALC",
+          "ICE",
+          "MA",
+          "META",
+          "MSFT",
+          "NFLX",
+          "SPGI",
+          "UBER",
+          "V"
+        ],
+        "updated_at": "2026-08-13T13:20:06Z",
+        "url": "https://www.benzinga.com/markets/hedge-funds/26/08/61165106/bill-ackmans-pershing-square-re-enters-netflix-four-years-after-losing-more-than-400-million-says-nflx-has-won-the-streaming-wars"
+      },
+      {
+        "author": "Benzinga Insights",
+        "content": "",
+        "created_at": "2026-08-13T13:10:16Z",
+        "headline": "Leading And Lagging Sectors For August 13, 2026",
+        "id": 61173886,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2025/11/06/movers_2.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2025/11/06/movers_2.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2025/11/06/movers_2.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "Gainers\n\n\n\nSymbol\nName\nPrice\nChange ($)\nChange (%)\nVolume\n\n\n\n\n(NYSE:XLF)\nState Street Financial Select Sector SPDR ETF\n58.180\n0.260\n0.44\n153.2K\n\n\n(NYSE:XLV)\nState Street Health Care Select Sector SPDR",
+        "symbols": [
+          "XLC",
+          "XLE",
+          "XLF",
+          "XLI",
+          "XLK",
+          "XLP",
+          "XLU",
+          "XLV",
+          "XLY"
+        ],
+        "updated_at": "2026-08-13T13:10:16Z",
+        "url": "https://www.benzinga.com/etfs/sector-etfs/26/08/61173886/leading-and-lagging-sectors-august-13-2026"
+      },
+      {
+        "author": "RIPS",
+        "content": "",
+        "created_at": "2026-08-13T12:59:39Z",
+        "headline": "How To Trade SPY, QQQ, AAPL, MSFT, NVDA, GOOGL, META, And TSLA Using Technical Analysis",
+        "id": 61173233,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/AI-generated-image-of-Tesla-dealership.png?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/AI-generated-image-of-Tesla-dealership.png?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/AI-generated-image-of-Tesla-dealership.png?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "Good Morning Traders! \n\n\n\nToday\u2019s economic calendar brings us the final major inflation data of the week before Friday\u2019s University of Michigan sentiment report. At 8:30AM ET, markets will receive July PPI Final Demand,",
+        "symbols": [
+          "AAPL",
+          "GOOGL",
+          "META",
+          "MSFT",
+          "NVDA",
+          "QQQ",
+          "SPY",
+          "TSLA"
+        ],
+        "updated_at": "2026-08-13T12:59:39Z",
+        "url": "https://www.benzinga.com/Opinion/26/08/61173233/how-to-trade-spy-qqq-aapl-msft-nvda-googl-meta-and-tsla-using-technical-analysis-5"
+      },
+      {
+        "author": "Anusuya Lahiri",
+        "content": "",
+        "created_at": "2026-08-13T12:49:56Z",
+        "headline": "AMD\u2019s 2027 Server Revenue Outlook Is Already 20% Bigger Than the Entire 2025 Market",
+        "id": 61172863,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Jakarta-May-02-2024-Advanced-Micro-Devic.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Jakarta-May-02-2024-Advanced-Micro-Devic.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Jakarta-May-02-2024-Advanced-Micro-Devic.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "AMD details massive AI growth plans, targeting 80%+ server revenue growth in H2 2026 backed by major cloud commitments.",
+        "symbols": [
+          "AMD",
+          "ARKQ",
+          "ARM",
+          "META",
+          "MSFT",
+          "NVDA",
+          "ORCL",
+          "SOXX",
+          "TSM",
+          "USMD"
+        ],
+        "updated_at": "2026-08-13T12:49:56Z",
+        "url": "https://www.benzinga.com/markets/tech/26/08/61172863/amds-2027-server-revenue-outlook-is-already-20-bigger-than-the-entire-2025-market"
+      },
+      {
+        "author": "Radhika Anilkumar Nadig",
+        "content": "",
+        "created_at": "2026-08-13T12:21:01Z",
+        "headline": "Cisco Says Hardware Price Hikes Are \u2018Last Resort\u2019 as Memory Costs Rise: CSCO Stock Falls Over 6% (UPDATED)",
+        "id": 61165866,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Parallels-To-Cisco-During-The-Dot-Com-Bu.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Parallels-To-Cisco-During-The-Dot-Com-Bu.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Parallels-To-Cisco-During-The-Dot-Com-Bu.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "Cisco raised prices on parts of its hardware in fiscal 2026, boosting revenue, even as CFO Mark Patterson called the move &#34;a last resort.&#34;",
+        "symbols": [
+          "CRWV",
+          "CSCO",
+          "SKHY",
+          "SNDK"
+        ],
+        "updated_at": "2026-08-13T12:21:09Z",
+        "url": "https://www.benzinga.com/markets/earnings/26/08/61165866/cisco-cfo-calls-price-hikes-a-last-resort-as-rising-memory-costs-fuel-revenue-growth"
+      },
+      {
+        "author": "Stjepan Kalinic",
+        "content": "",
+        "created_at": "2026-08-13T11:06:47Z",
+        "headline": "\u2018Never Happened in History,\u2019 Ex-Bridgewater Exec Warns AI Market Is Priced to Perfection",
+        "id": 61169158,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Futuristic-Ai-Microchip-Processor-With-G.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Futuristic-Ai-Microchip-Processor-With-G.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Futuristic-Ai-Microchip-Processor-With-G.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "Former Bridgewater exec Bob Elliott warns the AI stock rally is an &#34;expectations mania&#34; built on unrealistic growth assumptions.",
+        "symbols": [
+          "AIQ",
+          "EWJ",
+          "EZU",
+          "GLD",
+          "GOOG",
+          "IAU",
+          "IBB",
+          "MSFT",
+          "NVDA",
+          "QQQ",
+          "SCHP",
+          "SMH",
+          "SOXX",
+          "TIP",
+          "VGK",
+          "XBI",
+          "XLK"
+        ],
+        "updated_at": "2026-08-13T11:08:20Z",
+        "url": "https://www.benzinga.com/markets/tech/26/08/61169158/never-happened-in-history-ex-bridgewater-exec-warns-ai-market-is-priced-to-perfection"
+      },
+      {
+        "author": "Snigdha Gairola",
+        "content": "",
+        "created_at": "2026-08-13T10:50:08Z",
+        "headline": "Kevin O\u2019Leary Says \u2018AI Isn\u2019t Here to Replace Great Entrepreneurs,\u2019 Calls Technology \u2018Leverage\u2019 for Businesses That Want to Win",
+        "id": 61168337,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Every-Sector-Leveraging-AI.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Every-Sector-Leveraging-AI.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Every-Sector-Leveraging-AI.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "O\u2019Leary says AI won\u2019t replace great entrepreneurs but warns businesses that fail to adopt it could lose their competitive edge to AI-powered rivals.",
+        "symbols": [
+          "JPM",
+          "META",
+          "NOW"
+        ],
+        "updated_at": "2026-08-13T10:50:08Z",
+        "url": "https://www.benzinga.com/markets/tech/26/08/61168337/kevin-oleary-says-ai-isnt-here-to-replace-great-entrepreneurs-calls-technology-leverage-for-businesses-that-want-to-win"
+      },
+      {
+        "author": "Benzinga Newsdesk",
+        "content": "",
+        "created_at": "2026-08-13T10:04:43Z",
+        "headline": "IBM Partners With OpenAI To Deploy AI At Scale Across Core Business Operations And Complex Workflows While Improving Cyber Defense",
+        "id": 61166846,
+        "images": [],
+        "source": "benzinga",
+        "summary": "",
+        "symbols": [
+          "IBM",
+          "MSFT"
+        ],
+        "updated_at": "2026-08-13T10:04:43Z",
+        "url": "https://www.benzinga.com/news/26/08/61166846/ibm-partners-openai-deploy-ai-scale-across-core-business-operations-and-complex-workflows-while-impr"
+      },
+      {
+        "author": "Badar Shaikh",
+        "content": "",
+        "created_at": "2026-08-13T10:00:07Z",
+        "headline": "Ford to Move Some Lincoln Models From China Into US by the End of the Decade Amid Trump Tariffs: Report",
+        "id": 61166565,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Ford.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Ford.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Ford.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "Ford moving production of some Lincoln models from China due to President Donald Trump administration&#39;s tariffs, CEO Jim Farley says.",
+        "symbols": [
+          "F"
+        ],
+        "updated_at": "2026-08-13T10:00:07Z",
+        "url": "https://www.benzinga.com/markets/tech/26/08/61166565/ford-to-move-some-lincoln-models-from-china-into-us-by-the-end-of-the-decade-amid-trump-tariffs-report"
+      },
+      {
+        "author": "Benzinga Insights",
+        "content": "",
+        "created_at": "2026-08-13T09:58:47Z",
+        "headline": "Insights Into Microsoft's Performance Versus Peers In Software Sector",
+        "id": 61166492,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2025/11/06/earnings_preview_7.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2025/11/06/earnings_preview_7.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2025/11/06/earnings_preview_7.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "In the ever-evolving and intensely competitive business landscape, conducting a thorough company analysis is of utmost importance for investors and industry followers. In this article, we will carry out an in-depth",
+        "symbols": [
+          "MSFT"
+        ],
+        "updated_at": "2026-08-13T09:58:47Z",
+        "url": "https://www.benzinga.com/news/26/08/61166492/insights-microsoft-s-performance-versus-peers-software-sector"
+      },
+      {
+        "author": "Namrata Sen",
+        "content": "",
+        "created_at": "2026-08-13T09:42:08Z",
+        "headline": "Oracle Weighs Another Round of Job Cuts This Month as AI Infrastructure Spending Drives Debt: Report",
+        "id": 61166275,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Konskie--Poland---September-07--2025-Ora.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Konskie--Poland---September-07--2025-Ora.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Konskie--Poland---September-07--2025-Ora.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "Oracle reportedly plans another round of job cuts as massive AI infrastructure spending adds to its growing debt burden.",
+        "symbols": [
+          "META",
+          "MSFT",
+          "ORCL"
+        ],
+        "updated_at": "2026-08-13T09:42:08Z",
+        "url": "https://www.benzinga.com/markets/tech/26/08/61166275/oracle-weighs-another-round-of-job-cuts-this-month-as-ai-infrastructure-spending-drives-debt-report"
+      },
+      {
+        "author": "Ananya Gairola",
+        "content": "",
+        "created_at": "2026-08-13T09:18:08Z",
+        "headline": "Jensen Huang Says Nvidia\u2019s 2020 A100 GPUs Can Stay \u2018Mission-Capable\u2019 Through 2029\u2014Here\u2019s Why It Matters for the AI Boom",
+        "id": 61166040,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Jensen-Huang-Nvidias-Founder--President-.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Jensen-Huang-Nvidias-Founder--President-.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Jensen-Huang-Nvidias-Founder--President-.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "Jensen Huang says Nvidia\u2019s A100 GPUs can remain profitable through 2029, challenging fears of rapid AI chip obsolescence.",
+        "symbols": [
+          "APO",
+          "BAM",
+          "BLK",
+          "BX",
+          "CRWV",
+          "GS",
+          "KKR",
+          "NVDA"
+        ],
+        "updated_at": "2026-08-13T09:18:08Z",
+        "url": "https://www.benzinga.com/markets/tech/26/08/61166040/jensen-huang-says-nvidias-2020-a100-gpus-can-stay-mission-capable-through-2029-heres-why-it-matters-for-the-ai-boom"
+      },
+      {
+        "author": "Avi Kapoor",
+        "content": "",
+        "created_at": "2026-08-13T09:06:43Z",
+        "headline": "Nasdaq Gains Over 100 Points Following Inflation Data: Investor Sentiment Edges Higher, Fear Index Remains in \u2018Greed\u2019 Zone",
+        "id": 61165920,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Fear-and-Greed.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Fear-and-Greed.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Fear-and-Greed.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "Index shows improvement in market sentiment, Nasdaq up 100 points on inflation data. NFIB and home sales rise.",
+        "symbols": [
+          "AIT",
+          "AMAT",
+          "CRWV",
+          "DDS",
+          "PFGC"
+        ],
+        "updated_at": "2026-08-13T09:06:43Z",
+        "url": "https://www.benzinga.com/markets/market-summary/26/08/61165920/nasdaq-gains-over-100-points-following-inflation-data-investor-sentiment-edges-higher-fear-index-remains-in-greed-zone"
+      },
+      {
+        "author": "Namrata Sen",
+        "content": "",
+        "created_at": "2026-08-13T08:22:03Z",
+        "headline": "Bill Gates\u2019 Daughter Under Fire Over Reported \u2018Cookie Stuffing\u2019 Scheme at Her E-Commerce Startup\u2014What Is It?",
+        "id": 61165673,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/New-York--Ny---June-8--2022-Bill-Gates-A.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/New-York--Ny---June-8--2022-Bill-Gates-A.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/New-York--Ny---June-8--2022-Bill-Gates-A.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "Billionaire Bill Gates&#39; daughter, Phoebe Gates and her business partner reportedly &#34;pushed for&#34; cookie stuffing in their e-commerce startup.",
+        "symbols": [
+          "GAP",
+          "MSFT",
+          "NKE"
+        ],
+        "updated_at": "2026-08-13T08:22:03Z",
+        "url": "https://www.benzinga.com/news/retail-sales/26/08/61165673/bill-gates-daughter-under-fire-over-reported-cookie-stuffing-scheme-at-her-e-commerce-startup-what-is-it"
+      },
+      {
+        "author": "Benzinga Newsdesk",
+        "content": "",
+        "created_at": "2026-08-13T07:56:41Z",
+        "headline": "Ford To Grow Lincoln Production In US Starting 2030, Phasing Out Vehicle Imports From China",
+        "id": 61165560,
+        "images": [],
+        "source": "benzinga",
+        "summary": "",
+        "symbols": [
+          "F",
+          "FXI",
+          "SPY"
+        ],
+        "updated_at": "2026-08-13T07:56:41Z",
+        "url": "https://www.benzinga.com/quote/SPY"
+      },
+      {
+        "author": "Rishabh Mishra",
+        "content": "",
+        "created_at": "2026-08-13T05:41:06Z",
+        "headline": "Stock Market: Will S&P 500 Open Up or Down Today?",
+        "id": 61164563,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Stock-S-And-P-500-Index-Fund-Symbol-Is-O.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Stock-S-And-P-500-Index-Fund-Symbol-Is-O.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/13/Stock-S-And-P-500-Index-Fund-Symbol-Is-O.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "Will the S&amp;P 500 open higher? Polymarket odds lean bullish as Wall Street digests cooling CPI data against the ongoing Middle East impasse.",
+        "symbols": [
+          "AMAT",
+          "BN",
+          "CRWV",
+          "JD",
+          "LITE",
+          "POLUSD",
+          "SMCI"
+        ],
+        "updated_at": "2026-08-13T05:41:06Z",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/08/61164563/stock-market-will-sp-500-open-up-or-down-today-15"
+      },
+      {
+        "author": "Chris Katje",
+        "content": "",
+        "created_at": "2026-08-12T21:12:14Z",
+        "headline": "Congressman Violates Stock Act: Reports 22 Trades After Deadline, Including Some Nearly Two Years Old",
+        "id": 61161946,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/12/Congressional-Trades.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/12/Congressional-Trades.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/12/Congressional-Trades.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "A member of Congress recently disclosed 32 stock trades, with many of the trades made more than 45 days ago.",
+        "symbols": [
+          "AAPL",
+          "AMZN",
+          "GOOGL",
+          "META",
+          "MSFT",
+          "MU",
+          "NVDA",
+          "PLTR"
+        ],
+        "updated_at": "2026-08-12T21:12:14Z",
+        "url": "https://www.benzinga.com/news/politics/26/08/61161946/congressman-violates-stock-act-reports-22-trades-after-deadline"
+      },
+      {
+        "author": "Daragh Thomas",
+        "content": "",
+        "created_at": "2026-08-12T19:33:45Z",
+        "headline": "Tesla, Palantir Fall as CPI Sends September Fed Hike Odds to 33%",
+        "id": 61156417,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/12/Inflation-Word-On-Wooden-Cube-With-With-.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/12/Inflation-Word-On-Wooden-Cube-With-With-.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/12/Inflation-Word-On-Wooden-Cube-With-With-.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "Tesla and Palantir fell after July CPI pushed September Fed hike odds below 42%, even as the report lifted the broader tech market.",
+        "symbols": [
+          "CRM",
+          "CRWV",
+          "MSFT",
+          "NBIS",
+          "NOW",
+          "PLTR",
+          "SMCI",
+          "TSLA",
+          "WDAY"
+        ],
+        "updated_at": "2026-08-12T19:33:45Z",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/08/61156417/tesla-palantir-july-cpi-fed-hike-odds"
+      },
+      {
+        "author": "Evette Mitkov",
+        "content": "",
+        "created_at": "2026-08-12T19:25:13Z",
+        "headline": "Microsoft Stock is Falling: What's Going On Today?",
+        "id": 61156185,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/12/In-This-Photo-The-Logo-Of-Microsoft-Is-D.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/12/In-This-Photo-The-Logo-Of-Microsoft-Is-D.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/12/In-This-Photo-The-Logo-Of-Microsoft-Is-D.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "Microsoft shares are pulling back Wednesday, giving back some ground after an extended run higher that followed its Q4 earnings report.",
+        "symbols": [
+          "MSFT"
+        ],
+        "updated_at": "2026-08-12T19:25:13Z",
+        "url": "https://www.benzinga.com/trading-ideas/movers/26/08/61156185/microsoft-stock-is-falling-whats-going-on-today"
+      },
+      {
+        "author": "Dmytro Spilka",
+        "content": "",
+        "created_at": "2026-08-12T18:45:52Z",
+        "headline": "Can The AI Adoption Boom Send S&P 500 To 9,000?",
+        "id": 61154819,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/12/AI.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/12/AI.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/12/AI.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "Even as the US benchmark ticks towards 8,000, the full potential of the artificial intelligence boom still appears to be undervalued on Wall Street.\u00a0\n\n\n\nAgainst the backdrop of exceptionally high levels of geopolitical",
+        "symbols": [
+          "AMZN",
+          "GOOG",
+          "META",
+          "MSFT"
+        ],
+        "updated_at": "2026-08-12T18:45:52Z",
+        "url": "https://www.benzinga.com/Opinion/26/08/61154819/can-the-ai-adoption-boom-send-sp500-to-9000"
+      },
+      {
+        "author": "Piero Cingari",
+        "content": "",
+        "created_at": "2026-08-12T17:46:01Z",
+        "headline": "QUICK SPARK: Micron Reclaims $1 Trillion Valuation on Broad AI Stock Rally",
+        "id": 61153003,
+        "images": [
+          {
+            "size": "large",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/12/Benzinga-Quick-Spark.jpg?width=2048&height=1536"
+          },
+          {
+            "size": "small",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/12/Benzinga-Quick-Spark.jpg?width=1024&height=768"
+          },
+          {
+            "size": "thumb",
+            "url": "https://cdn.benzinga.com/files/images/story/2026/08/12/Benzinga-Quick-Spark.jpg?width=250&height=187"
+          }
+        ],
+        "source": "benzinga",
+        "summary": "Micron stock jumped 6.5% to $924.66 Wednesday, pushing its market value back above $1 trillion as memory supply news lifted chip stocks worldwide.",
+        "symbols": [
+          "CRWV",
+          "DRAM",
+          "INTC",
+          "LITE",
+          "MU",
+          "SKHY",
+          "SSNLF"
+        ],
+        "updated_at": "2026-08-12T17:46:01Z",
+        "url": "https://www.benzinga.com/markets/tech/26/08/61153003/micron-stock-reclaims-1-trillion-market-cap-memory"
+      },
+      {
+        "author": "Benzinga Newsdesk",
+        "content": "",
+        "created_at": "2026-08-12T17:24:09Z",
+        "headline": "'Ottawa Weighs Proposal On Auto Tariffs As It Presses U.S. For Reprieve, Sources Say' - The Globe And Mail",
+        "id": 61152257,
+        "images": [],
+        "source": "benzinga",
+        "summary": "",
+        "symbols": [
+          "EWC",
+          "F",
+          "GM",
+          "SPY",
+          "STLA"
+        ],
+        "updated_at": "2026-08-12T17:24:09Z",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/08/61152257/ottawa-weighs-proposal-auto-tariffs-it-presses-u-s-reprieve-sources-say-globe-and-mail"
+      }
+    ]
+  },
+  "next_page_token": null
+}

@@ -1,0 +1,40 @@
+{
+  "top_story": {
+    "headline": "Cooler inflation print lifts futures as Cisco drags on the Nasdaq",
+    "subline": "S&P 500 futures ticked higher after a softer-than-expected CPI reading, though weak guidance from Cisco kept the Nasdaq's gains in check."
+  },
+  "market_summary": "Risk appetite is modestly constructive. The inflation data removed a near-term tail risk and SPY is holding above its 20-day average, but leadership is narrow and concentrated in AI infrastructure names rather than broadening out. VIXY is unremarkable on the day, which argues against reading the tape as either fearful or euphoric. Energy is the clear laggard, with XLE down while every other sector ETF in the snapshot is flat to higher.",
+  "candidates": [
+    {
+      "ticker": "IREN",
+      "catalyst": "Microsoft formally accepted the first data center under their $9.7B AI cloud agreement, converting a signed contract into recognized delivery and validating the pivot away from Bitcoin mining.",
+      "source": "Alpaca/Benzinga news wire"
+    },
+    {
+      "ticker": "CRWV",
+      "catalyst": "Barclays maintained Equal-Weight but raised its price target to $105; the stock is trading above that at ~$110.75 and up 2.9% on the day, so the sell side is chasing rather than leading.",
+      "source": "Alpaca/Benzinga news wire"
+    },
+    {
+      "ticker": "MSFT",
+      "catalyst": "Named counterparty on the IREN data center acceptance, which puts a concrete delivery milestone under the AI capex narrative rather than another announced-intent headline.",
+      "source": "Alpaca/Benzinga news wire"
+    },
+    {
+      "ticker": "NVDA",
+      "catalyst": "Appears alongside the IREN/Microsoft acceptance as the implied silicon supplier; incremental data center capacity coming online is direct demand confirmation.",
+      "source": "Alpaca/Benzinga news wire"
+    },
+    {
+      "ticker": "XLE",
+      "catalyst": "The only sector ETF red in today's snapshot, down 0.43% while crude headlines stay soft. Relevant as an existing holding under pressure rather than as a new idea.",
+      "source": "Alpaca market snapshot plus Google News RSS 'oil prices energy'"
+    },
+    {
+      "ticker": "GILD",
+      "catalyst": "Up 0.97% and extending a steady advance; the position is +6.4% against entry with no adverse news in today's FDA-approval or SEC-investigation feeds.",
+      "source": "Alpaca market snapshot plus Google News RSS 'FDA approval'"
+    }
+  ],
+  "upcoming_events": []
+}

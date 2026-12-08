@@ -1,0 +1,230 @@
+{
+  "session_id": "2026-12-04-open",
+  "weights": {
+    "attention": 0.25,
+    "breadth": 0.15,
+    "sentiment": 0.15,
+    "reddit": 0.08,
+    "insider": 0.15,
+    "congress": 0.05,
+    "screen": 0.1,
+    "analyst": 0.07
+  },
+  "stats": {
+    "tickers_seen": 2043,
+    "eligible": 1280,
+    "illiquid_dropped": 1
+  },
+  "rows": [
+    {
+      "ticker": "NVDA",
+      "score": 0.7113,
+      "price": 139.81,
+      "sentiment": -0.09,
+      "drivers": "attention,breadth,congress,screen,reddit,analyst"
+    },
+    {
+      "ticker": "SNDK",
+      "score": 0.6718,
+      "price": 97.82,
+      "sentiment": 0.44,
+      "drivers": "attention,reddit,breadth,screen,sentiment,analyst"
+    },
+    {
+      "ticker": "IONQ",
+      "score": 0.642,
+      "price": 33.95,
+      "sentiment": 0.48,
+      "drivers": "attention,breadth,sentiment,reddit,analyst,screen"
+    },
+    {
+      "ticker": "MU",
+      "score": 0.6322,
+      "price": 719.57,
+      "sentiment": 0.37,
+      "drivers": "attention,breadth,analyst,sentiment,congress"
+    },
+    {
+      "ticker": "META",
+      "score": 0.6223,
+      "price": 648.5,
+      "sentiment": 0.01,
+      "drivers": "attention,breadth,analyst,reddit,congress,sentiment"
+    },
+    {
+      "ticker": "MSTR",
+      "score": 0.6074,
+      "price": 69.47,
+      "sentiment": -0.33,
+      "drivers": "attention,breadth,analyst,screen"
+    },
+    {
+      "ticker": "PANW",
+      "score": 0.5953,
+      "price": 472.98,
+      "sentiment": 0.42,
+      "drivers": "attention,breadth,sentiment,analyst,reddit"
+    },
+    {
+      "ticker": "CRWD",
+      "score": 0.5836,
+      "price": 273.81,
+      "sentiment": 0.4,
+      "drivers": "attention,breadth,sentiment,analyst"
+    },
+    {
+      "ticker": "AMZN",
+      "score": 0.572,
+      "price": 258.15,
+      "sentiment": 0.1,
+      "drivers": "attention,breadth,analyst,sentiment"
+    },
+    {
+      "ticker": "SNOW",
+      "score": 0.5716,
+      "price": 295.12,
+      "sentiment": 0.21,
+      "drivers": "attention,breadth,analyst,sentiment"
+    },
+    {
+      "ticker": "HOOD",
+      "score": 0.571,
+      "price": 72.17,
+      "sentiment": -0.34,
+      "drivers": "breadth,insider,attention"
+    },
+    {
+      "ticker": "ANT",
+      "score": 0.5693,
+      "price": 123.59,
+      "sentiment": 0.61,
+      "drivers": "breadth,attention,screen,sentiment"
+    },
+    {
+      "ticker": "AVGO",
+      "score": 0.5683,
+      "price": 324.37,
+      "sentiment": 0.26,
+      "drivers": "attention,breadth,congress,sentiment,reddit"
+    },
+    {
+      "ticker": "MRVL",
+      "score": 0.5647,
+      "price": 152.08,
+      "sentiment": 0.18,
+      "drivers": "attention,breadth,analyst,congress,sentiment"
+    },
+    {
+      "ticker": "INTC",
+      "score": 0.5627,
+      "price": 58.7,
+      "sentiment": -0.08,
+      "drivers": "attention,breadth,reddit,screen"
+    },
+    {
+      "ticker": "GOOGL",
+      "score": 0.5596,
+      "price": 292.94,
+      "sentiment": 0.18,
+      "drivers": "breadth,congress,attention,sentiment"
+    },
+    {
+      "ticker": "RGTI",
+      "score": 0.5527,
+      "price": 11.65,
+      "sentiment": 0.47,
+      "drivers": "attention,breadth,sentiment"
+    },
+    {
+      "ticker": "QBTS",
+      "score": 0.5518,
+      "price": 10.52,
+      "sentiment": 0.39,
+      "drivers": "attention,breadth,sentiment,analyst"
+    },
+    {
+      "ticker": "SPCX",
+      "score": 0.5439,
+      "price": 136.13,
+      "sentiment": 0.09,
+      "drivers": "attention,reddit,analyst,sentiment,screen"
+    },
+    {
+      "ticker": "LLY",
+      "score": 0.5429,
+      "price": 1420.68,
+      "sentiment": 0.61,
+      "drivers": "attention,breadth,sentiment"
+    },
+    {
+      "ticker": "CRM",
+      "score": 0.5392,
+      "price": 189.13,
+      "sentiment": -0.14,
+      "drivers": "attention,breadth"
+    },
+    {
+      "ticker": "NET",
+      "score": 0.5385,
+      "price": 378.98,
+      "sentiment": 0.58,
+      "drivers": "attention,breadth,sentiment"
+    },
+    {
+      "ticker": "TSLA",
+      "score": 0.5306,
+      "price": 422.66,
+      "sentiment": 0.08,
+      "drivers": "attention,breadth,sentiment,reddit"
+    },
+    {
+      "ticker": "AI",
+      "score": 0.528,
+      "price": 7.08,
+      "sentiment": -0.61,
+      "drivers": "breadth,screen,attention"
+    },
+    {
+      "ticker": "DOCU",
+      "score": 0.5276,
+      "price": 92.84,
+      "sentiment": 0.35,
+      "drivers": "attention,breadth,sentiment"
+    },
+    {
+      "ticker": "ORCL",
+      "score": 0.5262,
+      "price": 100.62,
+      "sentiment": 0.05,
+      "drivers": "breadth,attention,reddit,sentiment"
+    },
+    {
+      "ticker": "IBM",
+      "score": 0.5251,
+      "price": 278.28,
+      "sentiment": 0.54,
+      "drivers": "breadth,attention,sentiment,reddit"
+    },
+    {
+      "ticker": "COST",
+      "score": 0.5229,
+      "price": 1106.45,
+      "sentiment": 0.35,
+      "drivers": "breadth,attention,sentiment,congress"
+    },
+    {
+      "ticker": "CRWV",
+      "score": 0.5208,
+      "price": 48.66,
+      "sentiment": 0.29,
+      "drivers": "attention,reddit,sentiment,breadth"
+    },
+    {
+      "ticker": "NVO",
+      "score": 0.5204,
+      "price": 41.94,
+      "sentiment": 0.61,
+      "drivers": "attention,breadth,sentiment"
+    }
+  ]
+}

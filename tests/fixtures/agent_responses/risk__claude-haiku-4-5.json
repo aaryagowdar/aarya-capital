@@ -1,0 +1,23 @@
+{
+  "regime": "neutral",
+  "verdicts": [
+    {
+      "ticker": "IREN",
+      "action": "downsize",
+      "adjusted_alloc": 4.0,
+      "reason": "The trade is acceptable but not at 6% of portfolio value. This is a new name with no established position, entered on a single-day 10% move, in a book whose AI-infrastructure exposure already spans CRWV, MSFT and XLK. Cutting the size to 4% keeps the idea alive while holding incremental theme risk to a level the book can absorb if the AI trade unwinds broadly."
+    },
+    {
+      "ticker": "XLE",
+      "action": "approve",
+      "adjusted_alloc": null,
+      "reason": "No risk objection to the exit. The position is 6.0% of portfolio value and roughly flat against entry, so realizing it neither crystallizes a loss nor materially changes drawdown exposure. Selling it does remove the book's only negatively-correlated sleeve, which is a diversification cost rather than a risk-limit breach, and it is noted for the Grader rather than blocked here."
+    },
+    {
+      "ticker": "MSFT",
+      "action": "veto",
+      "adjusted_alloc": null,
+      "reason": "Vetoed on concentration. MSFT is already $32,409 against a $108,205 portfolio, or 29.9% of value, which sits within a rounding error of the 30% post-trade position limit. Any buy of any size breaches it. This is a hard limit, not a judgment call, so the order should not reach Compliance at all."
+    }
+  ]
+}

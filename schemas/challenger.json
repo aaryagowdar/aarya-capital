@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "challenger.json",
+  "title": "Challenger rebuttals",
+  "description": "The Challenger sees the PROPOSALS ONLY plus market data - never the CIO's reasoning. Fresh-context verification beats self-critique (PLAN.md section 7 rule 4). A test asserts the rendered prompt contains no CIO thesis text.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["rebuttals"],
+  "properties": {
+    "rebuttals": {
+      "type": "array",
+      "description": "One per proposal. The Challenger does not propose alternatives - that boundary is stated in its prompt.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["ticker", "bear_case", "concern_level"],
+        "properties": {
+          "ticker": { "type": "string" },
+          "bear_case": {
+            "type": "string",
+            "description": "The strongest version of the case against this trade, in complete sentences. Attack the strongest reading of the proposal, not a strawman. Include what the proposal appears to have ignored and any relevant base rate."
+          },
+          "concern_level": {
+            "type": "integer",
+            "enum": [1, 2, 3, 4, 5],
+            "description": "1 = minor quibble, 5 = this trade looks like a mistake. Enum rather than a range - structured outputs do not support minimum/maximum."
+          }
+        }
+      }
+    }
+  }
+}

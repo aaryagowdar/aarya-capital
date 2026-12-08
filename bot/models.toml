@@ -1,0 +1,82 @@
+# Which backend answers for which agent. docs/DECISIONS.md D6 / C8.
+#
+# No API key is used anywhere in this table: `ollama` is the laptop's local
+# model and `claude-code` is the user's Claude subscription via `claude -p`.
+# Each chain is tried in order, one attempt per backend; the agent's failure
+# policy (CIO/Risk fail closed, staff fail open) applies only when the whole
+# chain has failed.
+#
+# `mode` (advisory agents only): off | shadow | live.
+#   shadow = runs and is recorded in the transcript, but its output is never
+#            shown to the CIO. New agents start here and are promoted only on
+#            measured evidence (tools/agent_scorecard.py, weekly).
+# CIO, Risk, Compliance and the Trader have no mode: they always run.
+
+[backends.local]
+type = "ollama"
+model = "local/qwen3.6-35b-a3b:latest"
+
+[backends.local_think]
+type = "ollama"
+model = "local/qwen3.6-35b-a3b:latest"
+think = true
+
+# Same model and num_ctx as `local` (so no reload), but released after 5
+# minutes: the collector runs every 30 minutes all day and must not pin 27 GB.
+[backends.local_brief]
+type = "ollama"
+model = "local/qwen3.6-35b-a3b:latest"
+keep_alive = "5m"
+
+[backends.sonnet]
+type = "claude-code"
+model = "sonnet"
+
+[backends.haiku]
+type = "claude-code"
+model = "haiku"
+
+[backends.opus]
+type = "claude-code"
+model = "opus"
+
+# The CIO is the firm's one real decision-maker, so it gets the strongest model
+# (owner's decision 2026-12-03, DECISIONS C14). Sonnet is the first fallback.
+[agents.cio_proposals]
+chain = ["opus", "sonnet", "local_think"]
+
+[agents.cio_orders]
+chain = ["opus", "sonnet", "local_think"]
+
+# Risk stays on Sonnet on purpose: the last check before Compliance should not
+# be the same model that wrote the trade.
+[agents.risk]
+chain = ["sonnet", "local_think"]
+
+[agents.challenger]
+# A different model family from the CIO: the point of the Challenger is an
+# independent read, and the same model reviewing itself shares its blind spots.
+chain = ["local_think", "haiku"]
+
+[agents.researcher]
+chain = ["local", "haiku"]
+
+[agents.grader]
+chain = ["local", "haiku"]
+
+[agents.ticker_analyst]
+chain = ["local"]
+mode = "shadow"
+
+[agents.sentiment]
+# bot/sentiment.py, run by the collector. Local only: if it fails, the
+# lexicon scores the batch - a headline tag is never worth a subscription call.
+chain = ["local_brief"]
+
+[agents.weekly_reviewer]
+chain = ["opus", "local_think"]
+
+# Pure-Python advisory agents: no model, so no chain - only the switch.
+[modes]
+regime = "shadow"   # bot/regime.py: risk_on / neutral / risk_off label
+monitor = "shadow"  # bot/monitor.py: intraday alerts; live = alerts enter the shared block

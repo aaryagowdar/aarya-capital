@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "grader.json",
+  "title": "Grader lessons and report cards",
+  "description": "Runs every close session - that is when outcomes exist. Ships in degraded mode (blotter plus transcripts only) until Phase 6 wires in theses.json outcomes. Grades from outcomes and the transcript, NEVER from the CIO's self-assessment. Never blocks a session.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["lessons", "report_cards", "grade_reasoning"],
+  "properties": {
+    "lessons": {
+      "type": "array",
+      "description": "May be empty. An honest empty list beats a manufactured lesson.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["summary", "why_it_mattered", "how_to_apply", "supersedes"],
+        "properties": {
+          "summary": { "type": "string", "description": "One line." },
+          "why_it_mattered": { "type": "string" },
+          "how_to_apply": { "type": "string", "description": "What a future session should do differently, concretely." },
+          "supersedes": {
+            "type": ["string", "null"],
+            "description": "The summary line of an existing lesson this replaces, or null if new. Update an existing lesson rather than writing a near-duplicate."
+          }
+        }
+      }
+    },
+    "report_cards": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cio", "challenger", "risk", "researcher"],
+      "properties": {
+        "cio": { "$ref": "#/$defs/grade" },
+        "challenger": { "$ref": "#/$defs/grade" },
+        "risk": { "$ref": "#/$defs/grade" },
+        "researcher": { "$ref": "#/$defs/grade" }
+      }
+    },
+    "grade_reasoning": {
+      "type": "string",
+      "description": "Why these grades, citing specific decisions and outcomes. Report losses plainly, without hedging."
+    }
+  },
+  "$defs": {
+    "grade": {
+      "type": "string",
+      "enum": ["A+", "A", "A-", "B+", "B", "B-", "C+", "C", "C-", "D+", "D", "D-", "F"]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cio_proposals.json",
+  "title": "CIO proposal memo",
+  "description": "Sent to output_config.format. NOTE: alloc_pct bounds are NOT enforced here - structured outputs do not support minimum/maximum. Compliance enforces the 20% per-trade and 30% position limits in Python (CLAUDE.md invariant 1).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "proposals",
+    "strategy_note"
+  ],
+  "properties": {
+    "proposals": {
+      "type": "array",
+      "description": "Up to 4. The cap is enforced by Compliance rule 6, not by this schema.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "action",
+          "ticker",
+          "alloc_pct",
+          "thesis",
+          "invalidation",
+          "conviction_1to10",
+          "sleeve",
+          "horizon"
+        ],
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "BUY",
+              "SELL"
+            ]
+          },
+          "ticker": {
+            "type": "string"
+          },
+          "alloc_pct": {
+            "type": "number",
+            "description": "On a BUY, percent of PORTFOLIO VALUE to commit; Compliance clamps anything above 20 to 20. On a SELL, percent of the EXISTING POSITION to close, so 100 exits it outright and anything at or above 99.5 is treated as a full exit. The two denominators are different and Compliance sizes on them - see the handbook."
+          },
+          "thesis": {
+            "type": "string",
+            "description": "Why this trade, in complete sentences, grounded in the tables and briefing above. Lead with the conclusion."
+          },
+          "invalidation": {
+            "type": "string",
+            "description": "The specific, checkable condition under which this thesis is wrong. Checked against reality at every close session once Phase 6 lands."
+          },
+          "conviction_1to10": {
+            "type": "integer",
+            "enum": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "description": "Enum rather than a numeric range because structured outputs do not support minimum/maximum."
+          },
+          "sleeve": {
+            "type": "string",
+            "enum": [
+              "core",
+              "dividend",
+              "safe",
+              "tactical",
+              "speculative"
+            ],
+            "description": "Which of the five sleeves this position belongs to. Compliance rule 8 reads it; untagged counts as tactical."
+          },
+          "horizon": {
+            "type": "string",
+            "enum": [
+              "weeks",
+              "months",
+              "years"
+            ],
+            "description": "How long the thesis needs to play out. Sets the review-by date: weeks +14 days, months +61, years +183."
+          }
+        }
+      }
+    },
+    "strategy_note": {
+      "type": "string",
+      "description": "One paragraph on how the book is positioned and why. Archived to the Notes worksheet."
+    }
+  }
+}

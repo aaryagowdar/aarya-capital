@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+/**
+ * Aarya Capital Terminal - "Bloomberg amber" palette.
+ *
+ * The rule that makes the whole thing readable: amber is the UI accent
+ * (section labels, keys, active toggles) and green/red are RESERVED for P&L.
+ * Nothing that is not a gain or a loss is ever allowed to be green or red, so
+ * a flash of colour in a table always means money.
+ *
+ * Agent hues power the Firm Chat. They are ordered so that no two agents who
+ * speak consecutively in a session (analyst -> researcher -> cio -> challenger
+ * -> risk -> cio -> compliance -> trader -> grader) sit within 60 degrees of
+ * each other, and none of them strays into the green or red the P&L owns.
+ */
+@theme {
+  --color-term-bg: #0a0a0b;
+  --color-term-panel: #121316;
+  --color-term-raised: #191b1f;
+  --color-term-border: #26282e;
+  --color-term-text: #e6e6e6;
+  --color-term-muted: #8b8f98;
+  --color-term-dim: #5c606a;
+  --color-term-accent: #f5a524;
+  --color-term-accent-dim: #7a5312;
+
+  --color-up: #22c55e;
+  --color-down: #ef4444;
+  --color-flat: #8b8f98;
+
+  --color-agent-analyst: #94a3b8;
+  --color-agent-researcher: #60a5fa;
+  --color-agent-cio: #f5a524;
+  --color-agent-challenger: #f472b6;
+  --color-agent-risk: #2dd4bf;
+  --color-agent-compliance: #a78bfa;
+  --color-agent-trader: #facc15;
+  --color-agent-grader: #e879f9;
+  --color-agent-scribe: #78716c;
+  --color-agent-regime: #84cc16;
+  --color-agent-ticker_analyst: #38bdf8;
+
+  --font-mono: "IBM Plex Mono", "JetBrains Mono", "SFMono-Regular", ui-monospace,
+    Menlo, Consolas, monospace;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-term-bg);
+  color: var(--color-term-text);
+  font-family: var(--font-sans);
+  /* Every number in this app is tabular: columns of prices that jitter as
+     digits change are the fastest way to make a terminal feel cheap. */
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Section labels: the small amber all-caps keys above every panel. */
+@utility term-label {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  line-height: 1rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-term-accent);
+}
+
+@utility term-panel {
+  background-color: var(--color-term-panel);
+  border: 1px solid var(--color-term-border);
+}
+
+/* Thin, dark, always-visible scrollbars - the blotter and the chat both
+   scroll, and an invisible overlay scrollbar hides that fact. */
+@utility term-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-term-border) transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

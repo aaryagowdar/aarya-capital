@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "transcript.json",
+  "title": "Session transcript",
+  "description": "One file per session under data/transcripts/. Written by the Scribe; rendered as the dashboard's Firm Chat. Internal file - full JSON Schema available.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["session_id", "date", "session", "mode", "status", "messages", "cost", "equity_snapshot"],
+  "properties": {
+    "session_id": { "type": "string", "description": "e.g. 2026-08-17-open" },
+    "date": { "type": "string", "format": "date" },
+    "session": { "type": "string", "enum": ["open", "close"] },
+    "mode": {
+      "type": "string",
+      "enum": ["live", "dry_run", "review_only"],
+      "description": "review_only means the run landed after the bell: Trader skipped, everything else ran."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["completed", "aborted_cio_failure", "aborted_risk_failure", "aborted_error"],
+      "description": "aborted_cio_failure and aborted_risk_failure are the two fail-closed paths; aborted_error is an unexpected exception, kept distinct so a crash in Compliance is never read as the CIO failing to decide. Scribe records an aborted session rather than dropping it."
+    },
+    "messages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["seq", "agent", "role", "timestamp", "body"],
+        "properties": {
+          "seq": { "type": "integer", "minimum": 0 },
+          "agent": {
+            "type": "string",
+            "enum": ["analyst", "researcher", "cio", "challenger", "risk", "compliance", "trader", "grader", "scribe", "regime", "ticker_analyst"]
+          },
+          "role": { "type": "string", "enum": ["briefing", "proposal", "rebuttal", "verdict", "orders", "ruling", "fill", "report_card", "note", "warning"] },
+          "timestamp": { "type": "string", "format": "date-time" },
+          "body": { "type": "string", "description": "Human-readable prose for the Firm Chat." },
+          "payload": { "description": "The raw JSON the agent emitted, if any. Expandable in the dashboard." },
+          "model": { "type": ["string", "null"], "description": "Model ID, or null for the pure-Python agents." }
+        }
+      }
+    },
+    "cost": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["total_usd", "per_call"],
+      "properties": {
+        "total_usd": { "type": "number", "minimum": 0 },
+        "per_call": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["agent", "model", "input_tokens", "output_tokens", "cache_creation_input_tokens", "cache_read_input_tokens", "usd"],
+            "properties": {
+              "agent": { "type": "string" },
+              "model": { "type": "string" },
+              "input_tokens": { "type": "integer", "minimum": 0 },
+              "output_tokens": { "type": "integer", "minimum": 0 },
+              "cache_creation_input_tokens": { "type": "integer", "minimum": 0 },
+              "cache_read_input_tokens": {
+                "type": "integer",
+                "minimum": 0,
+                "description": "Zero on the first call of each model tier is expected. Zero on the SECOND call of a tier means the cache is silently broken - see DECISIONS C1."
+              },
+              "usd": { "type": "number", "minimum": 0 }
+            }
+          }
+        }
+      }
+    },
+    "equity_snapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["portfolio_value", "cash", "cash_pct"],
+      "properties": {
+        "portfolio_value": { "type": "number" },
+        "cash": { "type": "number" },
+        "cash_pct": { "type": "number" }
+      }
+    }
+  }
+}

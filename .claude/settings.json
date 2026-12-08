@@ -1,0 +1,59 @@
+{
+  "env": {
+    "DRY_RUN": "1",
+    "PYTHONPATH": "."
+  },
+  "permissions": {
+    "allow": [
+      "Bash(pytest:*)",
+      "Bash(python -m pytest:*)",
+      "Bash(python -m bot.:*)",
+      "Bash(python -m tools.:*)",
+      "Bash(python -c:*)",
+      "Bash(python -m json.tool:*)",
+      "Bash(python -m venv:*)",
+      "Bash(python --version)",
+      "Bash(pip install -r requirements.txt)",
+      "Bash(pip install -r requirements-dev.txt)",
+      "Bash(pip list:*)",
+      "Bash(pip show:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git show:*)",
+      "Bash(git branch:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git checkout -b:*)",
+      "Bash(git switch:*)",
+      "Bash(git stash:*)",
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(head:*)",
+      "Bash(tail:*)",
+      "Bash(rg:*)",
+      "Bash(find:*)",
+      "Bash(npm ci)",
+      "Bash(npm install)",
+      "Bash(npm run build)",
+      "Bash(npm run test:*)",
+      "Bash(npx tsc --noEmit)",
+      "Bash(gh run list:*)",
+      "Bash(gh run view:*)",
+      "Bash(gh workflow list:*)"
+    ],
+    "deny": [
+      "Bash(git push:*)",
+      "Bash(git reset --hard:*)",
+      "Bash(git rebase:*)",
+      "Bash(gh secret:*)",
+      "Bash(gh repo edit:*)",
+      "Bash(gh workflow run:*)",
+      "Bash(python main.py)",
+      "Read(./.env)",
+      "Read(./service-account.json)",
+      "Write(./memory.json)",
+      "Edit(./memory.json)"
+    ]
+  }
+}

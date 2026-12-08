@@ -1,0 +1,38 @@
+{
+  "name": "aarya-capital-terminal",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Local-only terminal for Aarya Capital. Reads the repo's data/ directory from disk (DECISIONS D1/D2 - never hosted, never fetched over the network).",
+  "scripts": {
+    "gen:types": "node scripts/gen-types.mjs",
+    "dev": "npm run gen:types && vite",
+    "build": "npm run gen:types && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "snapshot": "npm run build && node scripts/snapshot.ts",
+    "test": "npm run gen:types && vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.11",
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^26.2.0",
+    "@types/react": "^19.1.9",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^5.0.0",
+    "axe-core": "^4.13.0",
+    "jsdom": "^26.1.0",
+    "json-schema-to-typescript": "^15.0.4",
+    "tailwindcss": "^4.1.11",
+    "typescript": "^5.8.3",
+    "vite": "^7.1.2",
+    "vitest": "^3.2.4"
+  }
+}

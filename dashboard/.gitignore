@@ -1,0 +1,6 @@
+node_modules/
+dist/
+
+# `npm run snapshot` inlines the whole of data/ - the trade record DECISIONS D1
+# keeps private - into one HTML file. Never commit one.
+snapshot/

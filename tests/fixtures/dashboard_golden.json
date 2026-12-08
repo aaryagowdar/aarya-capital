@@ -1,0 +1,653 @@
+{
+  "generated_at": "2026-08-20T19:24:55Z",
+  "session_id": "2026-08-20-close",
+  "top_story": {
+    "headline": "Oil Surges Past Four-Week High as Iran Ceasefire Collapses",
+    "subline": "Energy leads a narrow tape while semiconductors give back the week of gains; the book stays concentrated in five names."
+  },
+  "equity": {
+    "portfolio_value": 107283.51,
+    "cash_pct": 4.39,
+    "series": {
+      "1D": [
+        {
+          "t": "2026-08-20T13:30:00Z",
+          "v": 107017.59
+        },
+        {
+          "t": "2026-08-20T14:00:00Z",
+          "v": 106974.78
+        },
+        {
+          "t": "2026-08-20T14:30:00Z",
+          "v": 107167.33
+        },
+        {
+          "t": "2026-08-20T15:00:00Z",
+          "v": 107038.73
+        },
+        {
+          "t": "2026-08-20T15:30:00Z",
+          "v": 107113.66
+        },
+        {
+          "t": "2026-08-20T16:00:00Z",
+          "v": 107338.6
+        },
+        {
+          "t": "2026-08-20T16:30:00Z",
+          "v": 107166.86
+        },
+        {
+          "t": "2026-08-20T17:00:00Z",
+          "v": 107263.31
+        },
+        {
+          "t": "2026-08-20T17:30:00Z",
+          "v": 107381.3
+        },
+        {
+          "t": "2026-08-20T18:00:00Z",
+          "v": 107338.35
+        },
+        {
+          "t": "2026-08-20T18:30:00Z",
+          "v": 107531.56
+        },
+        {
+          "t": "2026-08-20T19:00:00Z",
+          "v": 107402.52
+        },
+        {
+          "t": "2026-08-20T19:30:00Z",
+          "v": 107477.7
+        }
+      ],
+      "1W": [
+        {
+          "t": "2026-08-13T13:35:00Z",
+          "v": 105215.61
+        },
+        {
+          "t": "2026-08-14T01:35:00Z",
+          "v": 105173.52
+        },
+        {
+          "t": "2026-08-14T13:35:00Z",
+          "v": 105362.83
+        },
+        {
+          "t": "2026-08-15T01:35:00Z",
+          "v": 105236.39
+        },
+        {
+          "t": "2026-08-15T13:35:00Z",
+          "v": 105310.06
+        },
+        {
+          "t": "2026-08-16T01:35:00Z",
+          "v": 105531.21
+        },
+        {
+          "t": "2026-08-16T13:35:00Z",
+          "v": 105362.36
+        },
+        {
+          "t": "2026-08-17T01:35:00Z",
+          "v": 105457.19
+        },
+        {
+          "t": "2026-08-17T13:35:00Z",
+          "v": 105573.19
+        },
+        {
+          "t": "2026-08-18T01:35:00Z",
+          "v": 105530.96
+        }
+      ],
+      "1M": [
+        {
+          "t": "2026-07-21T13:35:00Z",
+          "v": 101361.38
+        },
+        {
+          "t": "2026-07-22T13:35:00Z",
+          "v": 101320.84
+        },
+        {
+          "t": "2026-07-23T13:35:00Z",
+          "v": 101503.22
+        },
+        {
+          "t": "2026-07-24T13:35:00Z",
+          "v": 101381.42
+        },
+        {
+          "t": "2026-07-25T13:35:00Z",
+          "v": 101452.39
+        },
+        {
+          "t": "2026-07-26T13:35:00Z",
+          "v": 101665.44
+        },
+        {
+          "t": "2026-07-27T13:35:00Z",
+          "v": 101502.78
+        },
+        {
+          "t": "2026-07-28T13:35:00Z",
+          "v": 101594.13
+        },
+        {
+          "t": "2026-07-29T13:35:00Z",
+          "v": 101705.88
+        },
+        {
+          "t": "2026-07-30T13:35:00Z",
+          "v": 101665.2
+        },
+        {
+          "t": "2026-07-31T13:35:00Z",
+          "v": 101848.2
+        },
+        {
+          "t": "2026-08-01T13:35:00Z",
+          "v": 101725.98
+        },
+        {
+          "t": "2026-08-02T13:35:00Z",
+          "v": 101797.19
+        },
+        {
+          "t": "2026-08-03T13:35:00Z",
+          "v": 102010.96
+        },
+        {
+          "t": "2026-08-04T13:35:00Z",
+          "v": 101847.74
+        },
+        {
+          "t": "2026-08-05T13:35:00Z",
+          "v": 101939.4
+        },
+        {
+          "t": "2026-08-06T13:35:00Z",
+          "v": 102051.53
+        },
+        {
+          "t": "2026-08-07T13:35:00Z",
+          "v": 102010.71
+        },
+        {
+          "t": "2026-08-08T13:35:00Z",
+          "v": 102194.33
+        },
+        {
+          "t": "2026-08-09T13:35:00Z",
+          "v": 102071.7
+        },
+        {
+          "t": "2026-08-10T13:35:00Z",
+          "v": 102143.15
+        },
+        {
+          "t": "2026-08-11T13:35:00Z",
+          "v": 102357.65
+        }
+      ],
+      "1Y": [
+        {
+          "t": "2025-08-20T13:35:00Z",
+          "v": 92601.75
+        },
+        {
+          "t": "2025-09-19T13:35:00Z",
+          "v": 92564.71
+        },
+        {
+          "t": "2025-10-19T13:35:00Z",
+          "v": 92731.33
+        },
+        {
+          "t": "2025-11-18T13:35:00Z",
+          "v": 92620.05
+        },
+        {
+          "t": "2025-12-18T13:35:00Z",
+          "v": 92684.88
+        },
+        {
+          "t": "2026-01-17T13:35:00Z",
+          "v": 92879.52
+        },
+        {
+          "t": "2026-02-16T13:35:00Z",
+          "v": 92730.91
+        },
+        {
+          "t": "2026-03-18T13:35:00Z",
+          "v": 92814.37
+        },
+        {
+          "t": "2026-04-17T13:35:00Z",
+          "v": 92916.47
+        },
+        {
+          "t": "2026-05-17T13:35:00Z",
+          "v": 92879.3
+        },
+        {
+          "t": "2026-06-16T13:35:00Z",
+          "v": 93046.48
+        },
+        {
+          "t": "2026-07-16T13:35:00Z",
+          "v": 92934.82
+        }
+      ]
+    }
+  },
+  "holdings": [
+    {
+      "ticker": "GILD",
+      "qty": 201.0,
+      "avg_entry_price": 129.61,
+      "price": 144.92,
+      "day_pct": -1.78,
+      "unrealized_pl_pct": 11.81,
+      "weight_pct": 27.16
+    },
+    {
+      "ticker": "JPM",
+      "qty": 68.0,
+      "avg_entry_price": 331.04,
+      "price": 342.15,
+      "day_pct": 0.42,
+      "unrealized_pl_pct": 3.36,
+      "weight_pct": 21.69
+    },
+    {
+      "ticker": "MSFT",
+      "qty": 46.0,
+      "avg_entry_price": 559.12,
+      "price": 571.4,
+      "day_pct": -0.31,
+      "unrealized_pl_pct": 2.2,
+      "weight_pct": 24.5
+    },
+    {
+      "ticker": "XLE",
+      "qty": 83.0,
+      "avg_entry_price": 62.0,
+      "price": 64.18,
+      "day_pct": 2.11,
+      "unrealized_pl_pct": 3.52,
+      "weight_pct": 4.97
+    },
+    {
+      "ticker": "TSM",
+      "qty": 9.0,
+      "avg_entry_price": 248.3,
+      "price": 244.05,
+      "day_pct": -1.94,
+      "unrealized_pl_pct": -1.71,
+      "weight_pct": 2.05
+    }
+  ],
+  "indices": [
+    {
+      "ticker": "SPY",
+      "price": 763.58,
+      "day_pct": -0.71
+    },
+    {
+      "ticker": "QQQ",
+      "price": 682.11,
+      "day_pct": -1.12
+    },
+    {
+      "ticker": "DIA",
+      "price": 494.03,
+      "day_pct": 0.18
+    },
+    {
+      "ticker": "IWM",
+      "price": 262.44,
+      "day_pct": -0.44
+    },
+    {
+      "ticker": "VIXY",
+      "price": 41.77,
+      "day_pct": 4.86
+    },
+    {
+      "ticker": "TLT",
+      "price": 89.12,
+      "day_pct": 0.33
+    },
+    {
+      "ticker": "GLD",
+      "price": 372.9,
+      "day_pct": 0.61
+    },
+    {
+      "ticker": "USO",
+      "price": 88.45,
+      "day_pct": 2.74
+    }
+  ],
+  "recent_trades": [
+    {
+      "date": "2026-07-13",
+      "session": "open",
+      "ticker": "JPM",
+      "action": "BUY",
+      "qty": 35,
+      "intended_price": 333.8,
+      "fill_price": null,
+      "slippage_pct": null,
+      "conviction": null,
+      "thesis": "Big bank earnings momentum.",
+      "realized_pl_pct": null
+    },
+    {
+      "date": "2026-08-05",
+      "session": "close",
+      "ticker": "MSFT",
+      "action": "BUY",
+      "qty": 46,
+      "intended_price": 559.12,
+      "fill_price": 559.4,
+      "slippage_pct": 0.05,
+      "conviction": 8,
+      "thesis": "Azure reacceleration is not in the multiple yet.",
+      "realized_pl_pct": null
+    },
+    {
+      "date": "2026-08-13",
+      "session": "open",
+      "ticker": "GILD",
+      "action": "BUY",
+      "qty": 201,
+      "intended_price": 129.61,
+      "fill_price": 129.55,
+      "slippage_pct": -0.05,
+      "conviction": 9,
+      "thesis": "Oncology readout is a binary the market has priced as a coin flip.",
+      "realized_pl_pct": null
+    },
+    {
+      "date": "2026-08-14",
+      "session": "close",
+      "ticker": "NVDA",
+      "action": "SELL",
+      "qty": 12,
+      "intended_price": 188.4,
+      "fill_price": 188.02,
+      "slippage_pct": -0.2,
+      "conviction": 6,
+      "thesis": "Trim into strength; weight breached 30% post-move.",
+      "realized_pl_pct": 12.3
+    },
+    {
+      "date": "2026-08-17",
+      "session": "open",
+      "ticker": "XLE",
+      "action": "BUY",
+      "qty": 40,
+      "intended_price": 61.2,
+      "fill_price": 61.33,
+      "slippage_pct": 0.21,
+      "conviction": 7,
+      "thesis": "Crude backwardation plus a collapsing ceasefire.",
+      "realized_pl_pct": null
+    },
+    {
+      "date": "2026-08-19",
+      "session": "close",
+      "ticker": "MSFT",
+      "action": "SELL",
+      "qty": 8,
+      "intended_price": 566.1,
+      "fill_price": 565.44,
+      "slippage_pct": -0.12,
+      "conviction": 5,
+      "thesis": "Raise cash ahead of CPI.",
+      "realized_pl_pct": 1.14
+    },
+    {
+      "date": "2026-08-19",
+      "session": "close",
+      "ticker": "JPM",
+      "action": "SELL",
+      "qty": 16,
+      "intended_price": 340.02,
+      "fill_price": 339.88,
+      "slippage_pct": -0.04,
+      "conviction": 5,
+      "thesis": "Weight trim, thesis intact.",
+      "realized_pl_pct": 2.67
+    },
+    {
+      "date": "2026-08-19",
+      "session": "close",
+      "ticker": "XLE",
+      "action": "BUY",
+      "qty": 43,
+      "intended_price": 62.55,
+      "fill_price": 62.61,
+      "slippage_pct": 0.1,
+      "conviction": 7,
+      "thesis": "Add on the energy break-out.",
+      "realized_pl_pct": null
+    },
+    {
+      "date": "2026-08-20",
+      "session": "open",
+      "ticker": "JPM",
+      "action": "SELL",
+      "qty": 16,
+      "intended_price": 341.7,
+      "fill_price": 341.55,
+      "slippage_pct": -0.04,
+      "conviction": 4,
+      "thesis": "Risk downsized the add; take the other side.",
+      "realized_pl_pct": 3.17
+    },
+    {
+      "date": "2026-08-20",
+      "session": "open",
+      "ticker": "XLE",
+      "action": "BUY",
+      "qty": 83,
+      "intended_price": 62.0,
+      "fill_price": 62.08,
+      "slippage_pct": 0.13,
+      "conviction": 8,
+      "thesis": "Energy is the only sector with a live catalyst.",
+      "realized_pl_pct": null
+    },
+    {
+      "date": "2026-08-20",
+      "session": "open",
+      "ticker": "TSM",
+      "action": "BUY",
+      "qty": 9,
+      "intended_price": 248.3,
+      "fill_price": null,
+      "slippage_pct": null,
+      "conviction": 6,
+      "thesis": "Foundry pricing power; small starter.",
+      "realized_pl_pct": null
+    },
+    {
+      "date": "2026-08-20",
+      "session": "close",
+      "ticker": "GILD",
+      "action": "SELL",
+      "qty": 20,
+      "intended_price": 145.1,
+      "fill_price": 144.92,
+      "slippage_pct": -0.12,
+      "conviction": 6,
+      "thesis": "Weight breached 30% post-trade; Compliance clamped.",
+      "realized_pl_pct": 11.81
+    }
+  ],
+  "agents": [
+    {
+      "name": "analyst",
+      "model": null,
+      "grade": null,
+      "last_utterance": "Tables built: 5 position(s), $107,283.51 portfolio value, 4.4% cash, unrealized P/L +8.67%.",
+      "badges": [
+        "5 positions"
+      ]
+    },
+    {
+      "name": "researcher",
+      "model": "claude-haiku-4-5",
+      "grade": "B+",
+      "last_utterance": "Oil Surges Past Four-Week High as Iran Ceasefire Collapses",
+      "badges": [
+        "6 ideas"
+      ]
+    },
+    {
+      "name": "cio",
+      "model": "claude-sonnet-5",
+      "grade": "B",
+      "last_utterance": "No trades this session: the book is already well-diversified across five names and three-plus sectors.",
+      "badges": [
+        "0 orders"
+      ]
+    },
+    {
+      "name": "challenger",
+      "model": "claude-haiku-4-5",
+      "grade": "A-",
+      "last_utterance": "3 rebuttal(s) filed; the strongest objection is to XLE at concern level 4.",
+      "badges": [
+        "3 rebuttals"
+      ]
+    },
+    {
+      "name": "risk",
+      "model": "claude-haiku-4-5",
+      "grade": "B",
+      "last_utterance": "Regime neutral: 2 approved, 1 downsized, 0 vetoed.",
+      "badges": [
+        "DOWNSIZED"
+      ]
+    },
+    {
+      "name": "compliance",
+      "model": null,
+      "grade": null,
+      "last_utterance": "3 order(s) approved, 1 denied (4 max per session).",
+      "badges": [
+        "DENIED"
+      ]
+    },
+    {
+      "name": "trader",
+      "model": null,
+      "grade": null,
+      "last_utterance": "3 order(s) placed, 2 filled within the poll window: SELL 16 JPM, BUY 83 XLE.",
+      "badges": [
+        "1 unfilled"
+      ]
+    },
+    {
+      "name": "grader",
+      "model": "claude-haiku-4-5",
+      "grade": "B",
+      "last_utterance": "Report cards issued for 5 seats; one lesson recorded.",
+      "badges": []
+    },
+    {
+      "name": "scribe",
+      "model": null,
+      "grade": null,
+      "last_utterance": "Transcript, dashboard and archive written.",
+      "badges": []
+    }
+  ],
+  "verdicts": {
+    "compliance": [
+      {
+        "ticker": "XLE",
+        "approved": true,
+        "rule_cited": null,
+        "detail": "Within all limits: 4.8% of the book, 5.0% post-trade weight."
+      },
+      {
+        "ticker": "GILD",
+        "approved": true,
+        "rule_cited": 2,
+        "detail": "Requested 31.0% of the book; clamped to the 20% per-trade cap."
+      },
+      {
+        "ticker": "ZZZZ",
+        "approved": false,
+        "rule_cited": 4,
+        "detail": "ZZZZ is not a tradable US equity."
+      }
+    ],
+    "risk": [
+      {
+        "ticker": "XLE",
+        "action": "approve",
+        "reason": "Energy exposure remains under 10% of the book in a neutral regime."
+      },
+      {
+        "ticker": "JPM",
+        "action": "downsize",
+        "reason": "Financials already 21.7%; accept half the requested add, no more."
+      },
+      {
+        "ticker": "TSM",
+        "action": "veto",
+        "reason": "Third semiconductor entry inside a week with VIXY up 4.9%."
+      }
+    ]
+  },
+  "performance": {
+    "win_rate": 70.59,
+    "profit_factor": 2.41,
+    "max_drawdown_pct": -0.88,
+    "realized_pl_usd": 1284.66,
+    "api_cost_month_usd": 1.084
+  },
+  "lessons": [
+    {
+      "date": "2026-08-19",
+      "summary": "Adding to a winner on the same day Risk downsized the original add is a sizing argument the firm keeps losing; wait a session."
+    },
+    {
+      "date": "2026-08-17",
+      "summary": "Energy catalysts priced in within one session - the second add captured a third of the first one of moves."
+    },
+    {
+      "date": "2026-08-14",
+      "summary": "Trimming on a weight breach rather than on the thesis produced the best realized trade of the month. Keep the rule mechanical."
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-08-24",
+      "name": "NVDA earnings",
+      "impact": "high"
+    },
+    {
+      "date": "2026-08-27",
+      "name": "US Q2 GDP, second estimate",
+      "impact": "medium"
+    },
+    {
+      "date": "2026-09-01",
+      "name": "ISM manufacturing PMI",
+      "impact": "low"
+    }
+  ]
+}

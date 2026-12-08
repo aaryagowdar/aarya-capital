@@ -1,0 +1,32 @@
+{
+  "core": {
+    "max_pct": 50.0,
+    "min_pct": 30.0,
+    "target_pct": 40.0,
+    "why": "Owner's starting split: broad index ETFs and quality large caps held for compounding."
+  },
+  "dividend": {
+    "max_pct": 30.0,
+    "min_pct": 10.0,
+    "target_pct": 20.0,
+    "why": "Owner's starting split: dividend payers, dividends reinvested."
+  },
+  "safe": {
+    "max_pct": 25.0,
+    "min_pct": 5.0,
+    "target_pct": 15.0,
+    "why": "Owner's starting split: T-bill ETFs - yield and dry powder, not idle cash."
+  },
+  "speculative": {
+    "max_pct": 20.0,
+    "min_pct": 0.0,
+    "target_pct": 10.0,
+    "why": "Owner's starting split: a few high-risk, high-reward bets."
+  },
+  "tactical": {
+    "max_pct": 25.0,
+    "min_pct": 5.0,
+    "target_pct": 15.0,
+    "why": "Owner's starting split: catalyst- and news-driven trades."
+  }
+}

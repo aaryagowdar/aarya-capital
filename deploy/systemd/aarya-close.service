@@ -1,0 +1,12 @@
+[Unit]
+Description=Aarya Capital - close meeting
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=%h/.config/aarya-capital/env
+ExecStart=%REPO%/deploy/run_session.sh close
+TimeoutStartSec=45min
+Nice=5
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin

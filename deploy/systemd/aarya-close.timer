@@ -1,0 +1,13 @@
+[Unit]
+Description=Aarya Capital - close meeting (schedule)
+
+[Timer]
+# New York wall-clock time: systemd applies DST itself, so the old
+# EDT/EST double-cron and its offset check are gone.
+OnCalendar=Mon..Fri 15:00 America/New_York
+Persistent=true
+WakeSystem=true
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

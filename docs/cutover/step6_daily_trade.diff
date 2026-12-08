@@ -1,0 +1,38 @@
+STEP 6 OF THE PHASE 5 CUTOVER — PREPARED, NOT APPLIED.
+
+Removes v2's `schedule:` block. `workflow_dispatch` stays, so v2 remains
+manually runnable for 30 days as the rollback path (protocol step 7 keeps
+main.py and memory.json in the tree unreferenced — this keeps them *reachable*).
+
+Apply this in the SAME COMMIT as step6_trade_v3.yml. Verify afterwards:
+
+    rg -n "cron:" .github/workflows/
+    -> exactly four lines, all in trade_v3.yml
+
+--- a/.github/workflows/daily_trade.yml
++++ b/.github/workflows/daily_trade.yml
+@@ -1,14 +1,12 @@
+-name: AI Paper Trade (Open + Close)
++name: AI Paper Trade v2 (RETIRED — manual only)
++
++# Retired at the Phase 5 cutover. v3 owns the schedule; this file keeps
++# `workflow_dispatch` so v2 stays one click away as the rollback path.
++# Do not re-add a `schedule:` block here without removing v3's in the same
++# commit — the shared `concurrency: trading-bot` group serializes two
++# scheduled sessions, it does not prevent them.
+
+ on:
+-  schedule:
+-    # GitHub Actions cron is always UTC and does NOT adjust for DST.
+-    # OPEN session:  13:35 UTC = 9:35 AM EDT (summer) / 8:35 AM EST (winter*)
+-    - cron: "35 13 * * 1-5"
+-    # CLOSE session: 19:30 UTC = 3:30 PM EDT (summer) / 2:30 PM EST (winter)
+-    - cron: "30 19 * * 1-5"
+-    # *In winter the 13:35 run fires before the 9:30 ET bell; the bot's
+-    #  market-clock check makes it exit safely. If you want a guaranteed
+-    #  winter open-run, add "35 14 * * 1-5" as a third schedule.
+-  workflow_dispatch: {}   # manual "Run workflow" button for testing
++  workflow_dispatch: {}   # rollback path only; no schedule
+
+ permissions:
+   contents: write         # needed so the workflow can commit memory.json back

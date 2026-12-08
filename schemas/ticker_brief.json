@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ticker_brief.json",
+  "title": "Ticker Analyst brief",
+  "description": "One ticker, one call. Structured-output constraints apply: no numeric bounds, additionalProperties false on every object. Ranges are enums.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["ticker", "sentiment", "confidence", "horizon", "catalysts", "risks", "summary"],
+  "properties": {
+    "ticker": { "type": "string" },
+    "sentiment": {
+      "type": "integer",
+      "enum": [-2, -1, 0, 1, 2],
+      "description": "Expected direction of the stock over the horizon, from the evidence given: -2 clearly negative, 0 no edge, 2 clearly positive."
+    },
+    "confidence": {
+      "type": "integer",
+      "enum": [1, 2, 3, 4, 5],
+      "description": "How much the evidence supports the sentiment. 1 = little or no relevant evidence."
+    },
+    "horizon": { "type": "string", "enum": ["days", "weeks", "months"] },
+    "catalysts": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Specific supportive items from the evidence. May be empty."
+    },
+    "risks": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Specific adverse items from the evidence. May be empty."
+    },
+    "summary": { "type": "string", "description": "One or two plain sentences." }
+  }
+}

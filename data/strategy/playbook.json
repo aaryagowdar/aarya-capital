@@ -1,0 +1,123 @@
+{
+  "allocation": {
+    "core": {
+      "max_pct": 50.0,
+      "min_pct": 30.0,
+      "target_pct": 40.0,
+      "why": "Kept at the owner's 40%. The data is insufficient (one position) and core is under target at 24.3%, so it fills from SGOV in 4-8% steps with a second holding beside SPY."
+    },
+    "dividend": {
+      "max_pct": 30.0,
+      "min_pct": 10.0,
+      "target_pct": 20.0,
+      "why": "Kept at 20%. At 12.9% it is a single name (JNJ) that has just cut guidance. The fix is adding one or two dividend payers in other sectors, not changing the target."
+    },
+    "safe": {
+      "max_pct": 25.0,
+      "min_pct": 5.0,
+      "target_pct": 15.0,
+      "why": "Kept at 15%. Safe is at about 23% because it absorbed idle cash, which is correct. It is the funding source for core, dividend and speculative buys and should drift back toward 15%."
+    },
+    "speculative": {
+      "max_pct": 20.0,
+      "min_pct": 0.0,
+      "target_pct": 10.0,
+      "why": "Kept at 10% but filled slowly: at most two 2-4% positions this week under strict radar and catalyst rules, because no radar call has been graded yet."
+    },
+    "tactical": {
+      "max_pct": 25.0,
+      "min_pct": 5.0,
+      "target_pct": 15.0,
+      "why": "Kept at 15%. It is above its 25% ceiling at about 32.5%, so no new tactical buys until it is back inside band through trims on strength and exits on broken floors."
+    }
+  },
+  "author": "claude-code:opus",
+  "avoid": [
+    "Holding any position below its written floor past the close session where the floor fired, unless that session writes a checkable reason with a review date.",
+    "New buys in names whose radar score comes mainly from attention and Reddit, or whose sentiment is negative, for example MSTR (sentiment -0.33, death cross) and HOOD (sentiment -0.34).",
+    "Newly listed names without 20 trading days of quant history, for example ANT, until they have a full quant row.",
+    "Adding to healthcare (GILD plus JNJ, about 30%) or energy (XLE, about 15%). No single theme may exceed 35% of the book.",
+    "Buying into a binary event (FDA decision, earnings) after the stock has already moved more than 5% on the news.",
+    "Splitting one idea across sessions to build a position larger than its conviction tier allows."
+  ],
+  "changes": [
+    {
+      "change": "Fired-floor rule. At each close every position is checked against its floor. A fired floor is sold at that close unless the memo writes a checkable reason to hold and a review date no more than 5 sessions out. Floors are raised to entry once a position is up 20%.",
+      "reason": "CEG, TSM and JPM were held weeks to months below their floors and closed at -13.4%, -11.9% and -7.1%. MSFT gave back most of a +26% gain before its distant floor fired."
+    },
+    {
+      "change": "Fund the under-target sleeves from SGOV. Buy dividend and core names (not only SPY) at 4-8% per session, and diversify core with at most one non-SPY holding. Idle cash stays at or below the 3% buffer at every close.",
+      "reason": "Safe is at about 23% against a 15% target. Dividend (12.9% vs 20%) and core (24.3% vs 40%) are under target, and each is a single ticker. The 12-04 lesson warns against filling core with SPY alone."
+    },
+    {
+      "change": "Open the speculative sleeve under strict entry rules: at most two positions of 2-4% each, radar score of at least 0.55 with sentiment and analyst among the drivers, sentiment of +0.2 or higher, two independent catalyst reports, and a -15% stop.",
+      "reason": "Speculative is at 0% against a 10% target, so the aggressive-growth mandate is unfilled. The radar has 40 pending calls and no graded record yet, so the sleeve starts small and tests the radar with little money at risk."
+    },
+    {
+      "change": "Freeze new tactical buys while tactical is above its 25% ceiling, and cap any one theme at 35% of the book. Bring tactical back into band through GILD trims on strength and XLE exits on floor or thesis, not through retagging.",
+      "reason": "Tactical is about 32.5% (GILD plus XLE). Healthcare is about 30% across GILD and JNJ. The firm's August history of 48-53% in tech is the failure this cap prevents."
+    }
+  ],
+  "entry_rules": [
+    "Every BUY needs its own row in the Analyst's quant table, and the memo cites only figures from that row or the market snapshot.",
+    "Every BUY writes a price floor the quant table can check. For weeks-horizon positions the floor sits no more than 8% below entry. For months and years it sits no more than 15% below. The thesis names its horizon.",
+    "A speculative BUY needs all of the following: radar score of at least 0.55, at least four radar drivers including both sentiment and analyst, sentiment of +0.2 or higher, a named company-specific catalyst reported by at least two independent outlets, and size of 2-4% of the book.",
+    "Tactical BUYs need a catalyst that is not already in the price (day move under 5%) and size 5-8%. No tactical BUY while tactical is above 25%.",
+    "Core and dividend BUYs are sized 4-8% per session. SPY adds are capped at 5% per session. A dividend name needs a current dividend and must not have cut guidance in the last 30 days."
+  ],
+  "exit_rules": [
+    "At every close, check each position against its floor. A fired floor is sold in full at that close, or the memo writes a specific level or quant field that justifies holding, with a review date no more than 5 sessions out. If the review date passes unmet, the position is sold.",
+    "When a position is up 20% or more, raise its floor to at least its entry price. When it is up 25% or more, trims of 15-25% of the position are allowed on strength.",
+    "Weeks-horizon positions are cut when down about 8% from entry or when the catalyst is contradicted by news, whichever comes first.",
+    "A speculative position is cut at -15% from entry or on a broken thesis. Its weight is never added to after a loss.",
+    "Exits are not forced to make a sleeve fit its band. A sleeve above band stops receiving buys and is trimmed only on strength or a broken thesis."
+  ],
+  "expected_effect": "The firm keeps the owner's split and default radar weights while nothing is graded. It removes the largest proven source of loss (fired floors held too long), keeps cash working, and spreads the book from 5 holdings across 3-4 themes to 8-10 holdings across at least 5 sectors. The steady sleeves fill first and the speculative sleeve opens small. The aim is to stop lagging SPY on drawdowns and earn the first graded record on the radar and the analysts.",
+  "focus": [
+    "Bring the tactical sleeve back inside its 25% ceiling. Use profit-taking trims on GILD while its thesis holds, and cut XLE if its floor or thesis breaks. Do not use forced sales or retagging.",
+    "Fill the dividend sleeve toward 20% with one or two quality dividend payers outside healthcare and energy (for example staples, utilities, financials or industrials), each at 4-7%.",
+    "Diversify core beyond SPY. Add at most one quality large-cap or second broad-market holding at 4-8%, and cap SPY adds at 5% per session.",
+    "Start the speculative sleeve with at most two positions of 2-4% each, taken only from radar names that meet the entry rules below.",
+    "Fund new buys from SGOV first. Safe sits at about 23% against a 15% target, so it is the source for the sleeves that are under target."
+  ],
+  "radar_weights": {
+    "analyst": 0.07,
+    "attention": 0.25,
+    "breadth": 0.15,
+    "congress": 0.05,
+    "insider": 0.15,
+    "reddit": 0.08,
+    "screen": 0.1,
+    "sentiment": 0.15
+  },
+  "researcher_guidance": "Spend the six-to-twelve candidate slots this way:\n- Two to four slots: quality dividend payers outside healthcare and energy (staples, utilities, financials, industrials) with steady 20-day momentum and no recent guidance cut. Dividend is the most under-filled steady sleeve.\n- One or two slots: a quality large cap or second broad-market ETF to diversify core beyond SPY.\n- Two to three slots: speculative candidates from the radar with breadth, analyst and positive sentiment as drivers. MU, PANW, CRWD, SNOW and MRVL qualify on this week's radar if their catalysts check out.\n- One slot: a held-name review, with GILD, XLE and JNJ checked against their floors and news.\nDo not spend slots on attention-only or negative-sentiment names (MSTR, HOOD), on names with less than 20 days of history (ANT), or on another healthcare or energy name. Make sure every candidate you bring has a quant row before the open meeting.",
+  "review": {
+    "assessment": "The firm lagged SPY this week: the book fell 1.47% while SPY fell 0.66%, an excess of -0.81%. Most of the gap did not come from new mistakes. It came from paying for old ones. CEG (-13.4%), TSM (-11.9%) and JPM (-7.1%) had been sitting below their own invalidation floors since 09-22 and early November, and the 11-30 sessions finally sold them. The firm also held MSFT through a 15% twenty-day slide before its $460 floor fired on 12-04. It exited at +10.24%, so the gain was kept but most of the peak was not. Four theses closed, one of them a winner, for a 25% win rate on a sample too small to mean much. Average loss (-10.8%) was about as large as average win (+10.2%), and the cause is that losers were held far past their floors.\n\nThe week's process changes were the right ones. A fired floor now gets a sale or a written, checkable reason at that session's close. Idle cash fell from about 37% to about the 3% buffer through SGOV. Buys now need a quant row. The 12-03 and 12-04 sessions were the cleanest the firm has run. The book's remaining weaknesses are structural:\n- The tactical sleeve (GILD plus XLE, about 32.5%) is above its 25% ceiling.\n- Core is SPY alone.\n- Dividend is JNJ alone, at 12.9% against a 20% target.\n- Speculative is empty against a 10% target.\n- Healthcare (GILD plus JNJ, about 30%) is the largest theme.\n\nNo agent has a graded call yet (radar 40 pending, analysts 21, regime 4), and every sleeve is insufficient_data. So this first playbook keeps the owner's split and the radar weights unchanged. It codifies the discipline that started working this week and directs new money toward filling the empty and thin sleeves in a diversified way.\n\nOne data problem: the BOOK NOW snapshot still shows MSFT at 14.69% and JNJ at 4.99%. That contradicts the 12-04 fills (33 MSFT sold, which matches a roughly 15% position) and the allocation block. The snapshot looks stale, from before 12-04. The desk must confirm at Monday's open that MSFT is fully out. If any MSFT shares remain, treat them as an orphan position with no thesis and sell them at that session.",
+    "rules_attestation": "This playbook stays long only in US-listed equities, ETFs and T-bill ETFs. It works inside Compliance's eight limits, the drawdown brake and the sleeve guard rails, and it treats the 20% and 30% caps as ceilings, not targets. It deliberately caps any single theme at 35%, forbids building one idea across several sessions, and steers away from attention- or meme-driven names such as MSTR and from newly listed names without a quant history.",
+    "what_failed": [
+      "Fired floors were ignored for weeks to months: JPM from 09-22, TSM from 11-04, CEG from 11-05. Together that cost about -32 points of position-level losses, and it is the main reason the firm's average loss is so large.",
+      "MSFT was held from a near-peak through a 15% twenty-day drawdown. The floor sat too far below the price to protect the gain, and the firm captured +10% of a move that had been +26% in August.",
+      "JNJ was bought on 12-01 after an FDA approval headline and fell 2.4% the same day, then cut full-year EPS guidance on 12-02. The 12-04 add took it to about 13% anyway. It was argued as a sleeve fill, but it doubles down on a healthcare theme that is already about 30% of the book.",
+      "The sleeves are lopsided. Tactical is about 32.5% against a 25% ceiling. Core is one ticker (SPY). Dividend is one ticker (JNJ). Speculative is empty. That is the opposite of the diversification the charter asks for.",
+      "The 11-30 open session proposed trades that show fills '@ None', and the close session re-proposed them. Combined with the stale BOOK NOW snapshot, the firm cannot fully trust its own position data yet."
+    ],
+    "what_worked": [
+      "Selling at the floor locked in the gain: MSFT was exited at +10.24% the day its $460 floor fired. A winner was not left to turn into a loss the way CEG and TSM did.",
+      "Idle cash went from about 37% (11-30) to about the 3% buffer (12-04 close) through SGOV, as the 12-03 lesson requires. Safe now earns T-bill yield instead of sitting as cash.",
+      "The GILD trims (12-01 at +29.1%, 12-03 at +26.8%) took profit on the book's best name while keeping most of the position, and moved the largest weight from about 27% toward 17%.",
+      "Discipline about quant rows held. The 12-02 close refused to buy names without rows, and Risk downsized JNJ and FIVE, keeping weak conviction-5 ideas small.",
+      "The 11-30 sessions owned the stale-floor failure in plain language, which is what charter rule 6 asks for."
+    ]
+  },
+  "sizing_guidance": "Conviction 5 means 5-8% of the book. Conviction 6-7 means 8-12%. Only a conviction 8+ idea with a quant row, a named catalyst and Challenger concern of 3 or less may go above 12%, up to the 20% charter ceiling, and the memo must argue that size explicitly. Speculative positions are 2-4% each. Sleeve-rebalancing buys (SPY, SGOV) are capped at 5% per session for SPY. SGOV may absorb any idle cash above the 3% buffer at the close. Cash drag is never a reason to size a single name larger.",
+  "thesis": "The tape is risk-off going into an expected Fed hike on December 9. A surprise November jobs loss, the OpenAI revenue disappointment, the NVDA SEC probe and tighter China chip export controls are pressing on tech (XLK -3.6% on 12-04, VIXY up). Oil is volatile: Gulf-shipping risk on one side, a 3% slide on inventories on the other. This is not a reason to hide in cash, because the safe sleeve already holds the dry powder. It is a reason to fill the thin sleeves (dividend, core beyond SPY) with diversified, lower-volatility quality names. Speculative buys should be started only in small, evidence-backed sizes, and the energy and healthcare themes should not grow.",
+  "version": 1,
+  "watch_themes": [
+    "The Fed decision on December 9 and the rate path it implies: it affects dividend payers, financials and long-duration tech.",
+    "Whether the November jobs loss is the start of a labour-market turn (watch claims and revisions).",
+    "Pressure on AI infrastructure: the OpenAI revenue disappointment, the NVDA SEC probe and China export controls. MU (Goldman upgrade) and MRVL are the radar names with real catalysts.",
+    "Cybersecurity demand after the NSA post-quantum warning (PANW, CRWD: radar sentiment about +0.4).",
+    "Gulf shipping risk against US inventory builds for oil, as it affects XLE's $61 floor."
+  ],
+  "written_at": "2026-12-05T15:00:05Z"
+}

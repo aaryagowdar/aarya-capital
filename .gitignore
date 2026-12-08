@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Secrets — never commit
+.env
+*.env
+service-account*.json
+*credentials*.json
+*.key
+*.pem
+
+# Dashboard
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.vite/
+
+# Scratch
+data/tmp/
+*.log
+.DS_Store
+Thumbs.db
+
+# Phase 11: the all-day wire is local state (a cache), never committed
+data/wire/

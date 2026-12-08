@@ -1,0 +1,254 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "theses.json",
+  "title": "Open and archived theses",
+  "description": "Internal data file, validated by tools/validate_contracts.py - NOT sent to the API, so full JSON Schema is available here. Lifecycle: created on buy, checked against invalidation at every close session, archived on sell. Phase 6.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "open",
+    "archived",
+    "last_updated"
+  ],
+  "properties": {
+    "open": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/open_thesis"
+      }
+    },
+    "archived": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/archived_thesis"
+      }
+    },
+    "last_updated": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "$defs": {
+    "open_thesis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ticker",
+        "opened_date",
+        "entry_price",
+        "thesis",
+        "invalidation",
+        "conviction",
+        "challenger_concern",
+        "invalidation_triggered"
+      ],
+      "properties": {
+        "ticker": {
+          "type": "string"
+        },
+        "opened_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "entry_price": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "thesis": {
+          "type": "string"
+        },
+        "invalidation": {
+          "type": "string"
+        },
+        "conviction": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "challenger_concern": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 5,
+          "description": "What the Challenger said at entry. Null if the Challenger failed open that session."
+        },
+        "invalidation_triggered": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "description": "Date the invalidation condition first fired, or null. A non-null value here must be surfaced loudly to the CIO at the next close session."
+        },
+        "sleeve": {
+          "type": "string",
+          "enum": [
+            "core",
+            "dividend",
+            "safe",
+            "tactical",
+            "speculative"
+          ],
+          "description": "Phase 12. Absent on older records, which count as tactical."
+        },
+        "horizon": {
+          "type": "string",
+          "enum": [
+            "weeks",
+            "months",
+            "years"
+          ],
+          "description": "Phase 12. Absent on older records, which count as weeks."
+        },
+        "review_by": {
+          "type": "string",
+          "format": "date",
+          "description": "Phase 12: when this thesis must be re-argued."
+        },
+        "retag_history": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "date",
+              "from",
+              "to",
+              "horizon",
+              "reason"
+            ],
+            "properties": {
+              "date": {
+                "type": "string",
+                "format": "date"
+              },
+              "from": {
+                "type": "string",
+                "enum": [
+                  "core",
+                  "dividend",
+                  "safe",
+                  "tactical",
+                  "speculative"
+                ]
+              },
+              "to": {
+                "type": "string",
+                "enum": [
+                  "core",
+                  "dividend",
+                  "safe",
+                  "tactical",
+                  "speculative"
+                ]
+              },
+              "horizon": {
+                "type": "string",
+                "enum": [
+                  "weeks",
+                  "months",
+                  "years"
+                ]
+              },
+              "reason": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "archived_thesis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ticker",
+        "opened_date",
+        "closed_date",
+        "entry_price",
+        "exit_price",
+        "realized_pl_pct",
+        "thesis",
+        "invalidation",
+        "conviction",
+        "challenger_concern",
+        "outcome"
+      ],
+      "properties": {
+        "ticker": {
+          "type": "string"
+        },
+        "opened_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "closed_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "entry_price": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "exit_price": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "realized_pl_pct": {
+          "type": "number"
+        },
+        "thesis": {
+          "type": "string"
+        },
+        "invalidation": {
+          "type": "string"
+        },
+        "conviction": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "challenger_concern": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 5
+        },
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "thesis_played_out",
+            "invalidation_hit",
+            "held_past_invalidation",
+            "closed_for_other_reasons"
+          ],
+          "description": "The Grader's input. held_past_invalidation is the one that should sting - it means the charter was not followed."
+        },
+        "sleeve": {
+          "type": "string",
+          "enum": [
+            "core",
+            "dividend",
+            "safe",
+            "tactical",
+            "speculative"
+          ],
+          "description": "Phase 12. Absent on older records, which count as tactical."
+        },
+        "horizon": {
+          "type": "string",
+          "enum": [
+            "weeks",
+            "months",
+            "years"
+          ],
+          "description": "Phase 12. Absent on older records, which count as weeks."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "base_value": 100000.0,
+  "cashflow": {},
+  "equity": [
+    100000.0
+  ],
+  "profit_loss": [
+    0.0
+  ],
+  "profit_loss_pct": [
+    0.0
+  ],
+  "timeframe": "1D",
+  "timestamp": [
+    1786579200
+  ]
+}

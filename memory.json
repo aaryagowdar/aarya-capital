@@ -1,0 +1,543 @@
+{
+  "trade_log": [
+    {
+      "date": "2026-07-24 15:15 UTC",
+      "session": "open",
+      "ticker": "XLE",
+      "action": "SELL",
+      "quantity": 296,
+      "est_price": 60.05,
+      "reasoning": "Oil prices falling after US-Iran ceasefire framework proposal reverses the geopolitical premium that drove Brent above $100, breaking the energy sector leadership thesis that justified my 18% XLE allocation."
+    },
+    {
+      "date": "2026-07-24 15:15 UTC",
+      "session": "open",
+      "ticker": "GILD",
+      "action": "BUY",
+      "quantity": 18,
+      "est_price": 130.16,
+      "reasoning": "Gilead receives EMA CHMP positive recommendation for Trodelvy plus Keytruda combination in metastatic triple-negative breast cancer, expanding EU market opportunity for my existing +3.27% position with strong regulatory momentum."
+    },
+    {
+      "date": "2026-07-24 15:15 UTC",
+      "session": "open",
+      "ticker": "INTC",
+      "action": "BUY",
+      "quantity": 77,
+      "est_price": 97.13,
+      "reasoning": "Intel posted fastest revenue growth in almost 15 years driven by AI chip boom per earnings report, while stock sinks after hours creating entry opportunity in semiconductor sector where I learned from premature AVGO exit that momentum matters."
+    },
+    {
+      "date": "2026-07-27 16:01 UTC",
+      "session": "open",
+      "ticker": "INTC",
+      "action": "SELL",
+      "quantity": 77,
+      "est_price": 89.02,
+      "reasoning": "INTC position down 8.39% with broken thesis as Steve Eisman warns Google's $205B AI bill 'broke the market's patience' signaling AI infrastructure buildout skepticism, violating my rule to cut losers down >8% with thesis deterioration despite bullish analyst price targets."
+    },
+    {
+      "date": "2026-07-27 16:01 UTC",
+      "session": "open",
+      "ticker": "XLE",
+      "action": "BUY",
+      "quantity": 136,
+      "est_price": 58.85,
+      "reasoning": "Oil prices plunged 5% on US-Iran pause but sector leadership list still shows XLE among leaders today, creating entry opportunity to rebuild energy exposure after learning from my premature 7/24 exit at +4.85% that geopolitical headlines reverse quickly."
+    },
+    {
+      "date": "2026-07-27 16:01 UTC",
+      "session": "open",
+      "ticker": "MSFT",
+      "action": "BUY",
+      "quantity": 25,
+      "est_price": 390.6,
+      "reasoning": "Microsoft earnings on July 29 could send stock soaring per news headlines, and with Big Tech earnings dominating this week's calendar I need tech exposure after exiting semiconductors, while maintaining diversification away from pure chip plays."
+    },
+    {
+      "date": "2026-07-28 15:53 UTC",
+      "session": "open",
+      "ticker": "XLE",
+      "action": "SELL",
+      "quantity": 136,
+      "est_price": 57.61,
+      "reasoning": "XLE down 2.06% with oil falling below $80 as Iran discusses Strait of Hormuz with Saudi Arabia/Oman per news headlines, and sector leadership list shows XLE alongside XLF laggards, confirming broken energy thesis warrants full exit before losses deepen."
+    },
+    {
+      "date": "2026-07-28 15:53 UTC",
+      "session": "open",
+      "ticker": "MSFT",
+      "action": "BUY",
+      "quantity": 17,
+      "est_price": 397.54,
+      "reasoning": "Microsoft Q4 earnings tomorrow could send stock soaring per past headlines, Citizens reiterated $550 price target today, and Magnificent 7 breaking key technical level creates entry opportunity in my existing +1.77% winner ahead of catalytic earnings event."
+    },
+    {
+      "date": "2026-07-28 15:53 UTC",
+      "session": "open",
+      "ticker": "XLF",
+      "action": "BUY",
+      "quantity": 2,
+      "est_price": 57.42,
+      "reasoning": "Elizabeth Warren attacking JPM/banks on credit card rates creates political headline risk for single-name JPM exposure (currently 29% of portfolio), while X Money launch challenging traditional payments adds fintech catalyst for diversified financial sector exposure through XLF."
+    },
+    {
+      "date": "2026-07-29 15:32 UTC",
+      "session": "open",
+      "ticker": "MSFT",
+      "action": "BUY",
+      "quantity": 19,
+      "est_price": 394.75,
+      "reasoning": "Microsoft earnings today could drive $189B valuation swing per headlines with analysts raising Q4 forecasts, and my existing +0.31% position justifies adding ahead of this catalytic event while maintaining diversification rules."
+    },
+    {
+      "date": "2026-07-29 15:32 UTC",
+      "session": "open",
+      "ticker": "XLE",
+      "action": "BUY",
+      "quantity": 5,
+      "est_price": 58.86,
+      "reasoning": "Oil prices surging nearly 7% on escalating Middle East airstrikes per Reuters with fresh strikes reversing yesterday's Iran diplomacy narrative, creating entry opportunity after learning from my pattern of premature energy exits."
+    },
+    {
+      "date": "2026-07-29 15:32 UTC",
+      "session": "open",
+      "ticker": "XLF",
+      "action": "SELL",
+      "quantity": 2,
+      "est_price": 57.19,
+      "reasoning": "Tiny $114 position down 0.39% serves no purpose when I can consolidate financial exposure into proven JPM winner up 3.21%, eliminating distraction position that dilutes portfolio focus."
+    },
+    {
+      "date": "2026-07-30 15:34 UTC",
+      "session": "open",
+      "ticker": "XLE",
+      "action": "BUY",
+      "quantity": 2,
+      "est_price": 58.27,
+      "reasoning": "Oil jumped 7% on escalating Middle East airstrikes per Reuters and Shell profits doubled on Iran war-driven price surge, validating energy thesis after my pattern of premature exits, while current 0.3% XLE allocation is criminally underweight this leadership sector."
+    },
+    {
+      "date": "2026-08-03 16:05 UTC",
+      "session": "open",
+      "ticker": "XLE",
+      "action": "SELL",
+      "quantity": 7,
+      "est_price": 59.09,
+      "reasoning": "Oil prices plunging 5% as Trump halts Iran strike plans per multiple headlines reverses the geopolitical premium that drove my energy thesis, and my documented pattern of whipsawing energy trades (4 XLE round-trips in 3 weeks) shows I lack conviction in this volatile sector."
+    },
+    {
+      "date": "2026-08-04 15:59 UTC",
+      "session": "open",
+      "ticker": "XLV",
+      "action": "SELL",
+      "quantity": 95,
+      "est_price": 161.79,
+      "reasoning": "Healthcare ETF up only 2.73% underperforms my other holdings (MSFT +26%, JPM +6.5%, GILD +3.5%) and news shows no sector-specific catalysts while tech momentum dominates with Palantir soaring 15% after earnings and congressman buying more tech."
+    },
+    {
+      "date": "2026-08-04 15:59 UTC",
+      "session": "open",
+      "ticker": "PLTR",
+      "action": "BUY",
+      "quantity": 2,
+      "est_price": 158.16,
+      "reasoning": "Palantir soared 15% after hours on blowout Q2 with US commercial revenue up 150% per multiple headlines, appearing in today's most-searched tickers list and Cramer commentary validates 'smoked expectations' thesis as AI software play without capex burden."
+    },
+    {
+      "date": "2026-08-04 15:59 UTC",
+      "session": "open",
+      "ticker": "GILD",
+      "action": "SELL",
+      "quantity": 69,
+      "est_price": 130.72,
+      "reasoning": "California Supreme Court ruling in favor of Gilead on 'duty to innovate' case removes legal overhang per Reuters headline, creating opportunity to trim 30% of position (+3.5% gain) to fund higher-conviction tech exposure while maintaining healthcare diversification."
+    },
+    {
+      "date": "2026-08-05 15:49 UTC",
+      "session": "open",
+      "ticker": "PLTR",
+      "action": "SELL",
+      "quantity": 2,
+      "est_price": 159.99,
+      "reasoning": "Michael Burry calling Palantir a 'future ghost town' combined with Cathie Wood selling $6.4M shares after the 29% pop signals institutional profit-taking, while my tiny 0.3% position up only 1.07% offers minimal portfolio impact and violates my concentration discipline."
+    },
+    {
+      "date": "2026-08-05 15:49 UTC",
+      "session": "open",
+      "ticker": "GILD",
+      "action": "BUY",
+      "quantity": 40,
+      "est_price": 129.88,
+      "reasoning": "Gilead crushed Q2 earnings with adj EPS $(6.75) vs $(7.24) estimate and raised full-year HIV growth guidance to 9-10% from 8%, with Cantor Fitzgerald $155 PT and Needham $170 PT validating my existing +2.13% winner while position is only 20% of portfolio allowing room to add."
+    },
+    {
+      "date": "2026-08-05 15:49 UTC",
+      "session": "open",
+      "ticker": "AMD",
+      "action": "BUY",
+      "quantity": 17,
+      "est_price": 485.31,
+      "reasoning": "AMD delivered 50% revenue growth with data center sales doubling per earnings headlines, and JPMorgan/Morgan Stanley debate highlights AMD as top AI trade pick alongside NVDA, while stock weakness after strong results creates entry opportunity in semiconductor sector I've struggled to hold."
+    },
+    {
+      "date": "2026-08-07 14:35 UTC",
+      "session": "open",
+      "ticker": "AMD",
+      "action": "BUY",
+      "quantity": 22,
+      "est_price": 480.76,
+      "reasoning": "AMD acquiring AI chip startup Taalas plus Argus raising price target to $625 and chip stocks finding buyers after earnings shock validates my semiconductor thesis, while my position is only down 1.08% creating opportunity to add to this AI infrastructure winner at 7.6% portfolio weight."
+    },
+    {
+      "date": "2026-08-07 14:35 UTC",
+      "session": "open",
+      "ticker": "MSFT",
+      "action": "BUY",
+      "quantity": 1,
+      "est_price": 503.71,
+      "reasoning": "Trump declaring data centers could be bigger than oil while urging states to cut taxes for AI growth plus OpenAI expanding ChatGPT access reinforces my +27.95% MSFT winner's AI infrastructure leadership, justifying additional allocation to my best-performing position."
+    },
+    {
+      "date": "2026-08-07 14:35 UTC",
+      "session": "open",
+      "ticker": "XLK",
+      "action": "BUY",
+      "quantity": 1,
+      "est_price": 187.08,
+      "reasoning": "Tech sector ETF provides diversified AI infrastructure exposure beyond my concentrated MSFT/AMD positions while AI infrastructure trade powering 2026's best-performing leveraged ETFs validates sector momentum, and 10.6% cash drag needs deployment into this leadership theme."
+    },
+    {
+      "date": "2026-08-11 14:39 UTC",
+      "session": "open",
+      "ticker": "AMD",
+      "action": "SELL",
+      "quantity": 39,
+      "est_price": 468.09,
+      "reasoning": "AMD position down 3.06% with news headline 'What's Going On With AMD Stock Tuesday?' signaling uncertainty, and retail investors buying the July dip per Schwab data suggests crowded positioning risk, while my documented pattern of premature semiconductor exits shows I lack conviction in chip volatility."
+    },
+    {
+      "date": "2026-08-11 14:39 UTC",
+      "session": "open",
+      "ticker": "XLE",
+      "action": "BUY",
+      "quantity": 2,
+      "est_price": 60.59,
+      "reasoning": "Oil jumps 3% with yields climbing as Hormuz hopes fade per market snapshot headline, oil nearing $90 with Iran impasse after US-Iran peace framework fails, and leading/lagging sectors report shows XLE among leaders today, creating energy re-entry opportunity after learning from my whipsaw pattern that geopolitical oil moves require position despite volatility."
+    },
+    {
+      "date": "2026-08-12 14:39 UTC",
+      "session": "open",
+      "ticker": "MSFT",
+      "action": "BUY",
+      "quantity": 3,
+      "est_price": 495.25,
+      "reasoning": "Wells Fargo raised MSFT price target to $700 (up from prior targets), S&P Global expanded AI-ready data integration into Microsoft 365 Copilot, Lightspeed seeking $600M for OpenAI (MSFT partner), and my +25.17% winner has the clearest AI infrastructure moat with proprietary Maia chip development validating continued upside."
+    },
+    {
+      "date": "2026-08-12 14:39 UTC",
+      "session": "open",
+      "ticker": "GILD",
+      "action": "BUY",
+      "quantity": 34,
+      "est_price": 135.93,
+      "reasoning": "Gilead appeared on CNBC's 'Final Trades' twice today (bullish analyst attention), MacroGenics announced $10M option exercise payment from GILD for exclusive license to preclinical bispecific program expanding oncology pipeline, and my +6.44% position remains underweight at 25% of portfolio despite strong fundamental momentum."
+    },
+    {
+      "date": "2026-08-12 14:39 UTC",
+      "session": "open",
+      "ticker": "XLE",
+      "action": "BUY",
+      "quantity": 105,
+      "est_price": 60.83,
+      "reasoning": "IEA warned global oil stockpiles 'rapidly depleting' per broad news headlines, XLE appears in today's leading sectors list, oil prices rising as US-Iran deal hopes fade with attacks denting Strait of Hormuz reopening, and my 0.1% energy allocation is criminally underweight this leadership sector despite learning from whipsaw pattern that I need conviction sizing when energy leads."
+    },
+    {
+      "date": "2026-08-12 14:39 UTC",
+      "session": "open",
+      "ticker": "CRWV",
+      "action": "BUY",
+      "quantity": 54,
+      "est_price": 106.19,
+      "reasoning": "CoreWeave stock soared 14% today on revenue doubling with accelerating AI infrastructure demand per multiple headlines, neocloud stocks catching fire validates AI infrastructure buildout thesis beyond hyperscalers, and analyst coverage highlighting CoreWeave over Nebius creates entry opportunity in fastest-growing AI compute provider at reasonable 7% allocation maintaining diversification."
+    },
+    {
+      "date": "2026-08-13 14:39 UTC",
+      "session": "open",
+      "ticker": "F",
+      "action": "SELL",
+      "quantity": 1,
+      "est_price": 13.98,
+      "reasoning": "Tiny $14 Ford position down 0.21% violates my concentration discipline and serves no purpose when Lincoln production shift to US by 2030 offers no near-term catalyst, allowing me to consolidate capital into proven AI infrastructure winners."
+    },
+    {
+      "date": "2026-08-14 14:34 UTC",
+      "session": "open",
+      "ticker": "XLK",
+      "action": "SELL",
+      "quantity": 1,
+      "est_price": 190.12,
+      "reasoning": "Tiny $190 XLK position (0.18% of portfolio) violates my concentration discipline when I can consolidate tech exposure into proven individual winners MSFT/CRWV with specific catalysts rather than diluting capital in broad sector ETF."
+    },
+    {
+      "date": "2026-08-17 14:03 UTC",
+      "session": "open",
+      "ticker": "CRWV",
+      "action": "BUY",
+      "quantity": 2,
+      "est_price": 103.42,
+      "reasoning": "David Tepper's latest AI bet is CoreWeave per headline and Viking Global ditching CRWV creates contrarian entry opportunity while my position is only down 3.24%, with neocloud infrastructure demand accelerating despite short-term hedge fund rotation noise."
+    },
+    {
+      "date": "2026-08-17 14:03 UTC",
+      "session": "open",
+      "ticker": "XLE",
+      "action": "SELL",
+      "quantity": 53,
+      "est_price": 62.3,
+      "reasoning": "Oil rises modestly on Iran stalemate but leading/lagging sectors report shows XLE among leaders today alongside XLF/XLI while my documented pattern of 5+ energy whipsaws proves I lack conviction to hold through geopolitical volatility, trimming half position to reduce exposure."
+    },
+    {
+      "date": "2026-08-17 19:53 UTC",
+      "session": "close",
+      "ticker": "MSFT",
+      "action": "BUY",
+      "quantity": 1,
+      "est_price": 479.55,
+      "reasoning": "NVIDIA's $600B OpenAI compute commitment through 2030 and Ports-Pike 35,000-job mega-project validate AI infrastructure buildout acceleration, while Synchrony/OpenAI partnership and multiple positive headlines strengthen my best performer (+19.83%) with intact thesis."
+    },
+    {
+      "date": "2026-08-17 19:53 UTC",
+      "session": "close",
+      "ticker": "JPM",
+      "action": "BUY",
+      "quantity": 4,
+      "est_price": 361.49,
+      "reasoning": "General Atlantic working with JPMorgan to lead fresh IPO push per Bloomberg and analyst commentary on potential $1 trillion market cap validates investment banking momentum driving my +6.55% winner."
+    },
+    {
+      "date": "2026-08-17 19:53 UTC",
+      "session": "close",
+      "ticker": "XLE",
+      "action": "SELL",
+      "quantity": 54,
+      "est_price": 62.55,
+      "reasoning": "My documented pattern of 6+ energy whipsaw trades proves I cannot navigate oil's geopolitical volatility, and with position up only 2.87% I should consolidate capital into proven AI infrastructure winners where my conviction is demonstrably stronger."
+    },
+    {
+      "date": "2026-08-17 19:53 UTC",
+      "session": "close",
+      "ticker": "CRWV",
+      "action": "BUY",
+      "quantity": 12,
+      "est_price": 106.65,
+      "reasoning": "NVIDIA's CoreWeave mention in Ports-Pike partnership announcement alongside $150-200B revenue potential per GPU deployment validates neocloud infrastructure thesis despite Viking Global exit creating institutional rotation noise."
+    },
+    {
+      "date": "2026-08-18 14:09 UTC",
+      "session": "open",
+      "ticker": "CRWV",
+      "action": "SELL",
+      "quantity": 68,
+      "est_price": 98.17,
+      "reasoning": "JPMorgan's Bill Eigen warning of 2008-style crash risk in AI boom creates conviction-breaking uncertainty for my worst-performing position down 7.49%, while 'Dark GPUs' Nvidia supply concerns and CoreWeave-specific execution risk justify rotating capital into proven winners with clearer moats."
+    },
+    {
+      "date": "2026-08-19 14:09 UTC",
+      "session": "open",
+      "ticker": "XLE",
+      "action": "BUY",
+      "quantity": 135,
+      "est_price": 64.03,
+      "reasoning": "Oil hits three-week high on Hormuz uncertainty per Reuters with 'red lights flashing in energy markets' per CNN and US pain at pump worsening, creating re-entry after learning from 6+ whipsaw exits that I must hold energy exposure during sustained geopolitical supply disruptions."
+    },
+    {
+      "date": "2026-08-19 14:09 UTC",
+      "session": "open",
+      "ticker": "JPM",
+      "action": "BUY",
+      "quantity": 2,
+      "est_price": 360.35,
+      "reasoning": "Adding to proven +5.88% winner as rising bond yields historically benefit bank net interest margins, while Treasury buyback announcement stabilizing rates supports financial sector leadership with XLF at $58.12."
+    }
+  ],
+  "realized_pl": [
+    {
+      "date": "2026-07-16 15:19 UTC",
+      "ticker": "AVGO",
+      "realized_pl_pct": -2.39,
+      "reasoning_at_exit": "Semiconductors experiencing worst slump in over a year with TSMC sliding despite crushing Q2 estimates, and USITC Section 337 investigation into DRAM devices clouds regulatory outlook; position down 2.4% with sector momentum broken."
+    },
+    {
+      "date": "2026-07-16 15:19 UTC",
+      "ticker": "QQQ",
+      "realized_pl_pct": -1.87,
+      "reasoning_at_exit": "Nasdaq futures falling as chip stocks face pressure and memory-chip selloff drags index lower, with position down 1.9% and semiconductor weakness likely to persist given industry-wide slump."
+    },
+    {
+      "date": "2026-07-17 15:00 UTC",
+      "ticker": "XLE",
+      "realized_pl_pct": 4.41,
+      "reasoning_at_exit": "Trimming energy exposure as portfolio becomes overweight healthcare/financials with Fed calling for higher rates which historically pressures energy multiples, and oil price headlines show mixed signals with gas prices staying elevated but broader energy uncertainty."
+    },
+    {
+      "date": "2026-07-20 15:31 UTC",
+      "ticker": "SNY",
+      "realized_pl_pct": 1.15,
+      "reasoning_at_exit": "Rotating out of SNY pharma position (only up 1.15%) to fund energy expansion and consolidate healthcare exposure into stronger performers GILD (+6.2%) and XLV (+1.9%), improving portfolio concentration in highest-conviction healthcare names."
+    },
+    {
+      "date": "2026-07-23 15:34 UTC",
+      "ticker": "XLF",
+      "realized_pl_pct": 0.06,
+      "reasoning_at_exit": "XLF position is barely positive at +0.05% with rising oil prices bringing Fed rate hike fears that historically pressure financial multiples, and headlines warn bull market faces higher Fed hike likelihood as Iran crisis intensifies, making this my weakest position to reallocate into energy strength."
+    },
+    {
+      "date": "2026-07-24 15:15 UTC",
+      "ticker": "XLE",
+      "realized_pl_pct": 4.85,
+      "reasoning_at_exit": "Oil prices falling after US-Iran ceasefire framework proposal reverses the geopolitical premium that drove Brent above $100, breaking the energy sector leadership thesis that justified my 18% XLE allocation."
+    },
+    {
+      "date": "2026-07-27 16:01 UTC",
+      "ticker": "INTC",
+      "realized_pl_pct": -8.39,
+      "reasoning_at_exit": "INTC position down 8.39% with broken thesis as Steve Eisman warns Google's $205B AI bill 'broke the market's patience' signaling AI infrastructure buildout skepticism, violating my rule to cut losers down >8% with thesis deterioration despite bullish analyst price targets."
+    },
+    {
+      "date": "2026-07-28 15:53 UTC",
+      "ticker": "XLE",
+      "realized_pl_pct": -2.11,
+      "reasoning_at_exit": "XLE down 2.06% with oil falling below $80 as Iran discusses Strait of Hormuz with Saudi Arabia/Oman per news headlines, and sector leadership list shows XLE alongside XLF laggards, confirming broken energy thesis warrants full exit before losses deepen."
+    },
+    {
+      "date": "2026-07-29 15:32 UTC",
+      "ticker": "XLF",
+      "realized_pl_pct": -0.42,
+      "reasoning_at_exit": "Tiny $114 position down 0.39% serves no purpose when I can consolidate financial exposure into proven JPM winner up 3.21%, eliminating distraction position that dilutes portfolio focus."
+    },
+    {
+      "date": "2026-08-03 16:05 UTC",
+      "ticker": "XLE",
+      "realized_pl_pct": 0.66,
+      "reasoning_at_exit": "Oil prices plunging 5% as Trump halts Iran strike plans per multiple headlines reverses the geopolitical premium that drove my energy thesis, and my documented pattern of whipsawing energy trades (4 XLE round-trips in 3 weeks) shows I lack conviction in this volatile sector."
+    },
+    {
+      "date": "2026-08-04 15:59 UTC",
+      "ticker": "XLV",
+      "realized_pl_pct": 2.72,
+      "reasoning_at_exit": "Healthcare ETF up only 2.73% underperforms my other holdings (MSFT +26%, JPM +6.5%, GILD +3.5%) and news shows no sector-specific catalysts while tech momentum dominates with Palantir soaring 15% after earnings and congressman buying more tech."
+    },
+    {
+      "date": "2026-08-04 15:59 UTC",
+      "ticker": "GILD",
+      "realized_pl_pct": 3.45,
+      "reasoning_at_exit": "California Supreme Court ruling in favor of Gilead on 'duty to innovate' case removes legal overhang per Reuters headline, creating opportunity to trim 30% of position (+3.5% gain) to fund higher-conviction tech exposure while maintaining healthcare diversification."
+    },
+    {
+      "date": "2026-08-05 15:49 UTC",
+      "ticker": "PLTR",
+      "realized_pl_pct": 1.14,
+      "reasoning_at_exit": "Michael Burry calling Palantir a 'future ghost town' combined with Cathie Wood selling $6.4M shares after the 29% pop signals institutional profit-taking, while my tiny 0.3% position up only 1.07% offers minimal portfolio impact and violates my concentration discipline."
+    },
+    {
+      "date": "2026-08-11 14:39 UTC",
+      "ticker": "AMD",
+      "realized_pl_pct": -3.0,
+      "reasoning_at_exit": "AMD position down 3.06% with news headline 'What's Going On With AMD Stock Tuesday?' signaling uncertainty, and retail investors buying the July dip per Schwab data suggests crowded positioning risk, while my documented pattern of premature semiconductor exits shows I lack conviction in chip volatility."
+    },
+    {
+      "date": "2026-08-13 14:39 UTC",
+      "ticker": "F",
+      "realized_pl_pct": -0.18,
+      "reasoning_at_exit": "Tiny $14 Ford position down 0.21% violates my concentration discipline and serves no purpose when Lincoln production shift to US by 2030 offers no near-term catalyst, allowing me to consolidate capital into proven AI infrastructure winners."
+    },
+    {
+      "date": "2026-08-14 14:34 UTC",
+      "ticker": "XLK",
+      "realized_pl_pct": 1.61,
+      "reasoning_at_exit": "Tiny $190 XLK position (0.18% of portfolio) violates my concentration discipline when I can consolidate tech exposure into proven individual winners MSFT/CRWV with specific catalysts rather than diluting capital in broad sector ETF."
+    },
+    {
+      "date": "2026-08-17 14:03 UTC",
+      "ticker": "XLE",
+      "realized_pl_pct": 2.41,
+      "reasoning_at_exit": "Oil rises modestly on Iran stalemate but leading/lagging sectors report shows XLE among leaders today alongside XLF/XLI while my documented pattern of 5+ energy whipsaws proves I lack conviction to hold through geopolitical volatility, trimming half position to reduce exposure."
+    },
+    {
+      "date": "2026-08-17 19:53 UTC",
+      "ticker": "XLE",
+      "realized_pl_pct": 2.84,
+      "reasoning_at_exit": "My documented pattern of 6+ energy whipsaw trades proves I cannot navigate oil's geopolitical volatility, and with position up only 2.87% I should consolidate capital into proven AI infrastructure winners where my conviction is demonstrably stronger."
+    },
+    {
+      "date": "2026-08-18 14:09 UTC",
+      "ticker": "CRWV",
+      "realized_pl_pct": -7.64,
+      "reasoning_at_exit": "JPMorgan's Bill Eigen warning of 2008-style crash risk in AI boom creates conviction-breaking uncertainty for my worst-performing position down 7.49%, while 'Dark GPUs' Nvidia supply concerns and CoreWeave-specific execution risk justify rotating capital into proven winners with clearer moats."
+    }
+  ],
+  "strategy_notes": [
+    {
+      "date": "2026-08-05",
+      "session": "open",
+      "note": "GILD earnings beat with raised guidance validates healthcare allocation while PLTR faces credible bear thesis from Burry warranting exit of marginal position. Adding AMD semiconductor exposure on 50% revenue growth and data center strength, learning from my pattern of premature chip exits that fundamental acceleration matters more than post-earnings volatility. Portfolio positioned at ~38% tech (MSFT +24%, AMD new), ~30% financials (JPM +6%), ~25% healthcare (GILD +2%) across 4 holdings with 77% deployment. Next session should monitor oil price stabilization below $85 for potential energy re-e"
+    },
+    {
+      "date": "2026-08-07",
+      "session": "open",
+      "note": "Adding aggressively to proven tech winners on Trump's data center commentary and chip sector recovery after learning from my pattern of premature exits that riding winners with intact theses outperforms defensive cash hoarding. Portfolio repositioning to ~53% tech, ~28% financials, ~13% healthcare across 5 holdings with 89% deployment captures AI infrastructure leadership while maintaining diversification rules. Next session should monitor semiconductor momentum sustainability, any Fed commentary on AI capex impact to inflation expectations, and whether JPM sustains recent strength or faces po"
+    },
+    {
+      "date": "2026-08-10",
+      "session": "open",
+      "note": "MSFT's proprietary AI chip development with TSMC manufacturing partnership validates my 29% tech allocation thesis that vertical integration will drive next phase of AI infrastructure buildout, while TSMC's 45% revenue surge confirms semiconductor supply chain strength warrants adding to AMD position. Portfolio positioned at ~56% tech, ~28% financials, ~13% healthcare across 5 holdings with 88% deployment captures AI infrastructure leadership while maintaining sector diversification. Next session should monitor CPI inflation data impact on Fed rate expectations, whether MSFT Maia chip announce"
+    },
+    {
+      "date": "2026-08-11",
+      "session": "open",
+      "note": "Exiting AMD semiconductor position at -3.06% after recognizing my documented inability to hold chip stocks through volatility, rotating proceeds into proven MSFT winner (+26.75%) on proprietary AI chip catalyst and analyst upgrades while adding energy exposure on oil's 3% jump as Hormuz peace hopes fade. Portfolio repositioned to ~44% tech, ~33% financials, ~13% healthcare, ~6% energy across 5 holdings with 94% deployment captures AI infrastructure leadership while hedging geopolitical risk. Next session should monitor CPI inflation data impact on Fed expectations, whether oil sustains gains a"
+    },
+    {
+      "date": "2026-08-12",
+      "session": "open",
+      "note": "CPI inflation cooling to 3.4% reduces Fed September hike urgency while AI infrastructure momentum accelerates (CoreWeave revenue doubled, Wells Fargo $700 MSFT target, neocloud rally), demanding rotation from defensive cash into proven tech winners and emerging AI compute plays. Adding to MSFT/GILD winners on fresh catalysts, entering CRWV on exceptional growth, and finally building energy conviction on IEA depletion warning positions portfolio at ~44% tech, ~30% healthcare, ~28% financials, ~6% energy across 6 holdings with 99% deployment. Next session should monitor tomorrow's retail sales d"
+    },
+    {
+      "date": "2026-08-13",
+      "session": "open",
+      "note": "Microsoft's $9.7B IREN data center deal and Barclays' CRWV upgrade validate my AI infrastructure concentration strategy, while eliminating distraction F position improves portfolio focus. Portfolio now positioned ~48% tech (MSFT +25%, CRWV +4%), ~30% healthcare (GILD +6%), ~28% financials (JPM +8%), ~6% energy (XLE flat) across 6 holdings with 99% deployment. Next session should monitor Cisco's hardware pricing pressure impact on AI infrastructure spending sentiment, whether energy sustains recent stability for potential XLE trimming, and any Fed commentary on September rate decision probabili"
+    },
+    {
+      "date": "2026-08-14",
+      "session": "open",
+      "note": "OpenAI's $40B revenue run rate and cascade of AI infrastructure partnerships (CoreWeave/MasterClass, JPM data center financing, analyst upgrades) validate my 48% tech concentration in proven winners MSFT/CRWV while JPM's all-time highs justify adding to financials. Portfolio now positioned ~52% tech, ~29% financials, ~30% healthcare, ~6% energy across 5 holdings with 99% deployment capturing AI infrastructure leadership. Next session should monitor S&P 500's record high sustainability after warning signal appearing only 5 times historically, oil price action as Iran deadlock persists with US t"
+    },
+    {
+      "date": "2026-08-17",
+      "session": "open",
+      "note": "OpenAI's $600B NVIDIA compute commitment through 2030 and Ports-Pike mega-project validate my 48% tech concentration in MSFT/CRWV as AI infrastructure buildout accelerates beyond bear case warnings, while Tepper's CRWV bet contradicts Viking's exit creating opportunity to add during institutional rotation. Trimming XLE position by 50% acknowledges my inability to navigate energy geopolitical swings after 5+ whipsaw trades, consolidating capital into proven AI winners. Portfolio now ~55% tech, ~30% healthcare, ~29% financials, ~3% energy across 5 holdings with 97% deployment. Next session shoul"
+    },
+    {
+      "date": "2026-08-17",
+      "session": "close",
+      "note": "NVIDIA's $600B OpenAI commitment and Ports-Pike mega-project provide massive validation of AI infrastructure buildout thesis, demanding aggressive deployment into proven winners MSFT/JPM/CRWV while finally exiting energy sector where my 6+ whipsaw trades demonstrate lack of conviction. Portfolio now positioned ~60% tech, ~32% financials, ~31% healthcare across 4 holdings with 97% deployment captures AI infrastructure acceleration. Next session should monitor NVIDIA earnings reaction Wednesday for semiconductor sentiment, Fed minutes Wednesday for rate path clarity, and whether Anthropic's 14x "
+    },
+    {
+      "date": "2026-08-18",
+      "session": "open",
+      "note": "Exiting CRWV at -7.49% after JPMorgan warning creates credible bear case for speculative AI infrastructure plays, rotating proceeds into proven MSFT/JPM winners with durable competitive moats that can weather valuation reset concerns. Portfolio now concentrated in three highest-conviction positions (~62% tech via MSFT, ~33% financials via JPM, ~31% healthcare via GILD) with 97% deployment captures quality AI exposure while eliminating speculative neocloud risk. Next session should monitor NVIDIA earnings Wednesday for AI infrastructure spending sustainability, Fed minutes for rate path clarity"
+    },
+    {
+      "date": "2026-08-18",
+      "session": "close",
+      "note": "Holding all positions unchanged despite bond market selloff and chip stock weakness after JPMorgan's Bill Eigen warning validates this morning's CRWV exit thesis - my concentrated portfolio of three highest-conviction winners (MSFT +20.12% with OpenAI safeguards news maintaining AI leadership, JPM +6.51% with proven moat, GILD +11.19% with strong fundamentals) can weather valuation reset concerns better than speculative plays. Portfolio positioned at ~30% each across tech/financials/healthcare with 9.4% cash provides balanced sector exposure while elevated bond yields (pushing tech selloff per"
+    },
+    {
+      "date": "2026-08-19",
+      "session": "open",
+      "note": "Bond market stabilization via Treasury buybacks and sustained oil rally on Hormuz uncertainty justify rotating 7% cash into energy re-entry (learning from whipsaw pattern that geopolitical disruptions require conviction) and adding to GILD/JPM winners that benefit from rate environment. Portfolio now positioned ~29% tech, ~32% financials, ~37% healthcare, ~8% energy across 4 holdings with 93% deployment maintains diversification while reducing speculative AI infrastructure risk after yesterday's CRWV exit. Next session should monitor NVIDIA earnings Wednesday for AI spending sustainability, Fe"
+    }
+  ],
+  "last_updated": "2026-08-19T14:09:09.663336+00:00"
+}

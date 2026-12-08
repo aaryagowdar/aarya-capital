@@ -1,0 +1,13 @@
+[Unit]
+Description=Aarya Capital - midday monitor (hourly, schedule)
+
+[Timer]
+# 10:30, 11:30 ... 15:30 New York time. Not Persistent: a missed hourly check
+# is simply superseded by the next one, there is nothing to catch up.
+OnCalendar=Mon..Fri 10..15:30 America/New_York
+Persistent=false
+WakeSystem=true
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

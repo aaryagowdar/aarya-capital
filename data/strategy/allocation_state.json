@@ -1,0 +1,76 @@
+{
+  "actual": {
+    "cash_pct": 4.1,
+    "idle_cash_pct": 1.1,
+    "sleeves": {
+      "core": {
+        "pct": 28.4,
+        "tickers": [
+          "SPY"
+        ]
+      },
+      "dividend": {
+        "pct": 12.9,
+        "tickers": [
+          "JNJ"
+        ]
+      },
+      "safe": {
+        "pct": 25.1,
+        "tickers": [
+          "SGOV"
+        ]
+      },
+      "speculative": {
+        "pct": 0.0,
+        "tickers": []
+      },
+      "tactical": {
+        "pct": 32.4,
+        "tickers": [
+          "GILD",
+          "XLE"
+        ]
+      }
+    }
+  },
+  "as_of": "2026-12-07",
+  "brake": {
+    "drawdown_pct": -2.72,
+    "on": false,
+    "peak": 104168.03
+  },
+  "targets": {
+    "core": {
+      "max_pct": 50.0,
+      "min_pct": 30.0,
+      "target_pct": 40.0,
+      "why": "Kept at the owner's 40%. The data is insufficient (one position) and core is under target at 24.3%, so it fills from SGOV in 4-8% steps with a second holding beside SPY."
+    },
+    "dividend": {
+      "max_pct": 30.0,
+      "min_pct": 10.0,
+      "target_pct": 20.0,
+      "why": "Kept at 20%. At 12.9% it is a single name (JNJ) that has just cut guidance. The fix is adding one or two dividend payers in other sectors, not changing the target."
+    },
+    "safe": {
+      "max_pct": 25.0,
+      "min_pct": 5.0,
+      "target_pct": 15.0,
+      "why": "Kept at 15%. Safe is at about 23% because it absorbed idle cash, which is correct. It is the funding source for core, dividend and speculative buys and should drift back toward 15%."
+    },
+    "speculative": {
+      "max_pct": 20.0,
+      "min_pct": 0.0,
+      "target_pct": 10.0,
+      "why": "Kept at 10% but filled slowly: at most two 2-4% positions this week under strict radar and catalyst rules, because no radar call has been graded yet."
+    },
+    "tactical": {
+      "max_pct": 25.0,
+      "min_pct": 5.0,
+      "target_pct": 15.0,
+      "why": "Kept at 15%. It is above its 25% ceiling at about 32.5%, so no new tactical buys until it is back inside band through trims on strength and exits on broken floors."
+    }
+  },
+  "version": 1
+}

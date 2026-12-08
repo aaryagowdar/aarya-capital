@@ -1,0 +1,289 @@
+{
+  "session_id": "2026-11-13-open",
+  "date": "2026-11-13",
+  "session": "open",
+  "mode": "live",
+  "status": "aborted_cio_failure",
+  "messages": [
+    {
+      "seq": 0,
+      "agent": "analyst",
+      "role": "note",
+      "timestamp": "2026-11-13T20:58:08.655868+00:00",
+      "body": "Tables built: 6 position(s), $110,106.85 portfolio value, 0.1% cash, unrealized P/L +7.92%.",
+      "payload": {
+        "as_of": "2026-11-13T20:58:08.595174+00:00",
+        "portfolio": {
+          "portfolio_value": 110106.85,
+          "cash": 53.54,
+          "cash_pct": 0.05,
+          "invested_pct": 99.95,
+          "holdings_count": 6
+        },
+        "holdings": [
+          {
+            "ticker": "CEG",
+            "held": true,
+            "quantity": 84.0,
+            "avg_entry_price": 276.11,
+            "price": 279.84,
+            "day_pct": -0.89,
+            "unrealized_pl_pct": 1.37,
+            "weight_pct": 21.35,
+            "momentum_5d_pct": 11.96,
+            "momentum_20d_pct": 3.12,
+            "volatility_20d_pct": 62.38,
+            "high_52w": 328.8,
+            "low_52w": 228.63,
+            "pct_off_high": -14.89,
+            "avg_volume_20d": 3928613.0,
+            "bars_used": 140,
+            "pe_ratio": null,
+            "eps": null,
+            "market_cap": null
+          },
+          {
+            "ticker": "GILD",
+            "held": true,
+            "quantity": 159.0,
+            "avg_entry_price": 134.89,
+            "price": 168.04,
+            "day_pct": 0.05,
+            "unrealized_pl_pct": 24.57,
+            "weight_pct": 24.27,
+            "momentum_5d_pct": 0.69,
+            "momentum_20d_pct": 7.59,
+            "volatility_20d_pct": 33.79,
+            "high_52w": 176.58,
+            "low_52w": 121.39,
+            "pct_off_high": -4.84,
+            "avg_volume_20d": 6774178.0,
+            "bars_used": 140,
+            "pe_ratio": null,
+            "eps": null,
+            "market_cap": null
+          },
+          {
+            "ticker": "JPM",
+            "held": true,
+            "quantity": 37.0,
+            "avg_entry_price": 349.51,
+            "price": 345.96,
+            "day_pct": 0.9,
+            "unrealized_pl_pct": -1.03,
+            "weight_pct": 11.62,
+            "momentum_5d_pct": 3.43,
+            "momentum_20d_pct": 1.84,
+            "volatility_20d_pct": 27.52,
+            "high_52w": 366.5,
+            "low_52w": 293.67,
+            "pct_off_high": -5.6,
+            "avg_volume_20d": 6644370.0,
+            "bars_used": 140,
+            "pe_ratio": null,
+            "eps": null,
+            "market_cap": null
+          },
+          {
+            "ticker": "MSFT",
+            "held": true,
+            "quantity": 33.0,
+            "avg_entry_price": 413.65,
+            "price": 523.8,
+            "day_pct": 0.15,
+            "unrealized_pl_pct": 26.62,
+            "weight_pct": 15.7,
+            "momentum_5d_pct": -1.28,
+            "momentum_20d_pct": -0.99,
+            "volatility_20d_pct": 37.5,
+            "high_52w": 559.15,
+            "low_52w": 349.2,
+            "pct_off_high": -6.32,
+            "avg_volume_20d": 26397274.0,
+            "bars_used": 140,
+            "pe_ratio": null,
+            "eps": null,
+            "market_cap": null
+          },
+          {
+            "ticker": "TSM",
+            "held": true,
+            "quantity": 61.0,
+            "avg_entry_price": 416.21,
+            "price": 399.23,
+            "day_pct": -1.54,
+            "unrealized_pl_pct": -4.07,
+            "weight_pct": 22.12,
+            "momentum_5d_pct": 6.34,
+            "momentum_20d_pct": -3.24,
+            "volatility_20d_pct": 61.96,
+            "high_52w": 487.47,
+            "low_52w": 351.19,
+            "pct_off_high": -18.1,
+            "avg_volume_20d": 14794592.0,
+            "bars_used": 140,
+            "pe_ratio": null,
+            "eps": null,
+            "market_cap": null
+          },
+          {
+            "ticker": "XLE",
+            "held": true,
+            "quantity": 83.0,
+            "avg_entry_price": 64.58,
+            "price": 64.88,
+            "day_pct": 0.85,
+            "unrealized_pl_pct": 0.46,
+            "weight_pct": 4.89,
+            "momentum_5d_pct": 5.28,
+            "momentum_20d_pct": -4.93,
+            "volatility_20d_pct": 31.8,
+            "high_52w": 70.15,
+            "low_52w": 52.62,
+            "pct_off_high": -7.52,
+            "avg_volume_20d": 37349305.0,
+            "bars_used": 140,
+            "pe_ratio": null,
+            "eps": null,
+            "market_cap": null
+          }
+        ],
+        "candidates": [],
+        "pl": {
+          "total_unrealized_pl": 8080.81,
+          "total_unrealized_pl_pct": 7.92,
+          "best": {
+            "ticker": "MSFT",
+            "unrealized_pl_pct": 26.62
+          },
+          "worst": {
+            "ticker": "TSM",
+            "unrealized_pl_pct": -4.07
+          }
+        },
+        "indices": [
+          {
+            "ticker": "SPY",
+            "price": 753.74,
+            "day_pct": -0.45
+          },
+          {
+            "ticker": "QQQ",
+            "price": 679.56,
+            "day_pct": -1.25
+          },
+          {
+            "ticker": "IWM",
+            "price": 277.49,
+            "day_pct": -0.34
+          },
+          {
+            "ticker": "VIXY",
+            "price": 18.0,
+            "day_pct": 2.8
+          },
+          {
+            "ticker": "XLE",
+            "price": 64.88,
+            "day_pct": 0.85
+          },
+          {
+            "ticker": "XLF",
+            "price": 58.62,
+            "day_pct": 0.7
+          },
+          {
+            "ticker": "XLK",
+            "price": 170.18,
+            "day_pct": -2.07
+          },
+          {
+            "ticker": "XLV",
+            "price": 188.75,
+            "day_pct": 0.49
+          }
+        ],
+        "regime_inputs": {
+          "spy_momentum_5d_pct": 2.51,
+          "spy_momentum_20d_pct": -1.25,
+          "vixy_day_pct": 2.8
+        },
+        "movers": {
+          "gainers": [
+            {
+              "ticker": "JPM",
+              "day_pct": 0.9
+            },
+            {
+              "ticker": "XLE",
+              "day_pct": 0.85
+            },
+            {
+              "ticker": "MSFT",
+              "day_pct": 0.15
+            },
+            {
+              "ticker": "GILD",
+              "day_pct": 0.05
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "TSM",
+              "day_pct": -1.54
+            },
+            {
+              "ticker": "CEG",
+              "day_pct": -0.89
+            }
+          ]
+        }
+      },
+      "model": null
+    },
+    {
+      "seq": 1,
+      "agent": "researcher",
+      "role": "warning",
+      "timestamp": "2026-11-13T20:58:08.924438+00:00",
+      "body": "researcher failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ch1bc6mGTShcJwVECd3E5'}",
+      "model": "claude-haiku-4-5"
+    },
+    {
+      "seq": 2,
+      "agent": "cio",
+      "role": "warning",
+      "timestamp": "2026-11-13T20:58:09.050095+00:00",
+      "body": "Session aborted: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ch1bc7iozi7Xh1cgV3ovR'}",
+      "model": null
+    }
+  ],
+  "cost": {
+    "total_usd": 0.0,
+    "per_call": [
+      {
+        "agent": "researcher",
+        "model": "claude-haiku-4-5",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "usd": 0.0
+      },
+      {
+        "agent": "cio",
+        "model": "claude-sonnet-5",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "usd": 0.0
+      }
+    ]
+  },
+  "equity_snapshot": {
+    "portfolio_value": 110106.85,
+    "cash": 53.54,
+    "cash_pct": 0.04862549423582638
+  }
+}

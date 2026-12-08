@@ -1,0 +1,118 @@
+{
+  "live": [
+    {
+      "belief": "A fired invalidation floor must be acted on at the close session where it fires. Holding a broken thesis turns modest losses into large ones.",
+      "confidence": "high",
+      "evidence": [
+        "JPM held below its $345 floor from 09-22 and closed at -7.1% on 11-30",
+        "TSM held below its $395 floor from 11-04 and closed at -11.9%",
+        "CEG held below its $245 floor from 11-05 and closed at -13.4%",
+        "MSFT sold the day its floor fired (12-04) and closed at +10.2%"
+      ],
+      "id": "B1",
+      "last_confirmed": "2026-12-05",
+      "since": "2026-12-05"
+    },
+    {
+      "belief": "Every invalidation must be a price level or quant-table field that can be checked at each close. Narrative clauses go unchecked and unenforced.",
+      "confidence": "high",
+      "evidence": [
+        "Grader lesson 2026-11-30 on checkable clauses",
+        "The stale floors on CEG, TSM and JPM went unenforced for weeks"
+      ],
+      "id": "B2",
+      "last_confirmed": "2026-12-05",
+      "since": "2026-12-05"
+    },
+    {
+      "belief": "Idle cash beyond the 3% buffer is a cost. SGOV is the default home for it until a researched buy needs the money.",
+      "confidence": "high",
+      "evidence": [
+        "Cash was 27-37% from 11-30 to 12-02",
+        "The 12-03 and 12-04 SGOV buys brought cash to the buffer",
+        "Grader lesson 2026-12-03"
+      ],
+      "id": "B3",
+      "last_confirmed": "2026-12-05",
+      "since": "2026-12-05"
+    },
+    {
+      "belief": "Floors set far below a big winner's price let it give back most of its gain. Once a position is up about 20%, the floor should be raised to at least entry.",
+      "confidence": "medium",
+      "evidence": [
+        "MSFT was about +26% in August, slid 15% in 20 days into a $460 floor, and was exited at +10.2%"
+      ],
+      "id": "B4",
+      "last_confirmed": "2026-12-05",
+      "since": "2026-12-05"
+    },
+    {
+      "belief": "No BUY without the ticker's own quant row, and no memo figure from outside the tables.",
+      "confidence": "medium",
+      "evidence": [
+        "Grader lesson 2026-11-30",
+        "The 12-02 close correctly declined unmeasured names"
+      ],
+      "id": "B5",
+      "last_confirmed": "2026-12-05",
+      "since": "2026-12-05"
+    },
+    {
+      "belief": "Conviction-5 ideas belong at 5-8%. Cash drag never justifies a bigger single-name size; SGOV is the fix for cash drag.",
+      "confidence": "medium",
+      "evidence": [
+        "Grader lesson 2026-11-30",
+        "Risk downsized JNJ and FIVE conviction-5 buys on 12-01 and 12-03"
+      ],
+      "id": "B6",
+      "last_confirmed": "2026-12-05",
+      "since": "2026-12-05"
+    },
+    {
+      "belief": "Concentrating the book in one theme and whipsawing in and out of a sector have both cost the firm. Diversification across sleeves and sectors is the defence.",
+      "confidence": "medium",
+      "evidence": [
+        "August grader notes show 48-53% tech concentration",
+        "Energy had 6+ whipsaw trades by 08-17",
+        "Premature AMD and CRWV exits",
+        "The tech-heavy names TSM and MSFT later broke floors"
+      ],
+      "id": "B8",
+      "last_confirmed": "2026-12-05",
+      "since": "2026-12-05"
+    },
+    {
+      "belief": "The radar, ticker analysts and regime label are unproven. Signal weights stay at defaults until at least 20 calls per agent are graded against SPY.",
+      "confidence": "medium",
+      "evidence": [
+        "Scorecard on 2026-12-05: radar 0 graded/40 pending, ticker_analyst 0/21, regime 0/4"
+      ],
+      "id": "B10",
+      "last_confirmed": "2026-12-05",
+      "since": "2026-12-05"
+    },
+    {
+      "belief": "Buying right after a resolved binary event (FDA approval) without a price check often catches the top of the move.",
+      "confidence": "low",
+      "evidence": [
+        "JNJ bought 12-01 on the Varipulse approval, fell 2.4% that day, then cut EPS guidance on 12-02",
+        "Counterexample: GILD bought on an FDA catalyst in August is +27%, so this is not universal"
+      ],
+      "id": "B7",
+      "last_confirmed": "2026-12-05",
+      "since": "2026-12-05"
+    },
+    {
+      "belief": "Fill sleeves with SPY in steps of 5% or less per session, and diversify core beyond a single index holding.",
+      "confidence": "low",
+      "evidence": [
+        "Grader lesson 2026-12-04",
+        "Core is 24.3%, all SPY"
+      ],
+      "id": "B9",
+      "last_confirmed": "2026-12-05",
+      "since": "2026-12-05"
+    }
+  ],
+  "retired": []
+}

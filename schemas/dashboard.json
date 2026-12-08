@@ -1,0 +1,203 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dashboard.json",
+  "title": "Dashboard aggregate",
+  "description": "The single file the terminal reads. Written by the Scribe each session. The dashboard's TypeScript types are GENERATED from this schema - that is what makes contract drift a build error instead of a blank panel three weeks later. Every array here may legitimately be empty; the degenerate-fixture test exists to prove the UI survives that.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["generated_at", "session_id", "top_story", "equity", "holdings", "indices", "recent_trades", "agents", "verdicts", "performance", "lessons", "events"],
+  "properties": {
+    "generated_at": { "type": "string", "format": "date-time" },
+    "session_id": { "type": "string" },
+
+    "top_story": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["headline", "subline"],
+      "properties": {
+        "headline": { "type": "string" },
+        "subline": { "type": "string" }
+      }
+    },
+
+    "equity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["portfolio_value", "cash_pct", "series"],
+      "description": "series is regenerated each session from Alpaca's portfolio-history API, one entry per timeframe. A rolling two-points-per-day append could never power the 1D or 1Y toggles.",
+      "properties": {
+        "portfolio_value": { "type": "number" },
+        "cash_pct": { "type": "number" },
+        "series": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["1D", "1W", "1M", "1Y"],
+          "properties": {
+            "1D": { "$ref": "#/$defs/series" },
+            "1W": { "$ref": "#/$defs/series" },
+            "1M": { "$ref": "#/$defs/series" },
+            "1Y": { "$ref": "#/$defs/series" }
+          }
+        }
+      }
+    },
+
+    "holdings": { "type": "array", "items": { "$ref": "#/$defs/position" } },
+    "indices": { "type": "array", "items": { "$ref": "#/$defs/quote" } },
+    "recent_trades": { "type": "array", "items": { "$ref": "#/$defs/trade" } },
+
+    "agents": {
+      "type": "array",
+      "description": "Powers THE FLOOR. One entry per agent, including the pure-Python ones.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "model", "grade", "last_utterance", "badges"],
+        "properties": {
+          "name": { "type": "string" },
+          "model": { "type": ["string", "null"], "description": "Null for pure-Python agents - render as a $0 badge." },
+          "grade": { "type": ["string", "null"], "description": "Null until the Grader has enough sessions to say anything." },
+          "last_utterance": { "type": "string" },
+          "badges": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+
+    "verdicts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["compliance", "risk"],
+      "description": "Rendered as stamps. Reuses the exact JSON Compliance and Risk emitted - never re-derived in the frontend.",
+      "properties": {
+        "compliance": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ticker", "approved", "rule_cited", "detail"],
+            "properties": {
+              "ticker": { "type": "string" },
+              "approved": { "type": "boolean" },
+              "rule_cited": { "type": ["integer", "null"], "minimum": 1, "maximum": 6 },
+              "detail": { "type": "string" }
+            }
+          }
+        },
+        "risk": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ticker", "action", "reason"],
+            "properties": {
+              "ticker": { "type": "string" },
+              "action": { "type": "string", "enum": ["approve", "downsize", "veto"] },
+              "reason": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+
+    "performance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["win_rate", "profit_factor", "max_drawdown_pct", "realized_pl_usd", "api_cost_month_usd"],
+      "properties": {
+        "win_rate": { "type": ["number", "null"] },
+        "profit_factor": { "type": ["number", "null"] },
+        "max_drawdown_pct": { "type": ["number", "null"] },
+        "realized_pl_usd": { "type": "number" },
+        "api_cost_month_usd": { "type": "number", "minimum": 0 }
+      }
+    },
+
+    "lessons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "summary"],
+        "properties": {
+          "date": { "type": "string", "format": "date" },
+          "summary": { "type": "string" }
+        }
+      }
+    },
+
+    "events": {
+      "type": "array",
+      "description": "Empty is normal - yfinance is rate-limited on Actions runners. Render an empty strip, not an error.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "name", "impact"],
+        "properties": {
+          "date": { "type": "string", "format": "date" },
+          "name": { "type": "string" },
+          "impact": { "type": "string", "enum": ["high", "medium", "low"] }
+        }
+      }
+    }
+  },
+
+  "$defs": {
+    "series": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["t", "v"],
+        "properties": {
+          "t": { "type": "string", "format": "date-time" },
+          "v": { "type": "number" }
+        }
+      }
+    },
+    "quote": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ticker", "price", "day_pct"],
+      "properties": {
+        "ticker": { "type": "string" },
+        "price": { "type": "number" },
+        "day_pct": { "type": "number" }
+      }
+    },
+    "position": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ticker", "qty", "avg_entry_price", "price", "day_pct", "unrealized_pl_pct", "weight_pct"],
+      "properties": {
+        "ticker": { "type": "string" },
+        "qty": { "type": "number" },
+        "avg_entry_price": { "type": "number" },
+        "price": { "type": "number" },
+        "day_pct": { "type": "number" },
+        "unrealized_pl_pct": { "type": "number" },
+        "weight_pct": { "type": "number" }
+      }
+    },
+    "trade": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["date", "session", "ticker", "action", "qty", "intended_price", "fill_price", "slippage_pct"],
+      "properties": {
+        "date": { "type": "string", "format": "date" },
+        "session": { "type": "string", "enum": ["open", "close"] },
+        "ticker": { "type": "string" },
+        "action": { "type": "string", "enum": ["BUY", "SELL"] },
+        "qty": { "type": "number" },
+        "intended_price": { "type": "number" },
+        "fill_price": {
+          "type": ["number", "null"],
+          "description": "Null when the fill poll timed out after 10 attempts. Not an error - render as a dash."
+        },
+        "slippage_pct": { "type": ["number", "null"] },
+        "conviction": { "type": ["integer", "null"], "minimum": 1, "maximum": 10 },
+        "thesis": { "type": ["string", "null"] },
+        "realized_pl_pct": { "type": ["number", "null"] }
+      }
+    }
+  }
+}

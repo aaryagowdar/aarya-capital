@@ -1,0 +1,6 @@
+alpaca-py>=0.30.0
+anthropic>=0.40.0
+gspread>=6.0.0
+feedparser>=6.0.11
+requests>=2.31.0
+yfinance>=0.2.40

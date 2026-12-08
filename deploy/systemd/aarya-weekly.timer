@@ -1,0 +1,15 @@
+[Unit]
+Description=Aarya Capital - weekly review (Saturday morning, schedule)
+
+[Timer]
+# Saturday 10:00 New York time: the week's last close is in, and Monday's
+# open reads the new playbook. Persistent: if the laptop was off on Saturday
+# the review runs when it wakes (the runner's weekly window is all day, and
+# a review on Sunday is still a review before Monday).
+OnCalendar=Sat 10:00 America/New_York
+Persistent=true
+WakeSystem=false
+AccuracySec=5min
+
+[Install]
+WantedBy=timers.target

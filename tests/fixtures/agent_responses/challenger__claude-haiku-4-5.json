@@ -1,0 +1,19 @@
+{
+  "rebuttals": [
+    {
+      "ticker": "IREN",
+      "bear_case": "Buying a stock that is already up 10% on the news means paying for the de-risking rather than being paid to underwrite it. The acceptance of one data center under a multi-site agreement is the expected outcome of a signed contract, not a positive surprise, and the base rate for chasing single-day 10% moves on contract-milestone news is poor over a two-week horizon. The deeper problem is counterparty concentration: essentially all of the thesis rests on one customer, so IREN's equity is a leveraged claim on Microsoft's capex plans with none of Microsoft's balance sheet. If the buy is right for the sector, the risk-adjusted expression is the buyer, not the levered supplier.",
+      "concern_level": 4
+    },
+    {
+      "ticker": "XLE",
+      "bear_case": "A single cooler CPI print is thin evidence for abandoning an inflation hedge, and this is precisely when the hedge looks most expendable and is most valuable. The position is roughly flat, so the case rests entirely on opportunity cost, which is another way of saying the capital is wanted for the AI trades rather than that energy is broken. Selling the only sector in the book that is uncorrelated with the theme being concentrated into is the same decision twice, not two decisions, and it should be sized as one.",
+      "concern_level": 3
+    },
+    {
+      "ticker": "MSFT",
+      "bear_case": "The position is already the largest in the book at roughly 30% of portfolio value, which means adding runs directly into the concentration limit and would be rejected or trimmed on arrival. Beyond the mechanical objection, adding to a position that is up 24.6% on the same catalyst that justifies a separate new buy double-counts one piece of news across two lines of the book. The move is 1.25% on the day, which is a market-weight reaction, so the news is already in the price for the buyer even if it is not for the supplier.",
+      "concern_level": 4
+    }
+  ]
+}

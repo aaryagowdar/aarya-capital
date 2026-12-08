@@ -1,0 +1,450 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "weekly_review.json",
+  "title": "Weekly Reviewer output",
+  "description": "Structured-output constraints apply: no minimum/maximum, additionalProperties false on every object. Lengths, list caps and radar-weight bounds are enforced in Python (bot/playbook.py).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "assessment",
+    "what_worked",
+    "what_failed",
+    "playbook",
+    "rules_attestation",
+    "journal_verdicts",
+    "beliefs",
+    "requests"
+  ],
+  "properties": {
+    "assessment": {
+      "type": "string",
+      "description": "How the week went against SPY and why, leading with the conclusion."
+    },
+    "what_worked": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "what_failed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "playbook": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "thesis",
+        "focus",
+        "avoid",
+        "entry_rules",
+        "exit_rules",
+        "watch_themes",
+        "sizing_guidance",
+        "researcher_guidance",
+        "radar_weights",
+        "changes",
+        "expected_effect",
+        "allocation"
+      ],
+      "properties": {
+        "thesis": {
+          "type": "string",
+          "description": "The firm's market view for the coming week."
+        },
+        "focus": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "avoid": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "entry_rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "exit_rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "watch_themes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "sizing_guidance": {
+          "type": "string"
+        },
+        "researcher_guidance": {
+          "type": "string"
+        },
+        "radar_weights": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "attention",
+            "breadth",
+            "sentiment",
+            "reddit",
+            "insider",
+            "congress",
+            "screen",
+            "analyst"
+          ],
+          "properties": {
+            "attention": {
+              "type": "number"
+            },
+            "breadth": {
+              "type": "number"
+            },
+            "sentiment": {
+              "type": "number"
+            },
+            "reddit": {
+              "type": "number"
+            },
+            "insider": {
+              "type": "number"
+            },
+            "congress": {
+              "type": "number"
+            },
+            "screen": {
+              "type": "number"
+            },
+            "analyst": {
+              "type": "number"
+            }
+          }
+        },
+        "changes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "change",
+              "reason",
+              "hypothesis",
+              "metric",
+              "sleeve",
+              "check_days",
+              "strategy_switch"
+            ],
+            "properties": {
+              "change": {
+                "type": "string"
+              },
+              "reason": {
+                "type": "string"
+              },
+              "hypothesis": {
+                "type": "string",
+                "description": "What should happen if this change is right."
+              },
+              "metric": {
+                "type": "string",
+                "enum": [
+                  "sleeve_excess_vs_spy",
+                  "book_excess_vs_spy",
+                  "max_drawdown",
+                  "idle_cash",
+                  "hit_rate",
+                  "judgment"
+                ]
+              },
+              "sleeve": {
+                "type": "string",
+                "enum": [
+                  "core",
+                  "dividend",
+                  "safe",
+                  "tactical",
+                  "speculative",
+                  "none"
+                ]
+              },
+              "check_days": {
+                "type": "number",
+                "description": "Days until it is graded; Python enforces at least 14."
+              },
+              "strategy_switch": {
+                "type": "boolean",
+                "description": "True only for a big change made while the switch is armed."
+              }
+            }
+          }
+        },
+        "expected_effect": {
+          "type": "string"
+        },
+        "allocation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "core",
+            "dividend",
+            "safe",
+            "tactical",
+            "speculative"
+          ],
+          "description": "Sleeve targets in percent of the book. Python limits each move to 5 points a week (20 when the switch is armed), caps speculative at 20, keeps core+dividend+safe at 40 or more, and normalises to 100.",
+          "properties": {
+            "core": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "target_pct",
+                "min_pct",
+                "max_pct",
+                "why"
+              ],
+              "properties": {
+                "target_pct": {
+                  "type": "number"
+                },
+                "min_pct": {
+                  "type": "number"
+                },
+                "max_pct": {
+                  "type": "number"
+                },
+                "why": {
+                  "type": "string"
+                }
+              }
+            },
+            "dividend": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "target_pct",
+                "min_pct",
+                "max_pct",
+                "why"
+              ],
+              "properties": {
+                "target_pct": {
+                  "type": "number"
+                },
+                "min_pct": {
+                  "type": "number"
+                },
+                "max_pct": {
+                  "type": "number"
+                },
+                "why": {
+                  "type": "string"
+                }
+              }
+            },
+            "safe": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "target_pct",
+                "min_pct",
+                "max_pct",
+                "why"
+              ],
+              "properties": {
+                "target_pct": {
+                  "type": "number"
+                },
+                "min_pct": {
+                  "type": "number"
+                },
+                "max_pct": {
+                  "type": "number"
+                },
+                "why": {
+                  "type": "string"
+                }
+              }
+            },
+            "tactical": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "target_pct",
+                "min_pct",
+                "max_pct",
+                "why"
+              ],
+              "properties": {
+                "target_pct": {
+                  "type": "number"
+                },
+                "min_pct": {
+                  "type": "number"
+                },
+                "max_pct": {
+                  "type": "number"
+                },
+                "why": {
+                  "type": "string"
+                }
+              }
+            },
+            "speculative": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "target_pct",
+                "min_pct",
+                "max_pct",
+                "why"
+              ],
+              "properties": {
+                "target_pct": {
+                  "type": "number"
+                },
+                "min_pct": {
+                  "type": "number"
+                },
+                "max_pct": {
+                  "type": "number"
+                },
+                "why": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "rules_attestation": {
+      "type": "string"
+    },
+    "journal_verdicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "status",
+          "reason",
+          "extend_days"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "worked",
+              "failed",
+              "inconclusive"
+            ]
+          },
+          "reason": {
+            "type": "string"
+          },
+          "extend_days": {
+            "type": "number",
+            "description": "Only with inconclusive: push the check out once. 0 otherwise."
+          }
+        }
+      }
+    },
+    "beliefs": {
+      "type": "array",
+      "description": "The FULL revised list of live beliefs, at most 12. Keep an existing belief's id; leave id empty for a new one.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "belief",
+          "evidence",
+          "confidence",
+          "since",
+          "last_confirmed"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "belief": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "confidence": {
+            "type": "string",
+            "enum": [
+              "low",
+              "medium",
+              "high"
+            ]
+          },
+          "since": {
+            "type": "string"
+          },
+          "last_confirmed": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "requests": {
+      "type": "array",
+      "description": "At most 3: tools, data or rule changes the firm needs, with evidence. Usually empty.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "title",
+          "problem",
+          "proposal",
+          "expected_benefit"
+        ],
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "data_feed",
+              "tool",
+              "agent",
+              "rule_change",
+              "other"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "problem": {
+            "type": "string"
+          },
+          "proposal": {
+            "type": "string"
+          },
+          "expected_benefit": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

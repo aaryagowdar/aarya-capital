@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cio_orders.json",
+  "title": "CIO final orders",
+  "description": "The CIO's second, short call - issued after the Challenger and Risk have spoken. These orders go to Compliance, which sizes them and may reject them.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "orders",
+    "rationale",
+    "retags"
+  ],
+  "properties": {
+    "orders": {
+      "type": "array",
+      "description": "May be empty - deciding to trade nothing is a valid outcome and should not be padded.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "action",
+          "ticker",
+          "alloc_pct",
+          "responds_to",
+          "sleeve",
+          "horizon"
+        ],
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "BUY",
+              "SELL"
+            ]
+          },
+          "ticker": {
+            "type": "string"
+          },
+          "alloc_pct": {
+            "type": "number",
+            "description": "On a BUY, percent of PORTFOLIO VALUE; Compliance clamps above 20. On a SELL, percent of the EXISTING POSITION, so 100 exits outright. Same two denominators as the proposal memo."
+          },
+          "responds_to": {
+            "type": "string",
+            "description": "How this order accounts for the Challenger's bear case and Risk's verdict on this ticker. If a proposal was dropped or downsized, say why here."
+          },
+          "sleeve": {
+            "type": "string",
+            "enum": [
+              "core",
+              "dividend",
+              "safe",
+              "tactical",
+              "speculative"
+            ],
+            "description": "Which of the five sleeves this position belongs to. Compliance rule 8 reads it; untagged counts as tactical."
+          },
+          "horizon": {
+            "type": "string",
+            "enum": [
+              "weeks",
+              "months",
+              "years"
+            ],
+            "description": "How long the thesis needs to play out. Sets the review-by date: weeks +14 days, months +61, years +183."
+          }
+        }
+      }
+    },
+    "rationale": {
+      "type": "string",
+      "description": "One paragraph. What changed between the proposal memo and these final orders."
+    },
+    "retags": {
+      "type": "array",
+      "description": "Re-tag a held position's sleeve or horizon without trading it (e.g. a tactical winner graduating to core). Usually empty.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "ticker",
+          "sleeve",
+          "horizon",
+          "reason"
+        ],
+        "properties": {
+          "ticker": {
+            "type": "string"
+          },
+          "sleeve": {
+            "type": "string",
+            "enum": [
+              "core",
+              "dividend",
+              "safe",
+              "tactical",
+              "speculative"
+            ],
+            "description": "Which of the five sleeves this position belongs to. Compliance rule 8 reads it; untagged counts as tactical."
+          },
+          "horizon": {
+            "type": "string",
+            "enum": [
+              "weeks",
+              "months",
+              "years"
+            ],
+            "description": "How long the thesis needs to play out. Sets the review-by date: weeks +14 days, months +61, years +183."
+          },
+          "reason": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

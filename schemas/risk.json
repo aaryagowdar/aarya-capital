@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "risk.json",
+  "title": "Risk Manager verdicts",
+  "description": "Python computes drawdown, exposure, regime and concentration; the model writes the verdict and may downsize or veto. Risk FAILS CLOSED - if this agent errors after the retry, all proposals are held and no trades are placed. Risk silence is never consent.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["regime", "verdicts"],
+  "properties": {
+    "regime": {
+      "type": "string",
+      "enum": ["risk_on", "neutral", "risk_off"],
+      "description": "Derived from VIXY DAY-PERCENT CHANGE plus SPY 5/20d momentum, both computed by the Analyst. Never from VIXY's absolute level, which is meaningless due to ETF roll decay."
+    },
+    "verdicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["ticker", "action", "adjusted_alloc", "reason"],
+        "properties": {
+          "ticker": { "type": "string" },
+          "action": { "type": "string", "enum": ["approve", "downsize", "veto"] },
+          "adjusted_alloc": {
+            "type": ["number", "null"],
+            "description": "The allocation percent Risk will accept. Null on veto. Ignored on approve."
+          },
+          "reason": {
+            "type": "string",
+            "description": "In complete sentences, citing the concrete risk figures in context. Risk does not originate trade ideas - only judges the ones in front of it."
+          }
+        }
+      }
+    }
+  }
+}

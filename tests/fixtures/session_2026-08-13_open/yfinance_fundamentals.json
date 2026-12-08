@@ -1,0 +1,37 @@
+{
+  "CRWV": {
+    "eps": -3.56,
+    "market_cap": 61082677248,
+    "pe_ratio": null
+  },
+  "F": {
+    "eps": -1.85,
+    "market_cap": 55806402560,
+    "pe_ratio": null
+  },
+  "GILD": {
+    "eps": -2.65,
+    "market_cap": 170109452288,
+    "pe_ratio": null
+  },
+  "JPM": {
+    "eps": 23.34,
+    "market_cap": 972231606272,
+    "pe_ratio": 15.670523
+  },
+  "MSFT": {
+    "eps": 17.97,
+    "market_cap": 3703008133120,
+    "pe_ratio": 27.750975
+  },
+  "XLE": {
+    "eps": null,
+    "market_cap": null,
+    "pe_ratio": 20.488102
+  },
+  "XLK": {
+    "eps": null,
+    "market_cap": null,
+    "pe_ratio": 36.806324
+  }
+}

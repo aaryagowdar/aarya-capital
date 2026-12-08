@@ -1,0 +1,35 @@
+{
+  "proposals": [
+    {
+      "action": "BUY",
+      "ticker": "IREN",
+      "alloc_pct": 6.0,
+      "thesis": "Buy IREN on delivery confirmation, not on announcement. Microsoft accepting the first data center under the $9.7B agreement converts a contract into revenue recognition and materially de-risks the Bitcoin-mining-to-AI-infrastructure pivot that the market has been discounting. The 10% move is a reaction to a milestone with a cash flow attached, which is a different quality of catalyst than the guidance-driven moves elsewhere in the tape today.",
+      "invalidation": "A subsequent Microsoft filing or IREN disclosure indicating the remaining data centers under the agreement are delayed beyond their contracted acceptance dates, or the stock closing below the pre-announcement price, whichever comes first.",
+      "conviction_1to10": 7,
+      "sleeve": "tactical",
+      "horizon": "weeks"
+    },
+    {
+      "action": "SELL",
+      "ticker": "XLE",
+      "alloc_pct": 100.0,
+      "thesis": "Exit the energy sleeve entirely. XLE is the only red sector ETF in today's snapshot and the position is flat to slightly negative against entry after weeks of holding, which means it has cost us carry and diversification benefit without delivering either. The original thesis was a hedge against an inflation surprise; today's cooler CPI print removes that reason to hold it.",
+      "invalidation": "This exit is wrong if crude reverses on a supply disruption within the next two weeks and XLE outperforms SPY over that window.",
+      "conviction_1to10": 6,
+      "sleeve": "tactical",
+      "horizon": "weeks"
+    },
+    {
+      "action": "BUY",
+      "ticker": "MSFT",
+      "alloc_pct": 4.0,
+      "thesis": "Add modestly to the existing Microsoft position on the same catalyst that drives the IREN trade, taken from the buyer's side. Accepting delivery means capacity is coming online against booked demand rather than being built speculatively. The position is our largest winner at +24.6% and the charter says to ride winners with intact theses.",
+      "invalidation": "Microsoft guiding capex down at the next quarterly report, or any disclosure that accepted data center capacity is running below contracted utilization.",
+      "conviction_1to10": 6,
+      "sleeve": "core",
+      "horizon": "years"
+    }
+  ],
+  "strategy_note": "The book is leaning further into AI infrastructure and stepping out of energy. That is a deliberate concentration of theme risk, taken because the AI capex names are the only place in today's feeds where a catalyst came with a delivery milestone rather than a forecast. The offset is that four of our seven positions would now be levered to the same underlying story, so the next session should be biased toward finding an uncorrelated idea rather than adding a fourth AI name. Cash is effectively nil at $3.11, so the XLE exit is what funds the two buys."
+}

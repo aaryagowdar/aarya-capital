@@ -1,0 +1,158 @@
+{
+  "CRWV": {
+    "conditions": [
+      "@"
+    ],
+    "exchange": "V",
+    "id": 6493,
+    "price": 110.755,
+    "size": 100.0,
+    "symbol": "CRWV",
+    "tape": "C",
+    "timestamp": "2026-08-13T14:31:04.176318Z"
+  },
+  "F": {
+    "conditions": [
+      " "
+    ],
+    "exchange": "V",
+    "id": 52983594956345,
+    "price": 13.99,
+    "size": 100.0,
+    "symbol": "F",
+    "tape": "A",
+    "timestamp": "2026-08-13T14:31:01.732957Z"
+  },
+  "GILD": {
+    "conditions": [
+      "@"
+    ],
+    "exchange": "V",
+    "id": 465,
+    "price": 137.195,
+    "size": 100.0,
+    "symbol": "GILD",
+    "tape": "C",
+    "timestamp": "2026-08-13T14:31:03.910304Z"
+  },
+  "IWM": {
+    "conditions": [
+      " "
+    ],
+    "exchange": "V",
+    "id": 52983594841973,
+    "price": 304.47,
+    "size": 80.0,
+    "symbol": "IWM",
+    "tape": "B",
+    "timestamp": "2026-08-13T14:30:52.286738Z"
+  },
+  "JPM": {
+    "conditions": [
+      " "
+    ],
+    "exchange": "V",
+    "id": 52983594838615,
+    "price": 365.725,
+    "size": 40.0,
+    "symbol": "JPM",
+    "tape": "A",
+    "timestamp": "2026-08-13T14:30:51.345274Z"
+  },
+  "MSFT": {
+    "conditions": [
+      "@"
+    ],
+    "exchange": "V",
+    "id": 3504,
+    "price": 498.58,
+    "size": 40.0,
+    "symbol": "MSFT",
+    "tape": "C",
+    "timestamp": "2026-08-13T14:31:00.221632Z"
+  },
+  "QQQ": {
+    "conditions": [
+      "@"
+    ],
+    "exchange": "V",
+    "id": 2355,
+    "price": 733.0,
+    "size": 40.0,
+    "symbol": "QQQ",
+    "tape": "C",
+    "timestamp": "2026-08-13T14:31:04.043461Z"
+  },
+  "SPY": {
+    "conditions": [
+      " "
+    ],
+    "exchange": "V",
+    "id": 52983594905392,
+    "price": 779.0,
+    "size": 40.0,
+    "symbol": "SPY",
+    "tape": "B",
+    "timestamp": "2026-08-13T14:30:59.387488Z"
+  },
+  "VIXY": {
+    "conditions": [
+      " "
+    ],
+    "exchange": "V",
+    "id": 52983593777977,
+    "price": 18.9,
+    "size": 100.0,
+    "symbol": "VIXY",
+    "tape": "B",
+    "timestamp": "2026-08-13T14:28:04.860062Z"
+  },
+  "XLE": {
+    "conditions": [
+      " "
+    ],
+    "exchange": "V",
+    "id": 52983594838639,
+    "price": 60.75,
+    "size": 1300.0,
+    "symbol": "XLE",
+    "tape": "B",
+    "timestamp": "2026-08-13T14:30:51.358615Z"
+  },
+  "XLF": {
+    "conditions": [
+      " "
+    ],
+    "exchange": "V",
+    "id": 52983594959932,
+    "price": 58.23,
+    "size": 100.0,
+    "symbol": "XLF",
+    "tape": "B",
+    "timestamp": "2026-08-13T14:31:03.284195Z"
+  },
+  "XLK": {
+    "conditions": [
+      " "
+    ],
+    "exchange": "V",
+    "id": 52983594902636,
+    "price": 191.61,
+    "size": 100.0,
+    "symbol": "XLK",
+    "tape": "B",
+    "timestamp": "2026-08-13T14:30:57.930268Z"
+  },
+  "XLV": {
+    "conditions": [
+      " "
+    ],
+    "exchange": "V",
+    "id": 52983594962537,
+    "price": 169.13,
+    "size": 100.0,
+    "symbol": "XLV",
+    "tape": "B",
+    "timestamp": "2026-08-13T14:31:04.333796Z"
+  }
+}

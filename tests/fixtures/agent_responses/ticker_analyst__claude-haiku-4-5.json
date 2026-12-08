@@ -1,0 +1,9 @@
+{
+  "ticker": "MSFT",
+  "sentiment": 1,
+  "confidence": 3,
+  "horizon": "weeks",
+  "catalysts": ["Azure growth re-accelerated in the latest quarter."],
+  "risks": ["Capex guidance is rising faster than revenue."],
+  "summary": "Modestly positive: cloud demand is solid, but spending is the thing to watch."
+}

@@ -1,0 +1,26 @@
+{
+  "beliefs": {
+    "live": [],
+    "retired": []
+  },
+  "journal": {
+    "entries": [
+      {
+        "change": "Starting split 40/20/15/15/10 set by the owner",
+        "check_by": "2026-12-31",
+        "extended": false,
+        "hypothesis": "A diversified split keeps pace with or beats SPY without a deep drawdown.",
+        "id": "H1",
+        "kind": "change",
+        "metric": "book_excess_vs_spy",
+        "opened": "2026-12-03",
+        "reason": "The owner's starting guess, to be tested and changed on evidence.",
+        "status": "open",
+        "verdict_reason": ""
+      }
+    ]
+  },
+  "requests": {
+    "requests": []
+  }
+}

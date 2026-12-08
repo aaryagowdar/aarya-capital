@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "researcher.json",
+  "title": "Researcher briefing",
+  "description": "Sent to output_config.format. Structured-output constraints apply: no minimum/maximum, no minLength/maxLength, additionalProperties false on every object.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["top_story", "market_summary", "candidates", "upcoming_events"],
+  "properties": {
+    "top_story": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["headline", "subline"],
+      "properties": {
+        "headline": { "type": "string", "description": "One line, newspaper voice. Powers the dashboard hero." },
+        "subline": { "type": "string", "description": "One sentence of context beneath the headline." }
+      }
+    },
+    "market_summary": {
+      "type": "string",
+      "description": "Market mood in complete sentences. Lead with the conclusion."
+    },
+    "candidates": {
+      "type": "array",
+      "description": "6-12 tickers worth the CIO's attention, at least half not already held. Count is enforced in Python, not by this schema.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["ticker", "catalyst", "source"],
+        "properties": {
+          "ticker": { "type": "string" },
+          "catalyst": { "type": "string", "description": "Why now. Must be traceable to something in the feeds." },
+          "source": { "type": "string", "description": "Which feed this came from." }
+        }
+      }
+    },
+    "upcoming_events": {
+      "type": "array",
+      "description": "Earnings from the yfinance calendar plus macro events spotted in the news. An EMPTY LIST IS NORMAL AND CORRECT - yfinance is rate-limited on Actions runners. Never invent events to fill this.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "name", "impact"],
+        "properties": {
+          "date": { "type": "string", "format": "date" },
+          "name": { "type": "string" },
+          "impact": { "type": "string", "enum": ["high", "medium", "low"] }
+        }
+      }
+    }
+  }
+}

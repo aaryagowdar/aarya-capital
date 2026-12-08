@@ -1,0 +1,183 @@
+# Aarya Capital
+
+A nine-agent investment firm that trades a **paper (fake money) Alpaca account** twice every
+weekday, with Claude in the seats that require judgement and plain Python in the seats that
+require rules.
+
+It is not one model deciding what to buy. A Quant Analyst builds the tables, a Researcher writes
+the morning briefing, a CIO proposes, a Challenger argues against the proposal *without being
+shown it*, a Risk Manager sizes or vetoes, a Compliance engine applies seven hard limits, a Trader
+places what survives, a Grader marks the firm's homework at the close, and a Scribe writes the
+whole meeting down. Everything the firm said is kept, and a local terminal renders it.
+
+> ⚠️ **Educational experiment. Not financial advice.** The strategy has no proven edge. The
+> Alpaca client is constructed with `paper=True` hardcoded and that is never parameterised — but
+> the same code pointed at live keys would trade real money, so do not point it at live keys.
+
+---
+
+## The nine agents
+
+| # | Seat | Runs on | Fails |
+|---|---|---|---|
+| 1 | **Quant Analyst** — positions, momentum windows, movers, index table | Python, $0 | soft |
+| 2 | **Researcher** — the morning briefing, top story, candidate catalysts | `claude-haiku-4-5` | open |
+| 3 | **The Boss (CIO)** — proposals, then final orders after the argument | `claude-sonnet-5` | **closed** |
+| 4 | **Challenger** — devil's advocate, given the ideas but never the thesis | `claude-haiku-4-5` | open |
+| 5 | **Risk Manager** — regime read, then approve / downsize / veto per name | `claude-haiku-4-5` | **closed** |
+| 6 | **Compliance** — the seven hard rules; emits final *sized* orders | Python, $0 | n/a |
+| 7 | **Trader** — places orders, polls for fills, records slippage | Python, $0 | n/a |
+| 8 | **Grader** — report cards and lessons, from outcomes not self-assessment | `claude-haiku-4-5` | never blocks |
+| 9 | **Scribe** — transcripts, blotter, dashboard aggregate, Sheets archive | Python, $0 | never blocks |
+
+**Fails closed** means the session ends with no orders placed. **Fails open** means the session
+continues and the next agent is *told, in words, that the input is missing* — a silent gap reads
+as a confident empty answer, which is worse than no answer.
+
+The Challenger not seeing the CIO's thesis is deliberate and enforced by a whitelist filter with
+a test on both directions: fresh-context verification is the point, and a leak would break
+nothing visible.
+
+## The seven hard rules
+
+Compliance is the single source of truth for these. No other module re-implements them, and each
+ruling cites its number so the dashboard can stamp **⛔ DENIED (Rule 4)** rather than a shrug.
+
+1. **Long only.** A SELL is valid only for a ticker currently held. Never opens a short.
+2. **Per-trade allocation ≤ 20%** of portfolio value.
+3. **Position ≤ 30%** of portfolio value *post-trade*, recomputed against fills already made this
+   session.
+4. **Valid, tradable US ticker** — present on the assets endpoint *and* carrying a live price.
+5. **Sufficient available cash**, decremented across the session.
+6. **≤ 4 trades per session**, counted against *approved* orders only — a rejected order does not
+   consume a slot. (v2 got this wrong; the fix is in `bot/agents/compliance.py`.)
+7. **No leveraged or inverse products** on a BUY: no 2x/3x, Ultra, UltraShort, inverse, Bear or
+   "Short <index>" funds or notes. Selling one already held is always allowed. Owner's decision, 2026-12-03.
+
+Changing any of these six numbers requires a human. They are not configuration and are never read
+from the environment.
+
+## When it runs
+
+Twice a weekday, from `.github/workflows/trade_v3.yml`:
+
+| Session | Target | Cron (UTC) |
+|---|---|---|
+| **open** | 09:35 ET | `35 13 * * 1-5` (EDT) and `35 14 * * 1-5` (EST) |
+| **close** | 15:00 ET | `0 19 * * 1-5` (EDT) and `0 20 * * 1-5` (EST) |
+
+Two crons per session because GitHub Actions cron is fixed to UTC and does not follow daylight
+saving. The run resolves which half of the year it is in by reading the *date's* UTC offset
+(`TZ=America/New_York date +%z`) and skipping the wrong one — never by comparing the wall-clock
+hour, because GitHub cron fires 15–50 minutes late routinely and an hour check would drop exactly
+the late runs.
+
+The close targets 15:00 rather than 15:30 for the same reason. If the market has already closed by
+the time a run starts, the session enters **review-only** mode: the Trader is skipped, but the
+Analyst, the CIO review, the Grader and the Scribe all still run, so the equity snapshot and the
+day's lessons are never silently lost.
+
+---
+
+## Running it yourself
+
+Python 3.12. `pip install -r requirements.txt` (plus `requirements-dev.txt` for the test suite).
+
+### A dry session, offline, at zero API cost
+
+```bash
+pytest -q                                    # 577 tests, no network, no API calls
+
+python -m bot.main --dry-run \
+  --fixtures tests/fixtures/session_2026-08-13_open \
+  --session open \
+  --data-dir /tmp/v3check                    # ALWAYS pass --data-dir on a fixture run
+python -m tools.validate_contracts /tmp/v3check
+```
+
+**`--data-dir` is not optional on a fixture run.** Without it, the run writes into the real
+`data/` and a fixture transcript overwrites that day's actual session record, because the filename
+is `<date>-<session>.json` either way. `--dry-run` is offline with respect to the *network*; with
+respect to the filesystem it is a real writer.
+
+What `DRY_RUN=1` guarantees: no order is ever placed, no Google Sheet is written, no Telegram
+message is sent. What it deliberately does *not* do: skip writing `data/` — that is the point of
+the mode.
+
+### The dashboard
+
+```bash
+cd dashboard
+npm install
+npm run dev            # http://localhost:5173 — reads ../data/ straight off disk
+npm run snapshot       # one self-contained HTML with the data inlined, for viewing offline
+npm run test           # 154 tests, including an axe accessibility smoke
+```
+
+The terminal is **local only** and is never hosted (see `docs/DECISIONS.md` D2). The Vite dev
+server maps `/data/**` onto the repo's `data/` directory, so a read is instant and cannot be
+stale — which is why there is no polling, no CDN cache-busting and no refresh indicator anywhere
+in it. Its TypeScript types are generated from `schemas/`, so a contract drift between the Scribe
+and the UI is a build error rather than a blank panel found three weeks later.
+
+`npm run snapshot` writes `dashboard/snapshot/aarya-terminal.html`, which carries the **entire
+trade record** inlined. That directory is gitignored. Do not commit one, and think before mailing
+one.
+
+---
+
+## Secrets
+
+All of them are GitHub Actions secrets, read in exactly one place (`bot/config.py`). None is
+required for the test suite or for a `--fixtures` run — every client is constructed lazily and
+swapped for a fake.
+
+| Secret | Required? | What it is for |
+|---|---|---|
+| `ALPACA_API_KEY` | yes | Alpaca **paper** key id |
+| `ALPACA_SECRET_KEY` | yes | Alpaca **paper** secret |
+| `ANTHROPIC_API_KEY` | yes | The five Claude seats. Measured at **$0.15–0.23 a session**, so roughly **$7–8 a month** at two sessions a weekday |
+| `QUIVER_API_KEY` | optional | Congressional trade data. Absent → that feed returns empty and the session continues |
+| `GOOGLE_SERVICE_ACCOUNT_JSON` | optional | The permanent Sheets archive. The whole `.json` file, pasted |
+| `GOOGLE_SHEET_NAME` | optional | Sheet name, default `Trading Bot Log` |
+| `TELEGRAM_BOT_TOKEN` | optional | One push per session. An unconfigured bot is not an error |
+| `TELEGRAM_CHAT_ID` | optional | Where that push goes |
+
+Every external feed fails soft: it returns `{}` or `[]`, logs a `[warn]`, and never raises, retries
+or sleeps. A dead wire degrades the briefing; it does not stop the firm.
+
+This is a paper-trading project. No live brokerage account is connected, and `data/` holds the
+full paper-trading record: trades, equity, agent transcripts and strategy notes.
+
+---
+
+## What requires a human
+
+Stop and ask; never do these unattended.
+
+1. Creating, reading or rotating any GitHub Secret.
+2. Changing repo visibility.
+3. Creating the Telegram bot (@BotFather) and obtaining the chat id.
+4. Creating the Google service account and sharing the Sheet with it.
+5. Any change to a workflow's `schedule:` block — the trigger is what populates `inputs`, and a
+   `schedule` event carries none, so this is never the small edit it looks like.
+6. Changing `paper=True`, any of the seven Compliance limits, or the failure-policy table.
+7. Any `git push`.
+
+---
+
+## Layout
+
+```
+bot/          config.py clients.py main.py pipeline.py datafeeds.py notify.py archive.py theses.py agents/
+data/         dashboard.json transcripts/ trades.json lessons.json theses.json costs.json
+schemas/      one JSON Schema per agent output — the single source of truth for every contract
+tests/        fixtures/ fakes/ test_*.py
+tools/        validate_contracts.py check_cache_discipline.py estimate_cost.py live_smoke.py …
+dashboard/    React + Vite + Tailwind, local only
+PLAN.md       the product spec
+docs/         DECISIONS.md divergences · BUILD_LOG.md history · LESSONS.md scar tissue
+```
+
+`CLAUDE.md` carries the invariants. `docs/LESSONS.md` carries everything that has already gone
+wrong once, and is worth more than this file.

@@ -1,0 +1,16 @@
+{
+  "requests": [
+    {
+      "decided": "2026-12-07",
+      "expected_benefit": "The firm stops making sizing and sleeve decisions on stale or conflicting position data. Orphan positions (like a possible leftover MSFT stake) get caught at once, before they drift for weeks the way the CEG, TSM and JPM breaches did.",
+      "filed": "2026-12-05",
+      "id": "R1",
+      "kind": "tool",
+      "owner_note": "built: bot/reconcile.py",
+      "problem": "Three records disagree. The BOOK NOW snapshot for this review still shows MSFT at 14.69% and JNJ at 4.99%. The 12-04 fills show 33 MSFT sold (a full exit by the thesis record) and JNJ added to about 13%. The 12-04 allocation block shows core at 24.3% SPY against a 15.1% SPY weight in the snapshot. The 11-30 open session also lists fills '@ None' for trades that the close session then re-proposed and filled.",
+      "proposal": "Before every session, run a Python check that reconciles broker positions against open theses and the fill log. It should flag any position without an open thesis, any closed thesis with shares still held, and any fill without a price, and put those flags at the top of the session context.",
+      "status": "accepted",
+      "title": "Position reconciliation check before each session"
+    }
+  ]
+}

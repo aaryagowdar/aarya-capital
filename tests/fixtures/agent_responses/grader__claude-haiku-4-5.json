@@ -1,0 +1,23 @@
+{
+  "lessons": [
+    {
+      "summary": "Two agents converging on the same objection from different angles is a stronger signal than either one alone.",
+      "why_it_mattered": "The Challenger rejected the MSFT add for double-counting one catalyst across two lines of the book; Risk rejected it on the 30% concentration limit. Neither saw the other's reasoning. The CIO dropped the order and named the convergence explicitly in its rationale rather than treating the veto as a single blocking opinion.",
+      "how_to_apply": "When the Challenger and Risk independently flag the same ticker, treat that as evidence about the idea itself rather than as two separate hurdles to clear, and say so in the orders rationale.",
+      "supersedes": null
+    },
+    {
+      "summary": "Selling the uncorrelated sleeve to fund the correlated one is a single decision, not two.",
+      "why_it_mattered": "The XLE exit and the IREN buy were proposed as separate trades, but the exit funded the buy and removed the book's only negatively-correlated position in the same motion. The Challenger identified this framing and the CIO accepted it while still proceeding, which is a defensible outcome but should have been sized as one decision from the start.",
+      "how_to_apply": "When an exit funds an entry in the same session, size the pair against the book's post-trade correlation profile rather than sizing each against the per-trade cap independently.",
+      "supersedes": null
+    }
+  ],
+  "report_cards": {
+    "cio": "B+",
+    "challenger": "A-",
+    "risk": "A",
+    "researcher": "B"
+  },
+  "grade_reasoning": "Risk earns the top grade for catching the MSFT concentration breach with a concrete figure ($32,409 against $108,205, or 29.9%) rather than a qualitative worry, and for correctly distinguishing a hard limit from a judgment call. The Challenger was close behind: the counterparty-concentration argument on IREN was the sharpest thing said this session, and it was made without access to the CIO's reasoning. The CIO gets a B+ for accepting both the downsize and the veto without relitigating, and for stating plainly where it was not fully answering the Challenger, but it proposed a MSFT add that any check against the position table would have shown to be mechanically impossible, which cost the session a proposal slot. The Researcher gets a B for a briefing that was accurate and traceable to the feeds but leaned heavily on one news item across four of six candidates; upcoming_events was correctly returned empty rather than padded. No outcomes exist yet for these positions, so these grades assess process only."
+}

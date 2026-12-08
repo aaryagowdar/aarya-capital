@@ -1,0 +1,152 @@
+{
+  "open": [
+    {
+      "ticker": "AMZN",
+      "opened_date": "2026-12-07",
+      "entry_price": 254.6976,
+      "thesis": "Start a small AMZN core position, about 4.5% of the book, as the firm's first core holding beyond SPY. It is funded by the GILD trim rather than by SGOV. Core is 28.4% against a 40% target and sits below its 30-50% band. SPY alone is 28.38% of the book, so Compliance's 30% per-position limit leaves room for only about 1.6% more SPY. A second core holding is now a mechanical need as well as the B9 and playbook instruction to diversify. AMZN's radar line is its quant row. Price is $254.62, 11.34% off its high. The day move is +0.04% on a session when SPY fell 1.25%, QQQ 1.97% and XLK 2.87%, so it is holding up in the risk-off tape rather than chasing a spike. Radar sentiment is +0.21. Analyst ratings are 66 buy, 4 hold and 0 sell. Yahoo Finance via Google reports TD Cowen naming AMZN its top 2027 mega-cap internet pick. That is one outlet, so this buy rests on quality and diversification, not on that headline. Momentum is mildly negative (5-day -1.59%, 20-day -1.80%), and the Fed is expected to hike on December 9, which is why this is conviction 5 at the low end of the 4-8% core range. Further adds wait until the price confirms. AMZN adds no healthcare or energy exposure, and it moves the book's tech-adjacent weight only modestly.",
+      "invalidation": "The thesis breaks if AMZN closes below $225.00, about 11.6% below the $254.62 entry and inside the 15% years-horizon limit. It is also reviewed if radar sentiment for AMZN turns below 0.0 at a close session.",
+      "conviction": 5,
+      "challenger_concern": null,
+      "invalidation_triggered": null,
+      "sleeve": "core",
+      "horizon": "years",
+      "review_by": "2027-06-08"
+    },
+    {
+      "ticker": "GILD",
+      "opened_date": "2026-08-31",
+      "entry_price": 146.42,
+      "thesis": "Gilead cleared FDA approval this morning for a new single-tablet HIV regimen per Benzinga, a genuine regulatory catalyst rather than a macro headline, and the stock is the only gainer among the firm's holdings today at +0.46% against a broadly weak tape. The position is already up 12.02% unrealized with 20-day momentum of +11.6%, and at 22.16% weight there is limited but real room to add before the 30% ceiling without over-concentrating.",
+      "invalidation": "The thesis breaks if GILD closes below the $134 floor already on record, or if the FDA approval is followed by a rescission or safety flag reported on the wire.",
+      "conviction": 6,
+      "challenger_concern": 3,
+      "invalidation_triggered": null,
+      "sleeve": "tactical",
+      "horizon": "months",
+      "review_by": "2027-02-02"
+    },
+    {
+      "ticker": "JNJ",
+      "opened_date": "2026-12-04",
+      "entry_price": 270.07,
+      "thesis": "Add to JNJ, taking it from 4.99% to about 13% of the book. The dividend sleeve is 15 points under its 20% target, and JNJ is the one holding where today's tape, the news and the fundamentals all point the same way. JNJ is up 1.61% today and XLV is up 1.67%, while XLK falls 2.71% on the OpenAI report. That is a defensive rotation the firm benefits from owning. On news, JNJ's wire sentiment is +0.55 across 3 outlets: 24-month INLEXZO bladder-cancer data (Alpaca), and FDA fast-track status for JNJ-1900 in lung cancer (Seeking Alpha and Investing.com). On fundamentals, Yahoo shows a P/E of 24.82 and EPS of 10.65. The add is not chasing a run-up. JNJ is 7.53% off its high, -2.58% over 5 days and -1.44% over 20 days, and the position is 1.62% under its entry, so the firm's 12-01 lesson against buying after a priced-in pop does not apply. Two risks come with it. Healthcare (GILD plus JNJ) will be about 30% of the book, which is the theme to watch. And the trade adds to a slightly losing position, so the existing $257 floor stays in force.",
+      "invalidation": "The thesis breaks if JNJ closes below $257, the existing floor about 4% under today's price. It also breaks if JNJ reports earnings on 2027-01-20 and closes below $260 the session after.",
+      "conviction": 6,
+      "challenger_concern": 4,
+      "invalidation_triggered": null,
+      "sleeve": "dividend",
+      "horizon": "years",
+      "review_by": "2027-06-05"
+    },
+    {
+      "ticker": "SGOV",
+      "opened_date": "2026-12-04",
+      "entry_price": 100.47,
+      "thesis": "Move the rest of the idle cash into SGOV so the book carries only the 3% cash buffer overnight. The safe sleeve is at 23.0% against a 25% band ceiling, so a 2% add brings it to the top of the band without breaching it. The firm's 2026-12-03 lesson says idle cash beyond the buffer goes into T-bill ETFs at the close. SGOV is $100.47 with 20-day volatility of 1.17%, and it is already held, so adding to it does not introduce a new instrument. After this trade and the SPY add, cash should be about 3% of the book.",
+      "invalidation": "The thesis breaks if SGOV closes below $99.50, the floor already recorded for the safe position.",
+      "conviction": 6,
+      "challenger_concern": null,
+      "invalidation_triggered": null,
+      "sleeve": "safe",
+      "horizon": "months",
+      "review_by": "2027-02-03"
+    },
+    {
+      "ticker": "SPY",
+      "opened_date": "2026-12-04",
+      "entry_price": 727.965,
+      "thesis": "Add 5% of the book to SPY to start closing the core sleeve gap. This is a sleeve rebalance, not a high-conviction market call. Core is at 24.3% against a 40% target, 15.7 points under and below its 30-50% band. Idle cash beyond the 3% buffer is 7.4% of the book and earns nothing. SPY is the firm's only core holding, it has its own row in the holdings table, and the charter's minimum bar is beating it. Today SPY is $728.22, down 1.48% on the day, with 5-day momentum of -0.01% and 20-day momentum of -0.65%. It sits 6.83% below its $781.62 high, so a years-horizon add is being made on a pullback, not a chase. The regime is risk-off: VIXY is up 5.08%, QQQ is down 2.52% and XLK is down 3.57% on the OpenAI revenue report, the jobs report was weak, and Reuters and Barron's both expect a Fed hike next week. That is why the add is 5%, the bottom of the guide, rather than the full gap. It also takes SPY to about 29.3% of the book, just under the 30% single-ticker limit, so later core additions will need a second core name with its own quant row.",
+      "invalidation": "The thesis breaks if SPY closes below $705.00, the floor the firm already wrote for the core SPY position, about 3.2% below today's $728.22.",
+      "conviction": 5,
+      "challenger_concern": null,
+      "invalidation_triggered": null,
+      "sleeve": "core",
+      "horizon": "years",
+      "review_by": "2027-06-05"
+    },
+    {
+      "ticker": "XLE",
+      "opened_date": "2026-12-02",
+      "entry_price": 63.89,
+      "thesis": "Add a small amount to XLE, taking it from 10.13% to about 15% of the book, because it is the one holding where today's news and short-term price action point the same way. Reuters reports oil extending its rally as attacks on Gulf shipping mount, and OilPrice.com reports Iran intensifying threats to Gulf oil exports. XLE is up 1.01% today to $63.73, with 5-day momentum of +5.43%, while XLK is down 1.04% and SPY is down 0.14%. The evidence against is real: 20-day momentum is still -4.42%, the price is 9.15% off its high, and the Wall Street Journal headline notes a growing supply buffer against Middle East disruptions. The 5-day run also means part of this news may already be priced in. That is why this is a conviction-5 add at the bottom of the charter's 5-10% range. With 31.77% of the book in cash and no new candidate carrying a quant row today, adding to a measured holding is the disciplined way to put some of it to work.",
+      "invalidation": "The thesis is wrong if XLE closes below $61.00.",
+      "conviction": 5,
+      "challenger_concern": 4,
+      "invalidation_triggered": null,
+      "sleeve": "tactical",
+      "horizon": "weeks",
+      "review_by": "2026-12-17"
+    }
+  ],
+  "archived": [
+    {
+      "ticker": "MRVL",
+      "opened_date": "2026-08-26",
+      "closed_date": "2026-08-31",
+      "entry_price": 240.34,
+      "exit_price": 211.84,
+      "realized_pl_pct": -12.26,
+      "thesis": "MRVL is still underweight at 4.84% of the book despite 46.58% 20-day momentum and a Benzinga analyst call naming it a top AI chip pick; the -1.31% unrealized loss is noise against that momentum and the stock is holding well above its $210 invalidation floor at $239.51. Adding modestly here sizes up a name whose fundamentals have not caught up to its price action yet, ahead of tomorrow's Nvidia earnings which will move sentiment on AI-chip capex broadly.",
+      "invalidation": "The thesis breaks if MRVL closes below $210.00, the floor already on record, or if tomorrow's Nvidia earnings trigger a broad semiconductor selloff that takes MRVL more than 10% below today's $239.51 close.",
+      "conviction": 6,
+      "challenger_concern": 4,
+      "outcome": "closed_for_other_reasons"
+    },
+    {
+      "ticker": "CEG",
+      "opened_date": "2026-08-31",
+      "closed_date": "2026-11-30",
+      "entry_price": 275.23,
+      "exit_price": 238.99,
+      "realized_pl_pct": -13.44,
+      "thesis": "CEG is the book's energy-adjacent utility exposure and is trading 17.53% off its 52-week high while the broader energy complex (XLE) is up 1.89% today on oil breaking $90 after US strikes on Iran, a geopolitical repricing that should flow through to CEG's power-demand economics with a lag. The position is at 17.75% weight, giving room to add before approaching the 30% cap, and 20-day momentum remains positive at +0.57% despite today's modest -0.53% print.",
+      "invalidation": "The thesis breaks if CEG closes below the $245 floor already on record, or if oil gives back the current geopolitical premium and falls back under $80 per barrel.",
+      "conviction": 5,
+      "challenger_concern": 2,
+      "outcome": "held_past_invalidation"
+    },
+    {
+      "ticker": "TSM",
+      "opened_date": "2026-08-31",
+      "closed_date": "2026-11-30",
+      "entry_price": 415.0555,
+      "exit_price": 366.68,
+      "realized_pl_pct": -11.9,
+      "thesis": "TSM is the highest-conviction add in the book today: Benzinga reports a billionaire investor raised their TSMC stake 67% after the company posted 77% profit growth and 36% revenue growth, an institutional signal that contradicts the broader semiconductor weakness seen in MRVL and AVGO today. TSM itself is only down 0.55% on the day versus MRVL's -2.47%, its 20-day momentum is positive at +2.25%, and the position is currently a moderate 15.91% of the book with room to add without approaching the 30% concentration ceiling.",
+      "invalidation": "The thesis breaks if TSM closes below $395, the floor already on record from the prior entry, or if the 20-day momentum reading turns negative on the next quant table.",
+      "conviction": 7,
+      "challenger_concern": 3,
+      "outcome": "held_past_invalidation"
+    },
+    {
+      "ticker": "JPM",
+      "opened_date": "2026-08-24",
+      "closed_date": "2026-11-30",
+      "entry_price": 357.3189,
+      "exit_price": 324.7473,
+      "realized_pl_pct": -7.08,
+      "thesis": "JPM is today's best-performing holding at +1.75% while XLF as a whole is up 1.5%, consistent with the bond-market-stabilization thesis this desk has cited before, and the position remains a modest 17.28% of the book with room to add without approaching the 30% cap. This is a small add rather than a large one because the desk has already trimmed JPM five times this month on fading 5-day momentum, so conviction is capped by that documented whipsaw pattern.",
+      "invalidation": "The thesis breaks if JPM closes below $345, a roughly 3.6% decline from today's price that would erase this week's bank-sector strength.",
+      "conviction": 5,
+      "challenger_concern": 3,
+      "outcome": "held_past_invalidation"
+    },
+    {
+      "ticker": "MSFT",
+      "opened_date": "2026-09-01",
+      "closed_date": "2026-12-04",
+      "entry_price": 500.97,
+      "exit_price": 455.9979,
+      "realized_pl_pct": 10.24,
+      "thesis": "MSFT's thesis is strengthening, not weakening, despite today's -1.28% print: BofA just raised its price target to $600 on 45% Azure growth per Benzinga, and OpenAI's new Epic EHR integration extends the AI moat into a new enterprise vertical, both company-specific catalysts distinct from the macro bond selloff dragging the whole tape down. The position is already up 21.87% unrealized with 20-day momentum of +1.62% and sits at only 14.93% of the book, well under the concentration cap, so there is room to add to a winner whose thesis the news flow just reinforced rather than broke.",
+      "invalidation": "Thesis breaks if MSFT closes below $460, roughly 8% under the current price and below the recent momentum base; a close there would mean the rate-driven selloff has overridden the company-specific catalysts this add is based on.",
+      "conviction": 6,
+      "challenger_concern": 3,
+      "outcome": "invalidation_hit",
+      "sleeve": "core",
+      "horizon": "years"
+    }
+  ],
+  "last_updated": "2026-12-07T20:11:37.406555+00:00"
+}

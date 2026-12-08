@@ -1,0 +1,12 @@
+[Unit]
+Description=Aarya Capital - all-day wire collector (news, filings, sentiment; never orders)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=%h/.config/aarya-capital/env
+ExecStart=%REPO%/deploy/run_session.sh collect
+TimeoutStartSec=12min
+Nice=15
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin

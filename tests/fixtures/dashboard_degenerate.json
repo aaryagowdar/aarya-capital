@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-08-13T13:41:02Z",
+  "session_id": "2026-08-13-open",
+  "top_story": {
+    "headline": "",
+    "subline": ""
+  },
+  "equity": {
+    "portfolio_value": 100000.0,
+    "cash_pct": 98.42,
+    "series": {
+      "1D": [],
+      "1W": [],
+      "1M": [],
+      "1Y": []
+    }
+  },
+  "holdings": [
+    {
+      "ticker": "SPY",
+      "qty": 2.0,
+      "avg_entry_price": 761.9,
+      "price": 761.9,
+      "day_pct": 0.0,
+      "unrealized_pl_pct": 0.0,
+      "weight_pct": 1.52
+    }
+  ],
+  "indices": [],
+  "recent_trades": [],
+  "agents": [],
+  "verdicts": {
+    "compliance": [],
+    "risk": []
+  },
+  "performance": {
+    "win_rate": null,
+    "profit_factor": null,
+    "max_drawdown_pct": null,
+    "realized_pl_usd": 0.0,
+    "api_cost_month_usd": 0.0
+  },
+  "lessons": [],
+  "events": []
+}

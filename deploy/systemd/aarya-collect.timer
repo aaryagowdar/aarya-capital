@@ -1,0 +1,15 @@
+[Unit]
+Description=Aarya Capital - all-day wire collector (every 30 minutes while the laptop is on)
+
+[Timer]
+# :10 and :40 New York time, every day. Clear of the 09:35 open and 15:00
+# close starts (and of the monitor at :30), so a collection never delays a
+# meeting by more than its own few minutes. Not Persistent and never wakes
+# the laptop: a missed collection is simply superseded by the next one.
+OnCalendar=*-*-* *:10,40 America/New_York
+Persistent=false
+WakeSystem=false
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

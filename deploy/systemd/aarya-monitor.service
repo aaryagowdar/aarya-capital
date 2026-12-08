@@ -1,0 +1,12 @@
+[Unit]
+Description=Aarya Capital - midday monitor (alerts only, never orders)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=%h/.config/aarya-capital/env
+ExecStart=%REPO%/deploy/run_session.sh monitor
+TimeoutStartSec=10min
+Nice=10
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin

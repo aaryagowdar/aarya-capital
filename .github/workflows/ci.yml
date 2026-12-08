@@ -1,0 +1,33 @@
+name: CI
+
+# Tests only. Trading runs on the owner's laptop (deploy/, DECISIONS D6), so
+# this workflow has no schedule, no secrets and no write access. Merging to
+# main is deploying: this catches a broken merge before the laptop runs it.
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["data/**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -r requirements.txt -r requirements-dev.txt
+      - name: Tests
+        run: pytest -q
+      - name: Fixture and record contracts
+        run: |
+          python -m tools.validate_fixtures tests/fixtures/
+          python -m tools.validate_contracts data/
