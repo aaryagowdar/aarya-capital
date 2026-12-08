@@ -18,17 +18,24 @@ whole meeting down. Everything the firm said is kept, and a local terminal rende
 
 ## The nine agents
 
-| # | Seat | Runs on | Fails |
+| # | Seat | Model (primary → fallback) | Fails |
 |---|---|---|---|
 | 1 | **Quant Analyst** — positions, momentum windows, movers, index table | Python, $0 | soft |
-| 2 | **Researcher** — the morning briefing, top story, candidate catalysts | `claude-haiku-4-5` | open |
-| 3 | **The Boss (CIO)** — proposals, then final orders after the argument | `claude-sonnet-5` | **closed** |
-| 4 | **Challenger** — devil's advocate, given the ideas but never the thesis | `claude-haiku-4-5` | open |
-| 5 | **Risk Manager** — regime read, then approve / downsize / veto per name | `claude-haiku-4-5` | **closed** |
+| 2 | **Researcher** — the morning briefing, top story, candidate catalysts | local Qwen → Haiku | open |
+| 3 | **The Boss (CIO)** — proposals, then final orders after the argument | Opus → Sonnet → local Qwen (thinking) | **closed** |
+| 4 | **Challenger** — devil's advocate, given the ideas but never the thesis | local Qwen (thinking) → Haiku | open |
+| 5 | **Risk Manager** — regime read, then approve / downsize / veto per name | Sonnet → local Qwen (thinking) | **closed** |
 | 6 | **Compliance** — the seven hard rules; emits final *sized* orders | Python, $0 | n/a |
 | 7 | **Trader** — places orders, polls for fills, records slippage | Python, $0 | n/a |
-| 8 | **Grader** — report cards and lessons, from outcomes not self-assessment | `claude-haiku-4-5` | never blocks |
+| 8 | **Grader** — report cards and lessons, from outcomes not self-assessment | local Qwen → Haiku | never blocks |
 | 9 | **Scribe** — transcripts, blotter, dashboard aggregate, Sheets archive | Python, $0 | never blocks |
+
+**Where the models run.** Two backends and no API key. **Local:** Qwen 3.6 35B (`qwen3.6-35b-a3b`)
+on the laptop through Ollama. **Claude:** Opus, Sonnet and Haiku through the Claude Code CLI
+(`claude -p`) on the owner's Claude subscription. Python seats cost nothing. The ticker analysts,
+the sentiment scorer and the regime and midday-monitor agents are advisory: a shadow agent is
+recorded in the transcript but its output never reaches the CIO until it is promoted on measured
+evidence. Per-agent routing lives in `bot/models.toml` (DECISIONS D6, C8, C14).
 
 **Fails closed** means the session ends with no orders placed. **Fails open** means the session
 continues and the next agent is *told, in words, that the input is missing* — a silent gap reads
@@ -59,20 +66,21 @@ from the environment.
 
 ## When it runs
 
-Twice a weekday, from `.github/workflows/trade_v3.yml`:
+Five scheduled sessions and two background jobs, run by systemd timers on the owner's laptop
+(`deploy/systemd/`, New York time):
 
-| Session | Target | Cron (UTC) |
-|---|---|---|
-| **open** | 09:35 ET | `35 13 * * 1-5` (EDT) and `35 14 * * 1-5` (EST) |
-| **close** | 15:00 ET | `0 19 * * 1-5` (EDT) and `0 20 * * 1-5` (EST) |
+| Job | When (Mon–Fri unless noted) |
+|---|---|
+| **open** meeting | 09:35 |
+| **midday** monitor (alerts only) | hourly, 10:00–15:30 |
+| **close** meeting | 15:00 |
+| wire collector (no orders) | every 30 minutes, at :10 and :40 |
+| weekly review (Saturday) | 10:00 |
 
-Two crons per session because GitHub Actions cron is fixed to UTC and does not follow daylight
-saving. The run resolves which half of the year it is in by reading the *date's* UTC offset
-(`TZ=America/New_York date +%z`) and skipping the wrong one — never by comparing the wall-clock
-hour, because GitHub cron fires 15–50 minutes late routinely and an hour check would drop exactly
-the late runs.
+`deploy/run_session.sh` takes a lock, fast-forwards to `origin/main`, runs the job, and commits and
+pushes only `data/`. A code change reaches the next session once it is on `main`.
 
-The close targets 15:00 rather than 15:30 for the same reason. If the market has already closed by
+If the market has already closed by
 the time a run starts, the session enters **review-only** mode: the Trader is skipped, but the
 Analyst, the CIO review, the Grader and the Scribe all still run, so the equity snapshot and the
 day's lessons are never silently lost.
@@ -86,7 +94,7 @@ Python 3.12. `pip install -r requirements.txt` (plus `requirements-dev.txt` for 
 ### A dry session, offline, at zero API cost
 
 ```bash
-pytest -q                                    # 577 tests, no network, no API calls
+pytest -q                                    # the full suite: no network, no API calls
 
 python -m bot.main --dry-run \
   --fixtures tests/fixtures/session_2026-08-13_open \
@@ -111,7 +119,7 @@ cd dashboard
 npm install
 npm run dev            # http://localhost:5173 — reads ../data/ straight off disk
 npm run snapshot       # one self-contained HTML with the data inlined, for viewing offline
-npm run test           # 154 tests, including an axe accessibility smoke
+npm run test           # includes an axe accessibility smoke
 ```
 
 The terminal is **local only** and is never hosted (see `docs/DECISIONS.md` D2). The Vite dev
@@ -128,7 +136,8 @@ one.
 
 ## Secrets
 
-All of them are GitHub Actions secrets, read in exactly one place (`bot/config.py`). None is
+They live in `~/.config/aarya-capital/env` on the laptop (template: `deploy/env.template`), read in
+exactly one place (`bot/config.py`). None is
 required for the test suite or for a `--fixtures` run — every client is constructed lazily and
 swapped for a fake.
 
@@ -136,7 +145,6 @@ swapped for a fake.
 |---|---|---|
 | `ALPACA_API_KEY` | yes | Alpaca **paper** key id |
 | `ALPACA_SECRET_KEY` | yes | Alpaca **paper** secret |
-| `ANTHROPIC_API_KEY` | yes | The five Claude seats. Measured at **$0.15–0.23 a session**, so roughly **$7–8 a month** at two sessions a weekday |
 | `QUIVER_API_KEY` | optional | Congressional trade data. Absent → that feed returns empty and the session continues |
 | `GOOGLE_SERVICE_ACCOUNT_JSON` | optional | The permanent Sheets archive. The whole `.json` file, pasted |
 | `GOOGLE_SHEET_NAME` | optional | Sheet name, default `Trading Bot Log` |
@@ -151,6 +159,9 @@ full paper-trading record: trades, equity, agent transcripts and strategy notes.
 
 ---
 
+No Anthropic API key is used or wanted. The Claude seats run on the subscription, and
+`ClaudeCodeBackend` strips API credentials from the CLI's environment on purpose.
+
 ## What requires a human
 
 Stop and ask; never do these unattended.
@@ -159,8 +170,7 @@ Stop and ask; never do these unattended.
 2. Changing repo visibility.
 3. Creating the Telegram bot (@BotFather) and obtaining the chat id.
 4. Creating the Google service account and sharing the Sheet with it.
-5. Any change to a workflow's `schedule:` block — the trigger is what populates `inputs`, and a
-   `schedule` event carries none, so this is never the small edit it looks like.
+5. Any change to a systemd timer in `deploy/systemd/` (its schedule runs live trades).
 6. Changing `paper=True`, any of the seven Compliance limits, or the failure-policy table.
 7. Any `git push`.
 
