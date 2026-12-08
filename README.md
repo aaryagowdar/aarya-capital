@@ -1,5 +1,7 @@
 # Aarya Capital
 
+> **Public snapshot.** This is a clean copy of the owner's private development repo, published with a fresh history, so the commit log here starts at publication. Paper trading only.
+
 A nine-agent investment firm that trades a **paper (fake money) Alpaca account** twice every
 weekday, with Claude in the seats that require judgement and plain Python in the seats that
 require rules.
@@ -166,7 +168,7 @@ No Anthropic API key is used or wanted. The Claude seats run on the subscription
 
 Stop and ask; never do these unattended.
 
-1. Creating, reading or rotating any GitHub Secret.
+1. Creating, reading or rotating any secret in `~/.config/aarya-capital/env`.
 2. Changing repo visibility.
 3. Creating the Telegram bot (@BotFather) and obtaining the chat id.
 4. Creating the Google service account and sharing the Sheet with it.

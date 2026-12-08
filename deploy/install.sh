@@ -15,7 +15,7 @@ if [ "${1:-}" = "--uninstall" ]; then
   echo "uninstalled"; exit 0
 fi
 
-# 1. Python env (same interpreter line GitHub Actions used: 3.12)
+# 1. Python env (Python 3.12)
 if [ ! -x "$REPO/.venv/bin/python" ]; then
   uv venv -p 3.12 "$REPO/.venv"
 fi

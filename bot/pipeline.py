@@ -26,8 +26,9 @@ reach Compliance, which enforces the six hard rules and knows nothing about
 Risk.
 
 **3. Review-only mode.** The close session is targeted at 15:00 ET because
-GitHub cron fires 15-50 minutes late routinely (docs/LESSONS.md), so a run can
-land after the 16:00 bell. If the market is already closed, the Trader is
+The old GitHub cron fired 15-50 minutes late routinely (docs/LESSONS.md), and
+a late start on the laptop has the same effect, so a run can land after the
+16:00 bell. If the market is already closed, the Trader is
 skipped entirely - but the Analyst, the CIO's review, the Grader and the
 Scribe all still run, so the equity snapshot and the session's lessons are
 never silently dropped.

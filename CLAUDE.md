@@ -124,11 +124,11 @@ A phase is done when its gate command exits 0. Not when it looks done.
 
 Stop and ask. Never do these yourself.
 
-1. Creating, reading, or rotating any GitHub Secret.
+1. Creating, reading, or rotating any secret in `~/.config/aarya-capital/env`.
 2. Changing repo visibility. (See DECISIONS D1. Before any visibility change, a human greps the *full history*, not HEAD: `git log -p | rg -i 'sk-ant|BEGIN PRIVATE KEY|api[_-]?key\s*='`.)
 3. Creating the Telegram bot via @BotFather; obtaining the chat ID.
 4. Creating the Google service account; sharing the Sheet with it.
-5. The first live (non-dry) v3 session, and any change to any workflow's `schedule:` block.
+5. Any change to a systemd timer in `deploy/systemd/`, and any new scheduled job.
 6. The v2 → v3 cutover. Deleting `main.py` or `memory.json`.
 7. Any `git push`.
 8. Changing `paper=True`, the eight Compliance limits, the sleeve guard rails or brake thresholds in `bot/allocation.py`, or the failure-policy table.

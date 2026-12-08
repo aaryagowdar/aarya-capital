@@ -1,6 +1,6 @@
 # PLAN.md — **Aarya Capital** · Multi-Agent AI Trading Company (v3, FINAL)
 
-> Paper trading only, via Alpaca. Educational project. Runs on GitHub Actions, twice per trading day.
+> Paper trading only, via Alpaca. Educational project. Original product spec: the runtime moved from GitHub Actions to the owner's laptop (DECISIONS D6). Where the code diverges from this spec, `docs/DECISIONS.md` has the reason.
 > Locked decisions: **Aarya Capital** · CIO on **Sonnet**, staff on **Haiku** · Grader **every close session** ·
 > **single-page scrollable terminal dashboard** (dark, dense, pixel-art agents) · notifications on
 > dashboard + **free Telegram bot** · **Google Sheets = permanent deep archive**, repo JSONs = rolling recent data.
@@ -241,7 +241,7 @@ Distilled from Anthropic's Claude 5 prompting guide — the parts that apply to 
 
 **Phase 6 — Dashboard Full.** The Floor with pixel avatars, treemap, stat chips, verdict stamps, performance row, events strip, polish + README.
 
-**AMENDED 2026-08-13 — the executable build order is nine phases, not six.** See `docs/DECISIONS.md` D4–D5 and `.claude/commands/phase-*.md`, which are the operational form of the phases above. Three changes:
+**AMENDED 2026-08-13 — the executable build order is nine phases, not six.** See `docs/DECISIONS.md` D4–D5 for the phases above. Three changes:
 
 - **A test spine comes first** (new Phase 1: dependency injection, recorded fixtures, fake clients, `DRY_RUN`). The plan above has no test phase, which leaves every other phase without a machine-checkable gate.
 - **Phase 3 splits into 4a / 4b / 4c** — five agent prompts plus two pipelines plus a workflow plus Telegram plus the first live session is three or four phases of work, and prompt quality degrades across a long session with no gate to catch it.
